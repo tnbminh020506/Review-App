@@ -5,16 +5,17 @@ import logging
 import os
 import re
 import secrets
-import sqlite3
 import time
 import unicodedata
-from contextlib import contextmanager
+from http import HTTPStatus
 from http.cookies import CookieError, SimpleCookie
-from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
-from urllib.parse import parse_qs, urlsplit
+from socketserver import ThreadingMixIn
+from urllib.parse import parse_qs
+from wsgiref.simple_server import WSGIRequestHandler, WSGIServer
 
 from catalog import QUIZ_SIZE, load_subjects
+from database import SQLiteDatabase
 
 
 ROOT = Path(__file__).resolve().parent
@@ -24,29 +25,6 @@ STATIC = {
     '/style.css': ('style.css', 'text/css'),
     '/app.js': ('app.js', 'text/javascript'),
 }
-USERS_SCHEMA = '''
-CREATE TABLE IF NOT EXISTS users (
-    id INTEGER PRIMARY KEY, username TEXT NOT NULL, username_key TEXT UNIQUE
-);
-'''
-SCHEMA = f'''
-PRAGMA journal_mode = WAL;
-{USERS_SCHEMA}
-CREATE TABLE IF NOT EXISTS sessions (
-    token_hash TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
-    expires_at INTEGER NOT NULL
-);
-CREATE TABLE IF NOT EXISTS attempts (
-    id TEXT PRIMARY KEY, user_id INTEGER NOT NULL REFERENCES users(id),
-    subject_id TEXT NOT NULL, chapter_id TEXT, mode TEXT NOT NULL,
-    created_at INTEGER NOT NULL, updated_at INTEGER NOT NULL, submitted_at INTEGER,
-    total INTEGER NOT NULL, answered INTEGER NOT NULL DEFAULT 0,
-    score INTEGER, gradable INTEGER NOT NULL, answer_label TEXT, answer_version TEXT,
-    revision INTEGER NOT NULL DEFAULT 0,
-    question_snapshot TEXT NOT NULL, answers TEXT NOT NULL DEFAULT '{{}}'
-);
-CREATE INDEX IF NOT EXISTS attempt_history ON attempts(user_id, subject_id, updated_at);
-'''
 
 
 class ApiError(Exception):
@@ -59,41 +37,23 @@ def token_hash(value):
     return hashlib.sha256(value.encode()).hexdigest()
 
 
-class ReviewServer(ThreadingHTTPServer):
-    def __init__(self, host, port, database, subject_dir):
+class ReviewApp:
+    def __init__(self, database, subject_dir, hosted=False):
         self.database = database
         self.subjects = load_subjects(subject_dir)
+        self.hosted = hosted
         self.public_origin = os.environ.get('REVIEW_PUBLIC_ORIGIN', '').rstrip('/')
         if self.public_origin and not re.fullmatch(r'https://[A-Za-z0-9.:-]+', self.public_origin):
             raise ValueError('REVIEW_PUBLIC_ORIGIN phải là địa chỉ HTTPS của ứng dụng.')
-        self.database.parent.mkdir(parents=True, exist_ok=True)
-        with self.db() as db:
-            # Keep the original IDs and foreign-key targets when upgrading an email-based database.
-            db.execute('PRAGMA foreign_keys = OFF')
-            db.execute('PRAGMA legacy_alter_table = ON')
-            db.execute('BEGIN IMMEDIATE')
-            columns = {column['name'] for column in db.execute('PRAGMA table_info(users)')}
-            if 'email' in columns:
-                db.execute('ALTER TABLE users RENAME TO legacy_users')
-                db.execute(USERS_SCHEMA)
-                # Old display names cannot grant access to accounts previously verified by email.
-                db.execute('INSERT INTO users (id, username) SELECT id, username FROM legacy_users')
-            db.commit()
-            db.executescript(SCHEMA)
-        super().__init__((host, port), RequestHandler)
 
-    @contextmanager
-    def db(self, write=False):
-        connection = sqlite3.connect(self.database)
-        connection.row_factory = sqlite3.Row
-        try:
-            connection.execute('PRAGMA foreign_keys = ON')
-            if write:
-                connection.execute('BEGIN IMMEDIATE')
-            with connection:
-                yield connection
-        finally:
-            connection.close()
+    @property
+    def secure(self):
+        return self.hosted or bool(self.public_origin)
+
+    def __call__(self, environ, start_response):
+        status, headers, body = ReviewRequest(self, environ).dispatch()
+        start_response(f'{status} {HTTPStatus(status).phrase}', headers)
+        return [body]
 
     def login(self, body):
         username = body.get('username')
@@ -105,7 +65,7 @@ class ReviewServer(ThreadingHTTPServer):
         username_key = unicodedata.normalize('NFC', username.casefold())
         now = int(time.time())
         token = secrets.token_urlsafe(32)
-        with self.db(write=True) as db:
+        with self.database.connect(write=True) as db:
             db.execute(
                 '''INSERT INTO users (username, username_key) VALUES (?, ?)
                    ON CONFLICT(username_key) DO NOTHING''', (username, username_key),
@@ -166,24 +126,21 @@ def validate_answers(body, snapshot):
     return {qid: selected for qid, selected in answers.items() if selected}
 
 
-class RequestHandler(BaseHTTPRequestHandler):
-    server_version = 'ReviewApp'
-    sys_version = ''
+class ReviewRequest:
+    def __init__(self, app, environ):
+        self.app = app
+        self.environ = environ
 
-    def do_GET(self):
-        self.dispatch('GET')
-
-    def do_POST(self):
-        self.dispatch('POST')
-
-    def dispatch(self, method):
+    def dispatch(self):
         try:
-            parsed = urlsplit(self.path)
-            if method == 'GET' and parsed.path in STATIC:
-                name, content_type = STATIC[parsed.path]
-                self.respond(200, (ROOT / 'static' / name).read_bytes(), content_type)
-                return
-            media = re.fullmatch(r'/api/subjects/([A-Za-z0-9_-]{1,40})/media/([0-9a-f]{64}\.webp)', parsed.path)
+            method = self.environ['REQUEST_METHOD']
+            path = self.environ['PATH_INFO']
+            if method not in ('GET', 'POST'):
+                raise ApiError(405, 'Phương thức yêu cầu không được hỗ trợ.')
+            if method == 'GET' and path in STATIC:
+                name, content_type = STATIC[path]
+                return self.respond(200, (ROOT / 'static' / name).read_bytes(), content_type)
+            media = re.fullmatch(r'/api/subjects/([A-Za-z0-9_-]{1,40})/media/([0-9a-f]{64}\.webp)', path)
             if method == 'GET' and media:
                 if not self.user():
                     raise ApiError(401, 'Đăng nhập để tiếp tục.')
@@ -191,36 +148,36 @@ class RequestHandler(BaseHTTPRequestHandler):
                 image = (directory / media[2]).resolve()
                 if image.parent != directory.resolve() or not image.is_file():
                     raise ApiError(404, 'Không tìm thấy hình.')
-                self.respond(200, image.read_bytes(), 'image/webp')
-                return
-            if not parsed.path.startswith('/api/'):
+                return self.respond(200, image.read_bytes(), 'image/webp')
+            if not path.startswith('/api/'):
                 raise ApiError(404, 'Không tìm thấy trang.')
             body = self.read_body() if method == 'POST' else {}
-            response, cookie = self.route(method, parsed.path, parse_qs(parsed.query), body)
-            self.respond_json(200, response, cookie)
+            query = parse_qs(self.environ.get('QUERY_STRING', ''))
+            response, cookie = self.route(method, path, query, body)
+            return self.respond_json(200, response, cookie)
         except ApiError as error:
-            self.respond_json(error.status, {'error': error.message})
-        except (BrokenPipeError, ConnectionResetError):
-            pass
+            return self.respond_json(error.status, {'error': error.message})
         except Exception:
             logging.exception('Request failed')
-            self.respond_json(500, {'error': 'Máy chủ gặp lỗi. Hãy thử lại.'})
+            return self.respond_json(500, {'error': 'Máy chủ gặp lỗi. Hãy thử lại.'})
 
     def read_body(self):
-        host = self.headers.get('Host', '')
-        expected = self.server.public_origin or f'http://{host}'
-        origin = self.headers.get('Origin')
+        host = self.environ.get('HTTP_HOST', '')
+        scheme = 'https' if self.app.hosted else 'http'
+        expected = self.app.public_origin or f'{scheme}://{host}'
+        origin = self.environ.get('HTTP_ORIGIN')
         if origin and origin != expected:
             raise ApiError(403, 'Nguồn yêu cầu không hợp lệ.')
-        if not self.server.public_origin and not re.fullmatch(r'(localhost|127\.0\.0\.1)(:\d+)?', host):
+        if not self.app.secure and not re.fullmatch(r'(localhost|127\.0\.0\.1)(:\d+)?', host):
             raise ApiError(403, 'Máy chủ chạy cục bộ chỉ nhận yêu cầu từ localhost.')
-        if self.headers.get_content_type() != 'application/json':
+        content_type = self.environ.get('CONTENT_TYPE', '').partition(';')[0].strip().lower()
+        if content_type != 'application/json':
             raise ApiError(415, 'Yêu cầu cần dùng JSON.')
-        length = self.headers.get('Content-Length', '')
-        if not length.isdecimal() or int(length) > 128_000:
+        length = self.environ.get('CONTENT_LENGTH', '')
+        if len(length) > 6 or not length.isdecimal() or int(length) > 128_000:
             raise ApiError(400, 'Dữ liệu yêu cầu quá lớn hoặc không hợp lệ.')
         try:
-            body = json.loads(self.rfile.read(int(length)))
+            body = json.loads(self.environ['wsgi.input'].read(int(length)))
         except (ValueError, UnicodeError) as error:
             raise ApiError(400, 'JSON không hợp lệ.') from error
         if not isinstance(body, dict):
@@ -228,39 +185,39 @@ class RequestHandler(BaseHTTPRequestHandler):
         return body
 
     def respond_json(self, status, payload, cookie=None):
-        self.respond(status, json.dumps(payload, ensure_ascii=False).encode('utf-8'),
-                     'application/json', cookie)
+        return self.respond(status, json.dumps(payload, ensure_ascii=False).encode('utf-8'),
+                            'application/json', cookie)
 
     def respond(self, status, data, content_type, cookie=None):
-        self.send_response(status)
         if content_type.startswith('text/') or content_type == 'application/json':
             content_type += '; charset=utf-8'
-        self.send_header('Content-Type', content_type)
-        self.send_header('Content-Length', str(len(data)))
-        self.send_header('Cache-Control', 'no-store')
-        self.send_header('X-Content-Type-Options', 'nosniff')
-        self.send_header('Referrer-Policy', 'no-referrer')
-        self.send_header('Content-Security-Policy', "default-src 'self'; frame-ancestors 'none'; base-uri 'none'")
+        headers = [
+            ('Content-Type', content_type),
+            ('Content-Length', str(len(data))),
+            ('Cache-Control', 'no-store'),
+            ('X-Content-Type-Options', 'nosniff'),
+            ('Referrer-Policy', 'no-referrer'),
+            ('Content-Security-Policy', "default-src 'self'; frame-ancestors 'none'; base-uri 'none'"),
+        ]
         if cookie is not None:
-            self.send_header('Set-Cookie', cookie)
-        self.end_headers()
-        self.wfile.write(data)
+            headers.append(('Set-Cookie', cookie))
+        return status, headers, data
 
     def session_token(self):
         try:
-            cookie = SimpleCookie(self.headers.get('Cookie', ''))
+            cookie = SimpleCookie(self.environ.get('HTTP_COOKIE', ''))
         except CookieError:
             return None
         return cookie['review_session'].value if 'review_session' in cookie else None
 
     def session_cookie(self, token='', age=0):
-        secure = '; Secure' if self.server.public_origin else ''
+        secure = '; Secure' if self.app.secure else ''
         return f'review_session={token}; Path=/; Max-Age={age}; HttpOnly; SameSite=Strict{secure}'
 
     def user(self):
         token = self.session_token()
         if token:
-            with self.server.db() as db:
+            with self.app.database.connect() as db:
                 return db.execute(
                     '''SELECT users.id, users.username FROM users
                        JOIN sessions ON sessions.user_id = users.id
@@ -270,14 +227,14 @@ class RequestHandler(BaseHTTPRequestHandler):
         return None
 
     def subject(self, subject_id):
-        subject = self.server.subjects.get(subject_id) if isinstance(subject_id, str) else None
+        subject = self.app.subjects.get(subject_id) if isinstance(subject_id, str) else None
         if subject is None:
             raise ApiError(404, 'Không tìm thấy môn học.')
         return subject
 
     def route(self, method, path, query, body):
         if method == 'POST' and path == '/api/auth/login':
-            user, token = self.server.login(body)
+            user, token = self.app.login(body)
             return {'user': user}, self.session_cookie(token, SESSION_SECONDS)
         user = self.user()
         if method == 'GET' and path == '/api/session':
@@ -286,11 +243,11 @@ class RequestHandler(BaseHTTPRequestHandler):
         if not user:
             raise ApiError(401, 'Đăng nhập để tiếp tục.')
         if method == 'POST' and path == '/api/auth/logout':
-            with self.server.db(write=True) as db:
+            with self.app.database.connect(write=True) as db:
                 db.execute('DELETE FROM sessions WHERE token_hash = ?', (token_hash(self.session_token()),))
             return {}, self.session_cookie()
         if method == 'GET' and path == '/api/catalog':
-            return {'subjects': [s.overview() for s in self.server.subjects.values()]}, None
+            return {'subjects': [s.overview() for s in self.app.subjects.values()]}, None
         if method == 'GET' and path in ('/api/essays', '/api/attempts'):
             subject = self.subject(query.get('subject', [None])[0])
             if path == '/api/essays':
@@ -298,12 +255,12 @@ class RequestHandler(BaseHTTPRequestHandler):
                     'questions': subject.essays,
                     'supportingMaterial': subject.supporting_material,
                 }, None
-            with self.server.db() as db:
+            with self.app.database.connect() as db:
                 attempts = db.execute(
-                    '''SELECT id, subject_id, chapter_id, mode, updated_at, submitted_at,
+                    f'''SELECT id, subject_id, chapter_id, mode, updated_at, submitted_at,
                               total, answered, score, gradable, answer_label, answer_version, revision
                        FROM attempts WHERE user_id = ? AND subject_id = ?
-                       ORDER BY updated_at DESC, rowid DESC''', (user['id'], subject.id),
+                       ORDER BY updated_at DESC, {self.app.database.attempt_order} DESC''', (user['id'], subject.id),
                 )
                 return {'attempts': [summarize(row) for row in attempts]}, None
         if method == 'POST' and path == '/api/attempts':
@@ -330,7 +287,7 @@ class RequestHandler(BaseHTTPRequestHandler):
         if not items:
             raise ApiError(409, 'Chương này chưa có câu hỏi trắc nghiệm.')
         now = int(time.time())
-        with self.server.db(write=True) as db:
+        with self.app.database.connect(write=True) as db:
             row = db.execute(
                 '''INSERT INTO attempts (id, user_id, subject_id, chapter_id, mode, created_at,
                           updated_at, total, gradable, answer_label, answer_version, question_snapshot)
@@ -342,8 +299,9 @@ class RequestHandler(BaseHTTPRequestHandler):
         return attempt_detail(row)
 
     def access_attempt(self, user_id, attempt_id, action, body):
-        with self.server.db(write=bool(action)) as db:
-            row = db.execute('SELECT * FROM attempts WHERE id = ? AND user_id = ?',
+        lock = self.app.database.lock_attempt if action else ''
+        with self.app.database.connect(write=bool(action)) as db:
+            row = db.execute('SELECT * FROM attempts WHERE id = ? AND user_id = ?' + lock,
                              (attempt_id, user_id)).fetchone()
             if not row:
                 raise ApiError(404, 'Không tìm thấy bài làm.')
@@ -372,6 +330,15 @@ class RequestHandler(BaseHTTPRequestHandler):
                 (json.dumps(answers), len(answers), now, submitted, score, attempt_id),
             ).fetchone()
         return attempt_detail(row) if submitted else summarize(row)
+
+
+class ReviewServer(ThreadingMixIn, WSGIServer):
+    daemon_threads = True
+
+    def __init__(self, host, port, database, subject_dir):
+        app = ReviewApp(SQLiteDatabase(database), subject_dir)
+        super().__init__((host, port), WSGIRequestHandler)
+        self.set_app(app)
 
 
 def main():

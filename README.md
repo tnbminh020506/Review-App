@@ -8,13 +8,21 @@ python server.py
 
 Mở [trang ôn tập](http://127.0.0.1:8765/) và nhập username để bắt đầu.
 
+## Triển khai trên Vercel
+
+1. Kết nối dự án Vercel với repo GitHub và chọn nhánh `main` cho Production. Thư mục gốc của dự án là nơi chứa `pyproject.toml`.
+2. Kết nối Neon PostgreSQL qua [Vercel Marketplace](https://neon.com/docs/guides/vercel-managed-integration). Bật biến `DATABASE_URL` cho môi trường Production. Nếu dùng một PostgreSQL sẵn có, thêm chuỗi kết nối vào cùng biến trong Vercel.
+3. Deploy sau khi `DATABASE_URL` có hiệu lực. Vercel tải `app:app` và gọi Python khi có yêu cầu. Ứng dụng tạo bảng khi nhận yêu cầu đầu tiên.
+
+Bài làm tạo trên Vercel được lưu trong PostgreSQL và có thể mở lại sau khi deploy phiên bản mới. Mỗi môi trường có lịch sử theo cơ sở dữ liệu mà `DATABASE_URL` trỏ tới. Tệp SQLite cục bộ tiếp tục được dùng khi chạy `python server.py`.
+
 ## Đăng nhập bằng username
 
 Username có từ 2 đến 40 ký tự hiển thị. Ứng dụng tự tạo tài khoản khi nhập tên mới. Lần sau nhập lại cùng tên để mở bài đã lưu. Chữ hoa và chữ thường được tính như nhau.
 
 Bất kỳ ai biết username đều có thể mở bài đã lưu của tên đó.
 
-Khi triển khai qua proxy HTTPS, đặt `REVIEW_PUBLIC_ORIGIN` thành địa chỉ HTTPS của ứng dụng để cookie có thuộc tính `Secure` và kiểm tra đúng nguồn yêu cầu. Máy chủ đi kèm lắng nghe trên loopback.
+Trên Vercel, ứng dụng dùng tên miền của yêu cầu làm nguồn HTTPS. Khi tự chạy `server.py` sau proxy HTTPS, đặt `REVIEW_PUBLIC_ORIGIN` thành địa chỉ HTTPS của ứng dụng để cookie có thuộc tính `Secure` và kiểm tra đúng nguồn yêu cầu. Máy chủ đi kèm lắng nghe trên loopback.
 
 ## Thêm môn học
 
