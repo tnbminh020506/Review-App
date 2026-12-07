@@ -1,0 +1,7 @@
+{
+  "id": "IntroML",
+  "title": "Nhập môn Học máy",
+  "bank": "cau-hoi-cuoi-ky-hoc-may.json",
+  "answers": "answers.json",
+  "essays": "essays.json"
+}

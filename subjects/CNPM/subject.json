@@ -1,0 +1,7 @@
+{
+  "id": "CNPM",
+  "title": "Nhập môn Công nghệ phần mềm",
+  "bank": "questions.json",
+  "answers": "answers.json",
+  "essays": "essays.json"
+}
