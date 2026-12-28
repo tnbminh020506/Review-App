@@ -41,9 +41,8 @@ class Subject:
         if bank.get('subjectId') != self.id or len(self.chapter_ids) != len(self.chapters):
             raise ValueError(f'{manifest}: môn học hoặc mã chương không hợp lệ.')
 
-        questions = bank.get('questions', [])
-        if 'exams' in bank:
-            questions = [q for exam in bank['exams'] for q in exam['questions']]
+        questions = [q for exam in bank.get('exams', []) for q in exam['questions']]
+        questions.extend(bank.get('questions', []))
         self.questions = {q['id']: q for q in questions}
         if len(self.questions) != len(questions):
             raise ValueError(f'{manifest}: mã câu hỏi bị trùng.')
@@ -62,13 +61,6 @@ class Subject:
         self.answer_version = key.get('version')
         self.answers = key.get('answers', {})
         self.excluded = key.get('excluded', {})
-        explanation_path = self.directory / 'explanations.json'
-        self.explanations = read_json(explanation_path) if explanation_path.is_file() else {}
-        if set(self.explanations) - self.questions.keys() or any(
-            not isinstance(entry, dict) or not isinstance(entry.get('text'), str)
-            or not entry['text'].strip() for entry in self.explanations.values()
-        ):
-            raise ValueError(f'{explanation_path}: mã câu hoặc nội dung giải thích không hợp lệ.')
         if key and key['subjectId'] != self.id:
             raise ValueError(f'{manifest}: tệp đáp án thuộc môn khác.')
         for question_id, answer in self.answers.items():
@@ -78,6 +70,14 @@ class Subject:
                     or set(answer) - {o['id'] for o in q['options']}
                     or (q['type'] != 'multiple_choice' and len(answer) != 1)):
                 raise ValueError(f'{manifest}: đáp án không hợp lệ cho {question_id}.')
+
+        explanation_path = self.directory / 'explanations.json'
+        self.explanations = read_json(explanation_path) if explanation_path.is_file() else {}
+        if (not isinstance(self.explanations, dict)
+                or self.explanations.keys() - self.questions.keys()
+                or any(not isinstance(entry, dict) or not isinstance(entry.get('text'), str)
+                       or not entry['text'].strip() for entry in self.explanations.values())):
+            raise ValueError(f'{explanation_path}: mã câu hoặc nội dung giải thích không hợp lệ.')
 
         essays = read_json(manifest.parent / config['essays'])
         self.essays = essays['questions']
@@ -121,12 +121,13 @@ class Subject:
 
     def snapshot(self, question):
         question_id = question['id']
-        public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media')
+        public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media', 'difficulty')
         public = {field: question[field] for field in public_fields if field in question}
         public['gradable'] = question_id in self.answers
-        if question_id in self.excluded:
-            public['gradingNote'] = self.excluded[question_id]
         snapshot = {'question': public, 'correct': self.answers.get(question_id)}
+        if question_id in self.excluded:
+            destination = snapshot if question_id in self.explanations else public
+            destination['gradingNote'] = self.excluded[question_id]
         if question_id in self.explanations:
             snapshot['explanation'] = self.explanations[question_id]
         if 'referenceMedia' in question:

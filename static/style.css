@@ -165,8 +165,11 @@ h3 { font-size: 1.04rem; letter-spacing: -.015em; }
 .option.incorrect .option-id { color: var(--rust); }
 .option.incorrect input { accent-color: #ac4039; }
 .answer-explanation {
-  padding: .85rem 1rem; border: 1px solid var(--line); border-radius: 8px;
-  background: var(--paper); overflow-wrap: anywhere;
+  padding: .85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  overflow-wrap: anywhere;
 }
 .answer-explanation h4 { margin: 0 0 .4rem; }
 .answer-explanation p { margin: 0; white-space: pre-line; }

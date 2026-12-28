@@ -330,11 +330,14 @@ function renderQuiz(main) {
   const correct = attempt.correctAnswers?.[question.id] || [];
   const selected = attempt.answers[question.id] || [];
   const rule = question.type === 'multiple_choice' ? 'Chọn tất cả phương án phù hợp' : 'Chọn một phương án';
+  const difficulty = { easy: 'Dễ', medium: 'Vừa', hard: 'Khó' }[question.difficulty];
   const questionHeading = element('h3', { id: 'question-heading', tabindex: -1, class: 'question-count' },
     'Câu ' + (state.index + 1) + '/' + attempt.total);
   const card = element('article', { class: 'card question' }, element('div', { class: 'question-top' },
     questionHeading,
-    element('span', { class: 'muted small' }, state.subject.chapters.find(chapter => chapter.id === question.chapterId)?.title || ''),
+    element('span', { class: 'muted small' },
+      [state.subject.chapters.find(chapter => chapter.id === question.chapterId)?.title, difficulty]
+        .filter(Boolean).join(' · ')),
   ));
   appendPrompt(card, question);
   if (question.note && (!submitted || question.note !== question.explanation?.text)) {
@@ -375,10 +378,10 @@ function renderQuiz(main) {
       (attempt.answerLabel || 'Đáp án') + ' · ' + correct.join(', '),
     ));
   }
-  if (!question.gradable) {
+  if (!question.gradable && !(submitted && question.explanation)) {
     card.append(element('p', { class: 'muted small' }, question.gradingNote || 'Câu này chưa có đáp án để tính điểm.'));
   }
-  if (submitted && attempt.subjectId !== 'IntroML') {
+  if (submitted && (question.explanation || attempt.subjectId !== 'IntroML')) {
     const explanation = question.explanation;
     const detail = element('section', { class: 'answer-explanation' },
       element('h4', {}, explanation?.kind === 'review' ? 'Ghi chú giải thích và rà soát' : 'Giải thích'),
@@ -405,6 +408,12 @@ function renderQuiz(main) {
       element('h3', {}, attempt.score == null ? 'Đã nộp bài' : attempt.score + '/' + attempt.gradable + ' câu đúng'),
       element('p', { class: 'small muted' }, explanation),
     ));
+    if (attempt.incompleteSourceNotes?.length) {
+      main.append(element('section', { class: 'answer-explanation' },
+        element('h4', {}, 'Câu thiếu dữ kiện trong đề gốc'),
+        ...attempt.incompleteSourceNotes.map(note => element('p', {}, note.id + ' · ' + note.text)),
+      ));
+    }
   } else {
     const submit = button('Nộp bài', submitQuiz);
     const hint = element('p', { class: 'small muted', role: 'status' });

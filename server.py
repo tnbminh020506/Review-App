@@ -104,22 +104,38 @@ def attempt_detail(row, subject=None):
             question = item['question']
             if 'referenceMedia' in item:
                 question['referenceMedia'] = item['referenceMedia']
+            if 'gradingNote' in item:
+                question['gradingNote'] = item['gradingNote']
             explanation = item.get('explanation')
             if not explanation and subject and question['id'] in subject.explanations:
                 current = subject.questions[question['id']]
-                if all(question.get(field) == current.get(field) for field in
-                       ('prompt', 'options', 'type', 'media', 'tables', 'referenceMedia')) and (
-                    set(item['correct'] or []) == set(subject.answers.get(question['id'], []))
-                ):
+                same_question = all(question.get(field) == current.get(field) for field in
+                                    ('prompt', 'options', 'type', 'media', 'tables', 'referenceMedia'))
+                same_answer = set(item['correct'] or []) == set(subject.answers.get(question['id'], []))
+                if same_question and same_answer:
                     explanation = subject.explanations[question['id']]
             if explanation:
                 question['explanation'] = explanation
+    elif subject:
+        for item in questions:
+            question = item['question']
+            if question['id'] in subject.explanations:
+                question.pop('gradingNote', None)
     response = {**summarize(row), 'questions': [item['question'] for item in questions],
                 'answers': json.loads(row['answers'])}
     if row['submitted_at'] is not None:
         response['correctAnswers'] = {
             item['question']['id']: item['correct'] for item in questions if item['correct'] is not None
         }
+        if subject and row['chapter_id']:
+            notes = [
+                {'id': q['id'], 'text': subject.explanations[q['id']]['text']}
+                for q in subject.questions.values()
+                if q['chapterId'] == row['chapter_id'] and not q.get('isComplete', True)
+                and q['id'] in subject.explanations
+            ]
+            if notes:
+                response['incompleteSourceNotes'] = notes
     return response
 
 
