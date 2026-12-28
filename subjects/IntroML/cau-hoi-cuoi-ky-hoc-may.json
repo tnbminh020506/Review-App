@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "title": "Ngân hàng câu hỏi cuối kỳ Học máy",
-  "questionCount": 500,
+  "questionCount": 628,
   "exams": [
     {
       "id": "20211",
@@ -44,7 +44,9 @@
             "questionNumber": 2
           },
           "subjectId": "IntroML",
-          "chapterId": "clustering"
+          "chapterId": "clustering",
+          "difficulty": "medium",
+          "questionKind": "exercise"
         },
         {
           "id": "20211-q03",
@@ -73,7 +75,9 @@
             "questionNumber": 3
           },
           "subjectId": "IntroML",
-          "chapterId": "neural-networks"
+          "chapterId": "neural-networks",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q04",
@@ -139,7 +143,9 @@
             "questionNumber": 5
           },
           "subjectId": "IntroML",
-          "chapterId": "bayesian-models"
+          "chapterId": "bayesian-models",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q06",
@@ -168,7 +174,9 @@
             "questionNumber": 6
           },
           "subjectId": "IntroML",
-          "chapterId": "decision-trees"
+          "chapterId": "decision-trees",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q07",
@@ -230,7 +238,9 @@
             "questionNumber": 8
           },
           "subjectId": "IntroML",
-          "chapterId": "generalization"
+          "chapterId": "generalization",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q09",
@@ -255,7 +265,9 @@
             "questionNumber": 9
           },
           "subjectId": "IntroML",
-          "chapterId": "linear-regression"
+          "chapterId": "linear-regression",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q10",
@@ -358,7 +370,9 @@
             "questionNumber": 12
           },
           "subjectId": "IntroML",
-          "chapterId": "linear-regression"
+          "chapterId": "linear-regression",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q13",
@@ -519,7 +533,9 @@
             "questionNumber": 17
           },
           "subjectId": "IntroML",
-          "chapterId": "evaluation"
+          "chapterId": "evaluation",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q18",
@@ -599,7 +615,9 @@
             }
           ],
           "subjectId": "IntroML",
-          "chapterId": "knn"
+          "chapterId": "knn",
+          "difficulty": "medium",
+          "questionKind": "exercise"
         },
         {
           "id": "20211-q19",
@@ -665,7 +683,9 @@
             "questionNumber": 20
           },
           "subjectId": "IntroML",
-          "chapterId": "bayesian-models"
+          "chapterId": "bayesian-models",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q21",
@@ -760,7 +780,9 @@
             "questionNumber": 23
           },
           "subjectId": "IntroML",
-          "chapterId": "generalization"
+          "chapterId": "generalization",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q24",
@@ -830,7 +852,9 @@
             "questionNumber": 25
           },
           "subjectId": "IntroML",
-          "chapterId": "bayesian-models"
+          "chapterId": "bayesian-models",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q26",
@@ -954,7 +978,9 @@
             "questionNumber": 29
           },
           "subjectId": "IntroML",
-          "chapterId": "association-rules"
+          "chapterId": "association-rules",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q30",
@@ -983,7 +1009,9 @@
             "questionNumber": 30
           },
           "subjectId": "IntroML",
-          "chapterId": "association-rules"
+          "chapterId": "association-rules",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q31",
@@ -1116,7 +1144,9 @@
             }
           ],
           "subjectId": "IntroML",
-          "chapterId": "association-rules"
+          "chapterId": "association-rules",
+          "difficulty": "hard",
+          "questionKind": "exercise"
         },
         {
           "id": "20211-q34",
@@ -1145,7 +1175,9 @@
             "questionNumber": 34
           },
           "subjectId": "IntroML",
-          "chapterId": "linear-regression"
+          "chapterId": "linear-regression",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q35",
@@ -1319,7 +1351,9 @@
             "questionNumber": 40
           },
           "subjectId": "IntroML",
-          "chapterId": "preprocessing"
+          "chapterId": "preprocessing",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q41",
@@ -1348,7 +1382,9 @@
             "questionNumber": 41
           },
           "subjectId": "IntroML",
-          "chapterId": "svm"
+          "chapterId": "svm",
+          "difficulty": "hard",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q42",
@@ -1435,7 +1471,9 @@
             "questionNumber": 44
           },
           "subjectId": "IntroML",
-          "chapterId": "evaluation"
+          "chapterId": "evaluation",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20211-q45",
@@ -1472,7 +1510,9 @@
             "questionNumber": 45
           },
           "subjectId": "IntroML",
-          "chapterId": "evaluation"
+          "chapterId": "evaluation",
+          "difficulty": "medium",
+          "questionKind": "theory"
         }
       ]
     },
@@ -1513,7 +1553,9 @@
             "questionNumber": 1
           },
           "subjectId": "IntroML",
-          "chapterId": "foundations"
+          "chapterId": "foundations",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q02",
@@ -1604,7 +1646,9 @@
             "questionNumber": 4
           },
           "subjectId": "IntroML",
-          "chapterId": "generalization"
+          "chapterId": "generalization",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q05",
@@ -1707,7 +1751,9 @@
             "questionNumber": 7
           },
           "subjectId": "IntroML",
-          "chapterId": "clustering"
+          "chapterId": "clustering",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q08",
@@ -2351,7 +2397,9 @@
             "questionNumber": 24
           },
           "subjectId": "IntroML",
-          "chapterId": "bayesian-models"
+          "chapterId": "bayesian-models",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q25",
@@ -2496,7 +2544,9 @@
             "questionNumber": 29
           },
           "subjectId": "IntroML",
-          "chapterId": "svm"
+          "chapterId": "svm",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q31",
@@ -2723,7 +2773,9 @@
             "questionNumber": 37
           },
           "subjectId": "IntroML",
-          "chapterId": "foundations"
+          "chapterId": "foundations",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20212-q38",
@@ -3033,7 +3085,9 @@
             "questionNumber": 22
           },
           "subjectId": "IntroML",
-          "chapterId": "association-rules"
+          "chapterId": "association-rules",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20221-p08",
@@ -3095,7 +3149,9 @@
             "questionNumber": 30
           },
           "subjectId": "IntroML",
-          "chapterId": "foundations"
+          "chapterId": "foundations",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20221-p10",
@@ -3224,7 +3280,9 @@
             "questionNumber": 31
           },
           "subjectId": "IntroML",
-          "chapterId": "svm"
+          "chapterId": "svm",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20221-p16",
@@ -3310,7 +3368,9 @@
             }
           ],
           "subjectId": "IntroML",
-          "chapterId": "decision-trees"
+          "chapterId": "decision-trees",
+          "difficulty": "hard",
+          "questionKind": "exercise"
         },
         {
           "id": "20221-p17",
@@ -3576,7 +3636,9 @@
             ]
           },
           "subjectId": "IntroML",
-          "chapterId": "knn"
+          "chapterId": "knn",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20221-p26",
@@ -3610,7 +3672,9 @@
             "questionNumber": 33
           },
           "subjectId": "IntroML",
-          "chapterId": "neural-networks"
+          "chapterId": "neural-networks",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20221-p28",
@@ -3795,7 +3859,9 @@
             }
           ],
           "subjectId": "IntroML",
-          "chapterId": "evaluation"
+          "chapterId": "evaluation",
+          "difficulty": "medium",
+          "questionKind": "exercise"
         },
         {
           "id": "20221-p35",
@@ -4114,7 +4180,9 @@
             "questionId": "b1b2bc"
           },
           "subjectId": "IntroML",
-          "chapterId": "preprocessing"
+          "chapterId": "preprocessing",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20222-c96b71",
@@ -4271,7 +4339,9 @@
             "questionId": "532c0d"
           },
           "subjectId": "IntroML",
-          "chapterId": "generalization"
+          "chapterId": "generalization",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20222-e6aa98",
@@ -5024,7 +5094,9 @@
             "questionId": "16ad1d"
           },
           "subjectId": "IntroML",
-          "chapterId": "decision-trees"
+          "chapterId": "decision-trees",
+          "difficulty": "medium",
+          "questionKind": "theory"
         },
         {
           "id": "20222-3a5111",
@@ -5116,7 +5188,9 @@
             "questionId": "54d929"
           },
           "subjectId": "IntroML",
-          "chapterId": "neural-networks"
+          "chapterId": "neural-networks",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20222-59f1a9",
@@ -5344,7 +5418,9 @@
             "questionId": "31c916"
           },
           "subjectId": "IntroML",
-          "chapterId": "clustering"
+          "chapterId": "clustering",
+          "difficulty": "medium",
+          "questionKind": "exercise"
         },
         {
           "id": "20222-9bc723",
@@ -6046,7 +6122,9 @@
             "questionId": "689d83"
           },
           "subjectId": "IntroML",
-          "chapterId": "preprocessing"
+          "chapterId": "preprocessing",
+          "difficulty": "easy",
+          "questionKind": "theory"
         },
         {
           "id": "20242-de2dc4",
@@ -6884,7 +6962,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-02",
@@ -6944,7 +7023,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-04",
@@ -6974,7 +7054,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-05",
@@ -7004,7 +7085,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-06",
@@ -7034,7 +7116,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-07",
@@ -7124,7 +7207,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-10",
@@ -7154,7 +7238,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "medium"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-11",
@@ -7184,7 +7269,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-12",
@@ -7244,7 +7330,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "medium"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-14",
@@ -7274,7 +7361,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-15",
@@ -7304,7 +7392,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-16",
@@ -7334,7 +7423,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-17",
@@ -7364,7 +7454,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c01-18",
@@ -7394,7 +7485,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "foundations",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-01",
@@ -7424,7 +7516,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-02",
@@ -7454,7 +7547,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-03",
@@ -7484,7 +7578,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-04",
@@ -7514,7 +7609,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-05",
@@ -7544,7 +7640,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-06",
@@ -7574,7 +7671,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-07",
@@ -7604,7 +7702,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c02-08",
@@ -7664,7 +7763,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c02-10",
@@ -7724,7 +7824,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c02-12",
@@ -7754,7 +7855,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-13",
@@ -7814,7 +7916,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-15",
@@ -7844,7 +7947,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c02-16",
@@ -7874,7 +7978,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-17",
@@ -7904,7 +8009,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-18",
@@ -7968,7 +8074,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-20",
@@ -7998,7 +8105,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-21",
@@ -8058,7 +8166,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-23",
@@ -8088,7 +8197,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "preprocessing",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c02-24",
@@ -8148,7 +8258,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-02",
@@ -8178,7 +8289,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-03",
@@ -8208,7 +8320,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-04",
@@ -8242,7 +8355,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-05",
@@ -8272,7 +8386,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-06",
@@ -8302,7 +8417,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-07",
@@ -8332,7 +8448,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c03-08",
@@ -8392,7 +8509,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-10",
@@ -8452,7 +8570,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c03-12",
@@ -8512,7 +8631,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-14",
@@ -8542,7 +8662,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-15",
@@ -8572,7 +8693,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-16",
@@ -8602,7 +8724,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-17",
@@ -8632,7 +8755,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-18",
@@ -8662,7 +8786,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c03-19",
@@ -8692,7 +8817,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-20",
@@ -8722,7 +8848,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c03-21",
@@ -8782,7 +8909,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "generalization",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-01",
@@ -8811,7 +8939,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-02",
@@ -8840,7 +8969,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-03",
@@ -8869,7 +8999,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-04",
@@ -8898,7 +9029,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-05",
@@ -8927,7 +9059,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-06",
@@ -8956,7 +9089,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-07",
@@ -8985,7 +9119,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-08",
@@ -9043,7 +9178,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-10",
@@ -9072,7 +9208,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-11",
@@ -9101,7 +9238,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-12",
@@ -9130,7 +9268,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-13",
@@ -9159,7 +9298,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-14",
@@ -9188,7 +9328,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-15",
@@ -9217,7 +9358,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-16",
@@ -9246,7 +9388,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-17",
@@ -9304,7 +9447,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-19",
@@ -9333,7 +9477,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-20",
@@ -9362,7 +9507,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-21",
@@ -9391,7 +9537,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-22",
@@ -9420,7 +9567,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-23",
@@ -9449,7 +9597,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c04-24",
@@ -9478,7 +9627,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "linear-regression",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c04-25",
@@ -9565,7 +9715,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-02",
@@ -9594,7 +9745,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-03",
@@ -9623,7 +9775,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-04",
@@ -9652,7 +9805,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-05",
@@ -9681,7 +9835,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-06",
@@ -9710,7 +9865,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-07",
@@ -9743,7 +9899,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "easy"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-08",
@@ -9772,7 +9929,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-09",
@@ -9801,7 +9959,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-10",
@@ -9830,7 +9989,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-11",
@@ -9888,7 +10048,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-13",
@@ -9917,7 +10078,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-14",
@@ -9975,7 +10137,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-16",
@@ -10004,7 +10167,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-17",
@@ -10033,7 +10197,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-18",
@@ -10062,7 +10227,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-19",
@@ -10091,7 +10257,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-20",
@@ -10149,7 +10316,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-22",
@@ -10178,7 +10346,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c05-23",
@@ -10236,7 +10405,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-25",
@@ -10265,7 +10435,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-26",
@@ -10294,7 +10465,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-27",
@@ -10323,7 +10495,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "evaluation",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c05-28",
@@ -10381,7 +10554,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-02",
@@ -10410,7 +10584,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-03",
@@ -10443,7 +10618,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "easy"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-04",
@@ -10472,7 +10648,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-05",
@@ -10501,7 +10678,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-06",
@@ -10530,7 +10708,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-07",
@@ -10617,7 +10796,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-10",
@@ -10646,7 +10826,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-11",
@@ -10675,7 +10856,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-12",
@@ -10704,7 +10886,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-13",
@@ -10733,7 +10916,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-14",
@@ -10762,7 +10946,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-15",
@@ -10791,7 +10976,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-16",
@@ -10849,7 +11035,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c06-18",
@@ -10878,7 +11065,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-19",
@@ -10907,7 +11095,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c06-20",
@@ -10936,7 +11125,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "knn",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-01",
@@ -10965,7 +11155,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-02",
@@ -10994,7 +11185,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-03",
@@ -11023,7 +11215,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-04",
@@ -11052,7 +11245,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-05",
@@ -11081,7 +11275,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-06",
@@ -11110,7 +11305,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-07",
@@ -11139,7 +11335,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-08",
@@ -11168,7 +11365,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-09",
@@ -11255,7 +11453,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-12",
@@ -11284,7 +11483,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-13",
@@ -11342,7 +11542,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-15",
@@ -11371,7 +11572,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-16",
@@ -11400,7 +11602,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-17",
@@ -11429,7 +11632,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-18",
@@ -11458,7 +11662,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-19",
@@ -11487,7 +11692,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-20",
@@ -11516,7 +11722,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-21",
@@ -11578,7 +11785,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c07-23",
@@ -11636,7 +11844,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c07-25",
@@ -11665,7 +11874,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "decision-trees",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-01",
@@ -11694,7 +11904,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-02",
@@ -11723,7 +11934,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-03",
@@ -11752,7 +11964,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-04",
@@ -11781,7 +11994,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-05",
@@ -11810,7 +12024,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-06",
@@ -11868,7 +12083,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c08-08",
@@ -11926,7 +12142,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c08-10",
@@ -11955,7 +12172,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c08-11",
@@ -12042,7 +12260,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-14",
@@ -12075,7 +12294,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-15",
@@ -12162,7 +12382,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-18",
@@ -12191,7 +12412,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c08-19",
@@ -12220,7 +12442,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c08-20",
@@ -12249,7 +12472,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-21",
@@ -12278,7 +12502,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-22",
@@ -12307,7 +12532,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c08-23",
@@ -12336,7 +12562,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "clustering",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-01",
@@ -12365,7 +12592,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-02",
@@ -12394,7 +12622,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-03",
@@ -12423,7 +12652,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-04",
@@ -12452,7 +12682,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-05",
@@ -12481,7 +12712,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-06",
@@ -12510,7 +12742,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-07",
@@ -12539,7 +12772,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-08",
@@ -12568,7 +12802,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-09",
@@ -12597,7 +12832,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-10",
@@ -12626,7 +12862,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-11",
@@ -12655,7 +12892,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-12",
@@ -12684,7 +12922,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-13",
@@ -12742,7 +12981,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-15",
@@ -12800,7 +13040,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-17",
@@ -12833,7 +13074,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "medium"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-18",
@@ -12862,7 +13104,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-19",
@@ -12891,7 +13134,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-20",
@@ -12949,7 +13193,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-22",
@@ -12978,7 +13223,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c09-23",
@@ -13007,7 +13253,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c09-24",
@@ -13036,7 +13283,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "bayesian-models",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-01",
@@ -13065,7 +13313,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-02",
@@ -13094,7 +13343,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-03",
@@ -13123,7 +13373,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-04",
@@ -13152,7 +13403,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-05",
@@ -13181,7 +13433,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-06",
@@ -13239,7 +13492,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c10-08",
@@ -13268,7 +13522,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c10-09",
@@ -13297,7 +13552,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c10-10",
@@ -13326,7 +13582,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-11",
@@ -13355,7 +13612,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-12",
@@ -13413,7 +13671,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c10-14",
@@ -13442,7 +13701,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-15",
@@ -13475,7 +13735,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-16",
@@ -13504,7 +13765,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-17",
@@ -13533,7 +13795,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c10-18",
@@ -13562,7 +13825,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "em-gmm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-01",
@@ -13591,7 +13855,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-02",
@@ -13620,7 +13885,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-03",
@@ -13649,7 +13915,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-04",
@@ -13678,7 +13945,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-05",
@@ -13707,7 +13975,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-06",
@@ -13736,7 +14005,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-07",
@@ -13769,7 +14039,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "easy"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-08",
@@ -13798,7 +14069,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-09",
@@ -13827,7 +14099,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "easy",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-10",
@@ -13856,7 +14129,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-11",
@@ -13885,7 +14159,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-12",
@@ -13943,7 +14218,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-14",
@@ -14001,7 +14277,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-16",
@@ -14030,7 +14307,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-17",
@@ -14059,7 +14337,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-18",
@@ -14088,7 +14367,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-19",
@@ -14117,7 +14397,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-20",
@@ -14175,7 +14456,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c11-22",
@@ -14204,7 +14486,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-23",
@@ -14233,7 +14516,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "neural-networks",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c11-24",
@@ -14320,7 +14604,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-02",
@@ -14349,7 +14634,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-03",
@@ -14378,7 +14664,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-04",
@@ -14407,7 +14694,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-05",
@@ -14436,7 +14724,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-06",
@@ -14465,7 +14754,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-07",
@@ -14494,7 +14784,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-08",
@@ -14523,7 +14814,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-09",
@@ -14552,7 +14844,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-10",
@@ -14610,7 +14903,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-12",
@@ -14639,7 +14933,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-13",
@@ -14668,7 +14963,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-14",
@@ -14697,7 +14993,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-15",
@@ -14726,7 +15023,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c12-16",
@@ -14784,7 +15082,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-18",
@@ -14842,7 +15141,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-20",
@@ -14871,7 +15171,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-21",
@@ -14900,7 +15201,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-22",
@@ -14962,7 +15264,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c12-24",
@@ -14991,7 +15294,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "svm",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-01",
@@ -15020,7 +15324,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-02",
@@ -15049,7 +15354,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-03",
@@ -15078,7 +15384,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-04",
@@ -15107,7 +15414,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-05",
@@ -15136,7 +15444,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-06",
@@ -15165,7 +15474,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "easy"
+      "difficulty": "easy",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-07",
@@ -15194,7 +15504,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-08",
@@ -15223,7 +15534,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-09",
@@ -15252,7 +15564,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-10",
@@ -15281,7 +15594,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-11",
@@ -15310,7 +15624,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-12",
@@ -15339,7 +15654,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-13",
@@ -15397,7 +15713,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "medium"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-15",
@@ -15484,7 +15801,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-18",
@@ -15513,7 +15831,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-19",
@@ -15546,7 +15865,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-20",
@@ -15575,7 +15895,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-21",
@@ -15604,7 +15925,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
     },
     {
       "id": "introml-practice-c13-22",
@@ -15633,7 +15955,8 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "medium",
+      "questionKind": "exercise"
     },
     {
       "id": "introml-practice-c13-23",
@@ -15662,7 +15985,4007 @@
       },
       "subjectId": "IntroML",
       "chapterId": "association-rules",
-      "difficulty": "hard"
+      "difficulty": "hard",
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c01-01",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Một sàn chỉ ghi nhận giao dịch gian lận từ các đơn mà hệ thống cũ đã chuyển cho người duyệt. Nhóm muốn so sánh recall mô hình cũ và mới trên toàn bộ đơn. Cách thu thập nhãn nào cho phép so sánh hai mô hình mà không giả sử các đơn chưa duyệt đều hợp lệ?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Duyệt một mẫu xác suất từ toàn bộ đơn, ghi xác suất lấy mẫu, rồi ước lượng TP và FN có trọng số nghịch đảo xác suất."
+        },
+        {
+          "id": "B",
+          "text": "Duyệt thêm các đơn được cả hai mô hình đánh dấu, rồi đo recall trên các đơn này."
+        },
+        {
+          "id": "C",
+          "text": "Dùng nhãn hiện có, cân bằng số mẫu gian lận và hợp lệ trước khi đo recall."
+        },
+        {
+          "id": "D",
+          "text": "Duyệt thêm các đơn mà hai mô hình bất đồng, rồi dùng số gian lận tìm được làm mẫu số."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c01-02",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Một hệ thống đưa mã giảm giá cho 10% khách. Hai phân khúc có cùng chi phí gửi. Trong thử nghiệm ngẫu nhiên, tỷ lệ mua ở nhóm nhận/không nhận là A: 46%/45%, B: 25%/17%. Nếu mục tiêu chỉ là tăng số lượt mua và còn đủ khách B để dùng ngân sách, nên làm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chia đều ngân sách vì thử nghiệm chỉ xác định được tỷ lệ mua, chưa so sánh được tác động."
+        },
+        {
+          "id": "B",
+          "text": "Ưu tiên B vì mức tăng ước lượng là 8 điểm phần trăm so với 1 của A."
+        },
+        {
+          "id": "C",
+          "text": "Ưu tiên A vì tỷ lệ mua khi được gửi là 46%."
+        },
+        {
+          "id": "D",
+          "text": "Ưu tiên A vì nhóm đối chứng của A mua nhiều hơn."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c01-03",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Dự báo một khách có hủy trong 30 ngày kể từ ngày chấm điểm. Ngày khóa dữ liệu là 30/6 và lịch sử quan sát liên tục đến hết ngày đó. Để tạo tập nhãn nhị phân mà không thêm giả định về tương lai, cách nào hợp lý nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rút cửa sổ theo dõi của mọi mẫu về số ngày còn lại ứng với từng mốc."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ lấy các mốc chấm điểm có đủ 30 ngày theo dõi, đồng thời giữ đặc trưng tại mốc chấm điểm."
+        },
+        {
+          "id": "C",
+          "text": "Giữ toàn bộ ca hủy sớm, bỏ riêng các ca chưa hủy tại các mốc cuối."
+        },
+        {
+          "id": "D",
+          "text": "Giữ mọi mốc và gán âm nếu chưa quan sát thấy hủy."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c02-01",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Một pipeline điền median rồi chuẩn hóa z-score. Fold train có x=[0,2,4,thiếu], validation có x=[8,thiếu]. Dùng độ lệch chuẩn tổng thể. Sau transform, hai giá trị validation lần lượt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "√6 và 0."
+        },
+        {
+          "id": "B",
+          "text": "3 và 0."
+        },
+        {
+          "id": "C",
+          "text": "1 và −1."
+        },
+        {
+          "id": "D",
+          "text": "3√2 và 0."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c02-02",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Một hệ thống dự đoán lúc 9h. Trường số dư được đo lúc 8h nhưng đôi khi đến kho lúc 11h. Bản huấn luyện hiện join theo thời điểm đo. Bản phục dựng nào nhất quán nhất với dữ liệu hệ thống thật nhận lúc 9h?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ xét bản ghi có cả thời điểm đo và thời điểm đến không muộn hơn 9h, rồi lấy bản ghi hợp lệ mới nhất theo thời điểm đo."
+        },
+        {
+          "id": "B",
+          "text": "Join theo thời điểm đo, sau đó chia tập theo thời gian."
+        },
+        {
+          "id": "C",
+          "text": "Lấy bản ghi đến trước 9h mà không kiểm tra thời điểm hiệu lực của số dư."
+        },
+        {
+          "id": "D",
+          "text": "Chọn bản ghi gần 9h nhất theo thời điểm đến, cho phép bản ghi đến từ hai phía của 9h."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c02-03",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Một biến định danh được mã hóa bằng tỷ lệ nhãn dương theo nhóm. Để kiểm thử trên các nhóm có thể xuất hiện lần đầu, quy trình nào tạo đặc trưng train mà nhãn của mỗi dòng không tự đi vào giá trị mã hóa của chính dòng đó?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tạo encoding ngoài fold trong train, dùng ánh xạ fit trên toàn train cho validation và dùng prior train cho nhóm lạ."
+        },
+        {
+          "id": "B",
+          "text": "Dùng encoding ngoài fold cho train, sau đó tính tỷ lệ từ nhãn validation để xử lý nhóm mới."
+        },
+        {
+          "id": "C",
+          "text": "Fit trên cả train và validation nhưng bỏ nhãn từng dòng khi biến đổi dòng đó."
+        },
+        {
+          "id": "D",
+          "text": "Fit ánh xạ trên train, dùng cùng ánh xạ để biến đổi train và validation."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c03-01",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Giữ nguyên họ mô hình. Khi tăng train từ 10 nghìn lên 100 nghìn mẫu, loss train tăng từ 0,09 lên 0,16 và loss validation giảm từ 0,31 xuống 0,17. Một đường cơ sở được xác minh đạt khoảng 0,08 trên cùng phân phối. Bước nào trực tiếp kiểm tra giả thuyết họ hiện tại quá hạn chế?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng phạt cho họ hiện tại đến khi khoảng cách train–validation bằng 0."
+        },
+        {
+          "id": "B",
+          "text": "Tăng thêm dữ liệu rồi kết luận nếu khoảng cách train–validation tiếp tục thu hẹp."
+        },
+        {
+          "id": "C",
+          "text": "So sánh với một họ linh hoạt hơn, kiểm soát regularization và ngân sách tìm kiếm trên cùng cách chia."
+        },
+        {
+          "id": "D",
+          "text": "Chọn lại checkpoint dựa trên loss train của tập nhỏ hơn."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c03-02",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Hai họ H1⊂H2 có cực tiểu loss train lần lượt 0,20 và 0,14. Khi dùng chung λ>0, nghiệm được chọn trong H2 lại có loss train 0,23 và trong H1 là 0,21. Điều nào có thể giải thích kết quả dù tối ưu chính xác?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nghiệm H2 có penalty đủ thấp để tổng loss+λ×penalty không vượt nghiệm H1."
+        },
+        {
+          "id": "B",
+          "text": "H2 phải có tổng mục tiêu lớn hơn vì loss tại nghiệm lớn hơn."
+        },
+        {
+          "id": "C",
+          "text": "Cực tiểu loss không phạt của H2 phải tăng lên trên 0,23 khi thêm phạt."
+        },
+        {
+          "id": "D",
+          "text": "Tính lồng nhau bảo đảm cả loss và penalty của nghiệm H2 cùng không tăng."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c03-03",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Một nhóm thử 100 cấu hình trên cùng validation. Điểm của cấu hình thắng cao hơn mô hình chuẩn 0,7 điểm phần trăm, nhưng chênh lệch qua các seed khoảng 1 điểm. Thiết kế nào cho bằng chứng đáng tin cậy hơn về mức cải thiện của quy trình chọn mô hình?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đóng băng hai quy trình chọn, chạy chúng trên các fold trong và so sánh theo cặp trên cùng các fold ngoài."
+        },
+        {
+          "id": "B",
+          "text": "Tăng từ 100 lên 200 cấu hình rồi dùng chênh lệch điểm cao nhất để ước lượng cải thiện."
+        },
+        {
+          "id": "C",
+          "text": "Chạy thêm seed cho cấu hình đang thắng rồi lấy seed tốt nhất trên validation cũ."
+        },
+        {
+          "id": "D",
+          "text": "Dùng bootstrap trên điểm validation của cấu hình thắng và coi cấu hình đó đã được ấn định trước."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c04-01",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Hai cột chuẩn hóa giống hệt nhau, khác 0. Một dự đoán đã định yêu cầu tổng hai hệ số bằng s>0. Trong số các cặp hệ số giữ nguyên dự đoán đó, Ridge và LASSO ưu tiên cặp nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả hai chọn duy nhất (s/2,s/2)."
+        },
+        {
+          "id": "B",
+          "text": "Cả hai chỉ chấp nhận hai cặp có một hệ số bằng 0."
+        },
+        {
+          "id": "C",
+          "text": "Ridge chọn (s/2,s/2); LASSO có cả đoạn nghiệm (t,s−t), 0≤t≤s."
+        },
+        {
+          "id": "D",
+          "text": "Ridge chọn một hệ số bằng 0; LASSO chọn duy nhất cặp chia đều."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c04-02",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Xét hồi quy không chặn. Hai cột trực giao, mỗi cột có tổng bình phương 4, và lần lượt có tích vô hướng với y là 6 và 2. Với mục tiêu SSE + 6(abs(w₁)+abs(w₂)), nghiệm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "w₁=1,5 và w₂=0,5."
+        },
+        {
+          "id": "B",
+          "text": "w₁=0 và w₂=0."
+        },
+        {
+          "id": "C",
+          "text": "w₁=0,75 và w₂=0,25."
+        },
+        {
+          "id": "D",
+          "text": "w₁=0,75 và w₂=0."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c04-03",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Một mô hình có hệ số chặn không bị phạt và dùng Ridge. Đổi biến x thành x′=10x+7, các cột khác giữ nguyên. Nếu muốn bài toán mới tương đương về dự đoán và penalty, phải đổi phạt cho riêng hệ số của x′ như thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữ nguyên vì hệ số chặn hấp thụ cả hai phép đổi."
+        },
+        {
+          "id": "B",
+          "text": "Chia hệ số phạt của x′ cho 100."
+        },
+        {
+          "id": "C",
+          "text": "Nhân hệ số phạt của x′ với 10."
+        },
+        {
+          "id": "D",
+          "text": "Nhân hệ số phạt của x′ với 100."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c05-01",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Hệ thống chỉ được duyệt 40 giao dịch mỗi ngày. Với 100 giao dịch dương mỗi ngày, mô hình A có 24 TP trong top 40, B có 22 TP. AUC của A là 0,71, B là 0,85. FN tốn 5 đơn vị và FP tốn 1 đơn vị. Chọn theo chi phí vận hành ngày này.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B vì AUC cao hơn và ngân sách duyệt bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "Hai mô hình cùng chi phí do duyệt đúng 40 mục."
+        },
+        {
+          "id": "C",
+          "text": "B, chi phí 396 thay vì 408."
+        },
+        {
+          "id": "D",
+          "text": "A, chi phí 396 thay vì 408."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c05-02",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Một hãng đánh giá mô hình trên 10.000 bản ghi từ 50 thiết bị. Mục tiêu là báo khoảng bất định cho chênh lệch MAE trên thiết bị mới. Mỗi thiết bị có nhiều bản ghi tương quan mạnh và các thiết bị độc lập. Bootstrap nào phù hợp hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lấy mẫu trong từng thiết bị, giữ nguyên đúng 50 thiết bị ở mọi lượt."
+        },
+        {
+          "id": "B",
+          "text": "Lấy bootstrap bản ghi riêng cho từng mô hình rồi trừ hai MAE."
+        },
+        {
+          "id": "C",
+          "text": "Lấy mẫu 50 thiết bị có hoàn lại, giữ nguyên cụm bản ghi và cặp dự đoán của hai mô hình ở mỗi lần rút."
+        },
+        {
+          "id": "D",
+          "text": "Lấy mẫu 10.000 bản ghi có hoàn lại, giữ cặp dự đoán."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c05-03",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Một mô hình được dùng ở quý sau cho khách mới. Trong dữ liệu, nhiều dòng đến từ cùng khách và tỷ lệ dương đổi theo quý. Cách chia nào mô phỏng đồng thời hai điều kiện triển khai?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Stratified k-fold theo nhãn để phân phối nhãn các fold gần bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "Group k-fold theo khách trên mọi quý, không ràng buộc thứ tự thời gian."
+        },
+        {
+          "id": "C",
+          "text": "Train bằng các quý trước, test ở quý sau chỉ trên khách chưa có trong train."
+        },
+        {
+          "id": "D",
+          "text": "Chia theo quý, cho phép cùng khách ở cả train và test."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c06-01",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Truy vấn (0,0) có ba láng giềng A=(1,2), B=(2,0), C=(3,0). A và C mang nhãn +, B mang nhãn −. Dùng k=3, bỏ phiếu 1/d Euclid sau khi nhân trục y với s>0. Khi nào nhãn + có tổng phiếu lớn hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "s<√3/2."
+        },
+        {
+          "id": "B",
+          "text": "s<√35/2."
+        },
+        {
+          "id": "C",
+          "text": "s>√35/2."
+        },
+        {
+          "id": "D",
+          "text": "Mọi s>0 vì có hai láng giềng +."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c06-02",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Một truy vấn hồi quy có hai bản ghi trùng tọa độ với đích 2 và 10, kế tiếp là các đích 15 và 20 ở khoảng cách 1 và 2. Dùng cả bốn mẫu với trọng số 1/(d+ε), ε>0. Khi ε→0⁺, dự đoán tiến tới đâu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "15."
+        },
+        {
+          "id": "B",
+          "text": "6."
+        },
+        {
+          "id": "C",
+          "text": "11,75."
+        },
+        {
+          "id": "D",
+          "text": "2 hoặc 10 tùy thứ tự dữ liệu."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c06-03",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Một hệ thống KNN trên 200 chiều có tập train rất lớn. Nhóm thay truy vấn chính xác bằng tìm láng giềng xấp xỉ. Cách đánh giá nào phân biệt được lỗi tìm kiếm với lỗi vốn có của bộ phân loại?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ đo tỷ lệ top-k trùng khớp vì mọi láng giềng bị đổi có tác động như nhau."
+        },
+        {
+          "id": "B",
+          "text": "Đổi đồng thời k và bộ mã hóa, rồi so accuracy tổng của hai hệ."
+        },
+        {
+          "id": "C",
+          "text": "Trên cùng truy vấn, đo độ trùng top-k với tìm chính xác và đo chênh lệch loss dự đoán so với KNN chính xác."
+        },
+        {
+          "id": "D",
+          "text": "Chỉ đo accuracy của hệ xấp xỉ rồi so với train accuracy của hệ chính xác."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c07-01",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Hai rừng có cây thành phần với phương sai dự đoán bằng nhau. Rừng A có 20 cây và tương quan cặp 0,2; B có 100 cây và tương quan cặp 0,3. Giả sử tương quan đồng nhất trong mỗi rừng. Phương sai trung bình rừng nào thấp hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai rừng bằng nhau vì phương sai từng cây bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "B, 0,30σ² so với 0,24σ²."
+        },
+        {
+          "id": "C",
+          "text": "A, 0,24σ² so với 0,307σ²."
+        },
+        {
+          "id": "D",
+          "text": "B, 0,01σ² so với 0,05σ²."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c07-02",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Ở gốc có 8 dương, 8 âm. Chia A tạo hai lá kích thước 8, số dương lần lượt 7 và 1. Chia B tạo lá 4 dương thuần và lá 4 dương, 8 âm. So sánh Information Gain và số lỗi train của stump gán nhãn đa số.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "IG ưu tiên B, số lỗi ưu tiên A."
+        },
+        {
+          "id": "B",
+          "text": "IG bằng nhau, số lỗi ưu tiên A."
+        },
+        {
+          "id": "C",
+          "text": "IG ưu tiên A, số lỗi ưu tiên B."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai tiêu chí ưu tiên A."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c07-03",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Dữ liệu có 5 dòng cho mỗi khách. Nhóm dùng OOB theo từng dòng để đánh giá rừng triển khai cho khách mới. Điều chỉnh nào giải quyết trực tiếp nguy cơ điểm quá lạc quan?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng số cây và giữ bootstrap theo dòng."
+        },
+        {
+          "id": "B",
+          "text": "Bootstrap theo khách và dự đoán OOB bằng những cây không lấy bất kỳ dòng nào của khách đó."
+        },
+        {
+          "id": "C",
+          "text": "Phân tầng theo nhãn ở mỗi bootstrap nhưng giữ đơn vị lấy mẫu là dòng."
+        },
+        {
+          "id": "D",
+          "text": "Mỗi dòng dùng đúng một cây OOB ngẫu nhiên để dự đoán."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c08-01",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "Hai cụm 1D đang có n₁=4, μ₁=0 và n₂=6, μ₂=5. Điểm x=2 đang thuộc cụm 1. Nếu thử chuyển riêng x vào cụm 2 và cập nhật cả hai tâm, SSE toàn bộ đổi bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tăng 50/21."
+        },
+        {
+          "id": "B",
+          "text": "Tăng 5."
+        },
+        {
+          "id": "C",
+          "text": "Tăng 8/7."
+        },
+        {
+          "id": "D",
+          "text": "Giảm 50/21."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c08-02",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "K-means 1D chạy trên các điểm 0, 2, 3, 10. Với hai khởi tạo tâm (0,3) và (2,10), chạy Lloyd đến khi gán ổn định. Kết quả nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai bộ tâm cuối trùng nhau nhưng gán điểm 3 khác nhau."
+        },
+        {
+          "id": "B",
+          "text": "Cả hai hội tụ về {0,2} và {3,10}."
+        },
+        {
+          "id": "C",
+          "text": "Cả hai hội tụ về {0,2,3} và {10}."
+        },
+        {
+          "id": "D",
+          "text": "Khởi tạo (0,3) giữ {0} và {2,3,10}; khởi tạo (2,10) cho {0,2,3} và {10}."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c08-03",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "Online K-means đang theo dõi một cụm 1D có tâm 0 và đã nhận 99 điểm. Giả sử 10 điểm tiếp đều có x=10, đều gán vào cụm này. So sánh bước 1/n (n gồm điểm mới) với bước cố định 0,1.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả hai tâm khoảng 1,00 vì bước đầu gần bằng nhau."
+        },
+        {
+          "id": "B",
+          "text": "Tâm lần lượt khoảng 1,00 và 10,00."
+        },
+        {
+          "id": "C",
+          "text": "Tâm lần lượt khoảng 0,92 và 6,51."
+        },
+        {
+          "id": "D",
+          "text": "Tâm lần lượt khoảng 6,51 và 0,92."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c09-01",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Một mô hình cho posterior dương 0,6 trong train có prior dương 0,5. Ở triển khai prior dương là 0,2 và P(x∣y) giữ nguyên. FN tốn 3 lần FP, dự đoán đúng chi phí 0. Với mẫu đó nên quyết định thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự đoán dương vì posterior mới là 3/11 và lớn hơn 1/4."
+        },
+        {
+          "id": "B",
+          "text": "Dự đoán dương vì posterior vẫn là 0,6."
+        },
+        {
+          "id": "C",
+          "text": "Dự đoán âm vì posterior mới là 3/11 và nhỏ hơn 1/2."
+        },
+        {
+          "id": "D",
+          "text": "Dự đoán âm vì posterior mới là 0,15."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c09-02",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Hai lớp có prior bằng nhau. Một tín hiệu quan sát có likelihood ratio 3 ủng hộ +. Tín hiệu thứ hai có likelihood ratio 1/5. Hệ thống vô tình nhập tín hiệu đầu hai lần và Naïve Bayes dùng cả ba cột như độc lập. Dự đoán trước và sau nhân đôi là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Từ + sang −."
+        },
+        {
+          "id": "B",
+          "text": "Vẫn +, vì hai tín hiệu ban đầu triệt tiêu phần yếu hơn."
+        },
+        {
+          "id": "C",
+          "text": "Từ − sang +."
+        },
+        {
+          "id": "D",
+          "text": "Vẫn −, vì tín hiệu thứ hai mạnh hơn 3."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c09-03",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Bernoulli Naïve Bayes xét hai từ độc lập có điều kiện, prior cân bằng. P(w₁ có∣+)=0,8, P(w₂ có∣+)=0,6; phía − lần lượt là 0,4 và 0,1. Văn bản có w₁, không có w₂. Hậu nghiệm của + là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "12/13."
+        },
+        {
+          "id": "B",
+          "text": "4/9."
+        },
+        {
+          "id": "C",
+          "text": "2/3."
+        },
+        {
+          "id": "D",
+          "text": "8/17."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c10-01",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "GMM 1D có 2 thành phần cùng phương sai và prior bằng nhau. Trên x=(0,4,8), trách nhiệm của A sau bước E là (0,9;0,6;0,1). Sau cập nhật trọng số và trung bình, tỷ lệ trọng số A và trung bình A lần lượt là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2 và 2."
+        },
+        {
+          "id": "B",
+          "text": "8/15 và 2."
+        },
+        {
+          "id": "C",
+          "text": "8/15 và 16/15."
+        },
+        {
+          "id": "D",
+          "text": "8/15 và 4."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c10-02",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Một GMM 1D hai thành phần có μₐ=0, μᵦ=4, phương sai chung 1 và πₐ/πᵦ=e². Tại x nào hai thành phần có posterior bằng nhau?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,5."
+        },
+        {
+          "id": "B",
+          "text": "3."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "2,5."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c10-03",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Một triển khai EM bỏ mọi responsibility dưới 0,1 rồi chuẩn hóa lại trước bước M. Log-likelihood quan sát đôi khi giảm dù tối ưu bước M chính xác theo các trọng số đã sửa. Giải thích nào đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Posterior đã bị thay đổi nên cận tại tham số cũ có thể không chặt, khiến tăng Q theo trọng số sửa không bảo đảm tăng likelihood."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ do sai số số học vì mỗi hàng responsibility vẫn cộng thành 1."
+        },
+        {
+          "id": "C",
+          "text": "Likelihood giảm chứng tỏ mô hình đã đạt cực đại toàn cục ở bước trước."
+        },
+        {
+          "id": "D",
+          "text": "Tăng Q bảo đảm tăng likelihood cho mọi trọng số không âm đã chuẩn hóa."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c11-01",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Cho f(x)=w·ReLU(w x)+w x, x=2, w=1, L=(f−1)²/2. Tính dL/dw với w dùng chung ở cả ba vị trí.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "9."
+        },
+        {
+          "id": "B",
+          "text": "12."
+        },
+        {
+          "id": "C",
+          "text": "6."
+        },
+        {
+          "id": "D",
+          "text": "18."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c11-02",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Mạng có 10 mẫu train, mini-batch kích thước 4 và loss trung bình mỗi batch. Giữ tham số cố định để tích lũy gradient toàn tập. Ba gradient trung bình batch là 2, −1, 5 theo thứ tự. Gradient nên dùng là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "7."
+        },
+        {
+          "id": "B",
+          "text": "1,4."
+        },
+        {
+          "id": "C",
+          "text": "2."
+        },
+        {
+          "id": "D",
+          "text": "1,75."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c11-03",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Mạng nhị phân dự đoán p=σ(z)=0,99 trong khi y=0. So sánh độ lớn gradient theo z giữa BCE và loss bình phương (p−y)²/2. Tỉ số BCE/bình phương xấp xỉ bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "10."
+        },
+        {
+          "id": "B",
+          "text": "101."
+        },
+        {
+          "id": "C",
+          "text": "1."
+        },
+        {
+          "id": "D",
+          "text": "0,01."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c12-01",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "SVM dùng mục tiêu ½‖w‖²+CΣ hinge. Nhân đồng đều mọi đầu vào huấn luyện và truy vấn với 3. Muốn giữ bài toán tối ưu tương đương về điểm số f, C mới bằng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "C/3."
+        },
+        {
+          "id": "B",
+          "text": "C/9."
+        },
+        {
+          "id": "C",
+          "text": "C."
+        },
+        {
+          "id": "D",
+          "text": "9C."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c12-02",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Với SVM RBF, nhóm tìm lại C và γ sau khi đổi một cột từ mét sang centimet, các cột khác giữ nguyên. Điều nào đúng về khả năng tái tạo ma trận kernel cũ bằng một γ mới?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luôn được nếu nhân γ với 10.000."
+        },
+        {
+          "id": "B",
+          "text": "Nói chung không thể, vì các khoảng cách bình phương bị đổi khác nhau tùy cặp điểm."
+        },
+        {
+          "id": "C",
+          "text": "Luôn được nếu chia γ cho 10.000."
+        },
+        {
+          "id": "D",
+          "text": "Luôn được bằng chỉnh C mà giữ γ."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "theory"
+    },
+    {
+      "id": "introml-interview-c12-03",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Soft-margin SVM chuẩn có C>0. Xét bốn mẫu với margin yᵢf(xᵢ) lần lượt 1,4; 1; 0,4; −0,2. Mẫu nào chắc chắn có αᵢ=C theo KKT?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ mẫu 4."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ mẫu 2."
+        },
+        {
+          "id": "C",
+          "text": "Mẫu 3 và 4."
+        },
+        {
+          "id": "D",
+          "text": "Mẫu 2, 3 và 4."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c13-01",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Trong 1.000 giỏ, A xuất hiện 200, B xuất hiện 400, AB xuất hiện 120. Sau khi thêm 200 giỏ đều không có A lẫn B, ba chỉ số của luật A→B đổi thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Support giảm, confidence giữ, lift tăng."
+        },
+        {
+          "id": "B",
+          "text": "Support giảm, confidence giảm, lift giữ."
+        },
+        {
+          "id": "C",
+          "text": "Support giảm, confidence giữ, lift giữ."
+        },
+        {
+          "id": "D",
+          "text": "Support giữ, confidence giữ, lift giảm."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c13-02",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Cùng dữ liệu gồm 100 giỏ. AB, AC, BC đều xuất hiện đúng 30 lần. A, B, C mỗi mục xuất hiện đúng 40 lần. Cận dưới chặt của số giỏ chứa ABC là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0."
+        },
+        {
+          "id": "B",
+          "text": "30."
+        },
+        {
+          "id": "C",
+          "text": "10."
+        },
+        {
+          "id": "D",
+          "text": "20."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-interview-c13-03",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Trong sinh luật từ itemset thường xuyên ABCD cố định, confidence của ABC→D dưới ngưỡng. Luật nào chắc chắn cũng dưới ngưỡng theo tính cắt tỉa confidence?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "AB→CD."
+        },
+        {
+          "id": "B",
+          "text": "ACD→B."
+        },
+        {
+          "id": "C",
+          "text": "BCD→A."
+        },
+        {
+          "id": "D",
+          "text": "ABD→C."
+        }
+      ],
+      "difficulty": "hard",
+      "isComplete": true,
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c01-01",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Một dự án muốn dự báo tổng tiền của mỗi đơn trước lúc khách bấm đặt. Dữ liệu có đơn A: 2 dòng với giá cuối 30 và 20, B: 1 dòng giá 80, C: 3 dòng tổng giá cuối 60. Khi đơn là đơn vị dự báo, tập đích huấn luyện gồm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 mẫu có đích giá từng dòng."
+        },
+        {
+          "id": "B",
+          "text": "3 mẫu có đích 50, 80, 60."
+        },
+        {
+          "id": "C",
+          "text": "1 mẫu có đích 190."
+        },
+        {
+          "id": "D",
+          "text": "3 mẫu có đích 25, 80, 20."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c01-02",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Mỗi đơn được chấm lúc tạo và nhãn dương nếu bị trả trong đúng 7 ngày sau. A tạo ngày 1, trả ngày 7; B tạo ngày 2, trả ngày 10; C tạo ngày 4, chưa trả. Dữ liệu đầy đủ đến hết ngày 10. Theo thứ tự A, B, C, gán nhãn gì nếu chỉ dùng mẫu đủ cửa sổ theo dõi?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1, 0, 0"
+        },
+        {
+          "id": "B",
+          "text": "1, 1, 0"
+        },
+        {
+          "id": "C",
+          "text": "1, 0, chưa đủ theo dõi"
+        },
+        {
+          "id": "D",
+          "text": "0, 1, chưa đủ theo dõi"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c01-03",
+      "subjectId": "IntroML",
+      "chapterId": "foundations",
+      "prompt": "Một kho có số hàng bán thực tế theo thứ tự A–E là (2,9,0,4,7). Muốn phát nhãn nhập thêm cho mặt hàng bán ít nhất 5 đơn vị, đồng thời giữ đích gốc để sau này đổi ngưỡng. Dữ liệu đích nên lưu theo cặp nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ lưu nhãn (0,1,0,0,1)."
+        },
+        {
+          "id": "B",
+          "text": "Đích số (2,9,0,4,7), nhãn (1,0,1,1,0)."
+        },
+        {
+          "id": "C",
+          "text": "Đích số (2,9,0,4,7), nhãn (0,1,0,1,1)."
+        },
+        {
+          "id": "D",
+          "text": "Đích số (2,9,0,4,7), nhãn dẫn xuất (0,1,0,0,1)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c02-01",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Cột train [2, 6, 10, thiếu] được điền bằng median rồi min–max. Cột test [0, thiếu, 14]. Không clipping. Vector kết quả là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-0,5; 0,5; 2)"
+        },
+        {
+          "id": "B",
+          "text": "(-0,25; 0; 1,5)"
+        },
+        {
+          "id": "C",
+          "text": "(-0,25; 0,5; 1,5)"
+        },
+        {
+          "id": "D",
+          "text": "(0; 0,5; 1)"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c02-02",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Sắp tăng dãy [1, 2, 6, 7, 8, 15], chia thành 3 bin đếm đều rồi làm trơn theo biên gần nhất. Nếu hòa chọn biên dưới. Thêm dòng mới 10 và dùng lại biên của bin cuối cho dòng này. Giá trị 10 trở thành gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "10"
+        },
+        {
+          "id": "B",
+          "text": "15"
+        },
+        {
+          "id": "C",
+          "text": "8"
+        },
+        {
+          "id": "D",
+          "text": "11,5"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c02-03",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Sau one-hot đầy đủ, đỏ=(1,0,0), xanh=(0,1,0), tím=(0,0,1). Truy vấn có màu đỏ, tuổi đã chuẩn hóa là 0. A đỏ với tuổi 1,5; B xanh với tuổi 0. Euclid chọn ai?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A vì cùng màu nên khoảng cách 0."
+        },
+        {
+          "id": "B",
+          "text": "A vì khoảng cách tới B là 2."
+        },
+        {
+          "id": "C",
+          "text": "Hòa vì chỉ khác một thuộc tính."
+        },
+        {
+          "id": "D",
+          "text": "B vì √2 < 1,5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c02-04",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Hai dòng đầu đều là đơn X và có giá 30, 50 do lần lượt ghi nhận trước và sau sửa đơn. Đơn Y có giá 40. Muốn tính trung bình giá cuối cùng mỗi đơn. So sánh trung bình trên dữ liệu thô và sau đối soát.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "40 và 45"
+        },
+        {
+          "id": "B",
+          "text": "40 và 35"
+        },
+        {
+          "id": "C",
+          "text": "40 và 40"
+        },
+        {
+          "id": "D",
+          "text": "45 và 40"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c02-05",
+      "subjectId": "IntroML",
+      "chapterId": "preprocessing",
+      "prompt": "Train có giá trị [1, 1, 1, 5], test có một dòng x=9. Dùng median và MAD, với MAD là median của độ lệch tuyệt đối, không cộng epsilon. Kết luận đúng về (x−median)/MAD?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không xác định vì MAD=0."
+        },
+        {
+          "id": "B",
+          "text": "Bằng 2 vì MAD=4."
+        },
+        {
+          "id": "C",
+          "text": "Bằng 8 vì median=1."
+        },
+        {
+          "id": "D",
+          "text": "Bằng 4 vì MAD=2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c03-01",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Với x cố định, y nhận 0 hoặc 8 với xác suất lần lượt 0,75 và 0,25. Dưới loss bình phương, chọn hằng số nào và đạt rủi ro kỳ vọng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dự báo 0, rủi ro 16."
+        },
+        {
+          "id": "B",
+          "text": "Dự báo 4, rủi ro 12."
+        },
+        {
+          "id": "C",
+          "text": "Dự báo 2, rủi ro 12."
+        },
+        {
+          "id": "D",
+          "text": "Dự báo 2, rủi ro 16."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c03-02",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Ba checkpoint có train loss (0,31; 0,22; 0,18) và validation loss (0,41; 0,36; 0,39). Khi triển khai, mô hình 2 tốn 12 ms, mô hình 1 và 3 tốn 8 và 9 ms. Giới hạn cứng 10 ms, chọn loss validation thấp nhất trong các nghiệm khả thi.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lấy trung bình checkpoint 2 và 3."
+        },
+        {
+          "id": "B",
+          "text": "Checkpoint 2."
+        },
+        {
+          "id": "C",
+          "text": "Checkpoint 1."
+        },
+        {
+          "id": "D",
+          "text": "Checkpoint 3."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c03-03",
+      "subjectId": "IntroML",
+      "chapterId": "generalization",
+      "prompt": "Mô hình A dự báo y=5, B dự báo y=7 trên cả ba mẫu có đích (3,5,13). So sánh MAE và SSE trên ba mẫu.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cả MAE và SSE ưu tiên B."
+        },
+        {
+          "id": "B",
+          "text": "MAE ưu tiên A, SSE ưu tiên B."
+        },
+        {
+          "id": "C",
+          "text": "Cả MAE và SSE ưu tiên A."
+        },
+        {
+          "id": "D",
+          "text": "MAE hòa, SSE ưu tiên B."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-01",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Fit OLS có chặn với ba điểm (0,1), (1,2), (2,6). Đường fit dự báo ở x=3 bằng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "8,5"
+        },
+        {
+          "id": "B",
+          "text": "7,5"
+        },
+        {
+          "id": "C",
+          "text": "9"
+        },
+        {
+          "id": "D",
+          "text": "8"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-02",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Mô hình qua gốc có x=(1,2), y=(3,4). So sánh OLS và Ridge với mục tiêu SSE+5w².",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "OLS 1,1; Ridge 2,2."
+        },
+        {
+          "id": "B",
+          "text": "OLS 2,2; Ridge 2,2."
+        },
+        {
+          "id": "C",
+          "text": "OLS 2,2; Ridge 1,1."
+        },
+        {
+          "id": "D",
+          "text": "OLS 2,2; Ridge 0,55."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-03",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Mô hình dự báo ŷ=b+wx. Với b=0, w=1, dữ liệu (1,3), (3,5), loss là trung bình nửa bình phương. Một bước gradient descent đồng thời với η=0,1 cho b,w mới là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0,2; 1,2)"
+        },
+        {
+          "id": "B",
+          "text": "(0,2; 1,4)"
+        },
+        {
+          "id": "C",
+          "text": "(-0,2; 0,6)"
+        },
+        {
+          "id": "D",
+          "text": "(0,4; 1,8)"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-04",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Với x=(1,2,3), y=(2,2,5) và mô hình ŷ=x, một bước tối ưu riêng hệ số chặn để giảm SSE giữ nguyên slope. Chặn và SSE mới là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1 và 2."
+        },
+        {
+          "id": "B",
+          "text": "1 và 5."
+        },
+        {
+          "id": "C",
+          "text": "1/3 và 2."
+        },
+        {
+          "id": "D",
+          "text": "0 và 5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-05",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Với ma trận thiết kế có hai cột trực giao, XᵀX=diag(2,8), Xᵀy=(4,8). Fit Ridge không chặn với λ=2. Hệ số thu được là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0,5; 0,8)"
+        },
+        {
+          "id": "B",
+          "text": "(1; 0,5)"
+        },
+        {
+          "id": "C",
+          "text": "(2; 1)"
+        },
+        {
+          "id": "D",
+          "text": "(1; 0,8)"
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-06",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Mô hình cố định ŷ=2+x. Ba mẫu có x=(0,1,2), y=(1,5,3). Tính véc-tơ phần dư theo y−ŷ và cho biết tổng phần dư.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(-1, 1, -2), tổng -2."
+        },
+        {
+          "id": "B",
+          "text": "(1, -2, 1), tổng 0."
+        },
+        {
+          "id": "C",
+          "text": "(-1, 2, -1), tổng 2."
+        },
+        {
+          "id": "D",
+          "text": "(-1, 2, -1), tổng 0."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c04-07",
+      "subjectId": "IntroML",
+      "chapterId": "linear-regression",
+      "prompt": "Ứng viên A có SSE 12, ‖w‖²=6; B có SSE 14, ‖w‖²=2; C có SSE 16, ‖w‖²=0,5. Với λ=1, thứ tự tăng dần của mục tiêu Ridge là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "C, B, A."
+        },
+        {
+          "id": "B",
+          "text": "A, B, C."
+        },
+        {
+          "id": "C",
+          "text": "B, A, C."
+        },
+        {
+          "id": "D",
+          "text": "B, C, A."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-01",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Có 8 mẫu xếp theo score giảm dần, nhãn thật là (+,−,+,−,−,+,−,−). Chọn top 4 là dương. Precision, recall và F1 lần lượt bằng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2, 2/3, 7/12."
+        },
+        {
+          "id": "B",
+          "text": "1/2, 1/2, 1/2."
+        },
+        {
+          "id": "C",
+          "text": "2/3, 1/2, 4/7."
+        },
+        {
+          "id": "D",
+          "text": "1/2, 2/3, 4/7."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-02",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Có hai điểm dương với score 0,9 và 0,5 và ba điểm âm có score 0,7; 0,5; 0,2. AUC tính theo cặp, mỗi cặp hòa tính nửa điểm. Kết quả là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3."
+        },
+        {
+          "id": "B",
+          "text": "5/6."
+        },
+        {
+          "id": "C",
+          "text": "0,75."
+        },
+        {
+          "id": "D",
+          "text": "0,50."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-03",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Một ma trận nhầm lẫn ba lớp theo hàng thật và cột dự báo là [[8,1,1],[3,5,2],[0,1,9]]. Tính precision của lớp 2.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/6."
+        },
+        {
+          "id": "B",
+          "text": "1/2."
+        },
+        {
+          "id": "C",
+          "text": "5/11."
+        },
+        {
+          "id": "D",
+          "text": "5/7."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-04",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Có 4 fold validation kích thước 20, 20, 20, 40. Một mô hình có số sai lần lượt 2, 6, 8, 8. Accuracy tính gộp và trung bình đều các accuracy fold là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "76% và 70%."
+        },
+        {
+          "id": "B",
+          "text": "76% và 75%."
+        },
+        {
+          "id": "C",
+          "text": "24% và 25%."
+        },
+        {
+          "id": "D",
+          "text": "75% và 76%."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-05",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Bốn dự báo xác suất dương là (0,9;0,6;0,4;0,1) ứng với nhãn (1,0,1,0). Brier score là trung bình (p−y)². Kết quả là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,185."
+        },
+        {
+          "id": "B",
+          "text": "0,74."
+        },
+        {
+          "id": "C",
+          "text": "0,35."
+        },
+        {
+          "id": "D",
+          "text": "0,25."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-06",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Hai ngưỡng cho (FP,FN) lần lượt là A=(12,9), B=(21,4). Chi phí FP là 1 và FN là c>0. B có chi phí thấp hơn khi nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "c>1,8."
+        },
+        {
+          "id": "B",
+          "text": "Mọi c>0."
+        },
+        {
+          "id": "C",
+          "text": "c>2,25."
+        },
+        {
+          "id": "D",
+          "text": "c<1,8."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-07",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Mỗi fold ngoài của nested CV thử 3 phương pháp tiền xử lý và 4 giá trị tham số bằng 4 fold trong. Có 5 fold ngoài. Tính số lần fit pipeline để ước lượng điểm ngoài nếu mỗi fold ngoài fit lại đúng một lần.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "65."
+        },
+        {
+          "id": "B",
+          "text": "245."
+        },
+        {
+          "id": "C",
+          "text": "60."
+        },
+        {
+          "id": "D",
+          "text": "240."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-08",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Confusion matrix nhị phân có TP=30, FP=10, FN=20, TN=90. Tính balanced accuracy, định nghĩa là trung bình recall hai lớp.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,75."
+        },
+        {
+          "id": "B",
+          "text": "0,60."
+        },
+        {
+          "id": "C",
+          "text": "0,80."
+        },
+        {
+          "id": "D",
+          "text": "0,90."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-09",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Hai nhóm có 100 và 20 mẫu. Số dự đoán đúng của A là (90,8), của B là (84,14). Nếu cân bằng tác động hai nhóm bằng macro accuracy theo nhóm thì hiệu B trừ A là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "6 điểm phần trăm."
+        },
+        {
+          "id": "B",
+          "text": "0 điểm phần trăm."
+        },
+        {
+          "id": "C",
+          "text": "24 điểm phần trăm."
+        },
+        {
+          "id": "D",
+          "text": "12 điểm phần trăm."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-10",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Một tập test có 50 dương và 950 âm. Bộ phân loại có recall 80%, specificity 96%. Với đúng các tỷ lệ này, precision là bao nhiêu, làm tròn theo phần trăm?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "40%."
+        },
+        {
+          "id": "B",
+          "text": "51%."
+        },
+        {
+          "id": "C",
+          "text": "96%."
+        },
+        {
+          "id": "D",
+          "text": "80%."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c06-01",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Truy vấn Q=(0,0), các điểm A=(1,0)+, B=(1,1)−, C=(0,2)−, D=(2,2)+, E=(3,0)+. Với Euclid, k=3, nhãn theo bỏ phiếu đều và 1/d² lần lượt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "− và +."
+        },
+        {
+          "id": "B",
+          "text": "+ và +."
+        },
+        {
+          "id": "C",
+          "text": "− và −."
+        },
+        {
+          "id": "D",
+          "text": "+ và −."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c06-02",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Truy vấn 1D x=3, train A=0(+), B=2(−), C=4(+), D=7(−), E=9(+). Dùng k=2, bỏ phiếu đều; hòa phiếu ưu tiên điểm gần hơn, nếu hòa khoảng cách ưu tiên ID chữ cái đứng trước. Dự đoán gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "− theo B."
+        },
+        {
+          "id": "B",
+          "text": "− theo D."
+        },
+        {
+          "id": "C",
+          "text": "+ theo A."
+        },
+        {
+          "id": "D",
+          "text": "+ theo C."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c06-03",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "KNN hồi quy 1D tại x=2, k=3. Các điểm (x,y) là A=(1,3), B=(4,9), C=(−1,15), D=(7,50). Lấy trọng số 1/d. Dự đoán là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "11."
+        },
+        {
+          "id": "B",
+          "text": "25/6."
+        },
+        {
+          "id": "C",
+          "text": "75/11."
+        },
+        {
+          "id": "D",
+          "text": "9."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c06-04",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Leave-one-out cho 1-NN trên các điểm theo thứ tự x: A=0(+), B=1(+), C=4(−), D=6(−), E=10(+). Euclid 1D. Mấy điểm được dự báo đúng?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "4."
+        },
+        {
+          "id": "B",
+          "text": "2."
+        },
+        {
+          "id": "C",
+          "text": "3."
+        },
+        {
+          "id": "D",
+          "text": "5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c06-05",
+      "subjectId": "IntroML",
+      "chapterId": "knn",
+      "prompt": "Q=(0,0), A=(1,4), B=(3,3), C=(6,0). Chọn láng giềng gần nhất theo Manhattan và theo Chebyshev.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A và B."
+        },
+        {
+          "id": "B",
+          "text": "B và A."
+        },
+        {
+          "id": "C",
+          "text": "B và B."
+        },
+        {
+          "id": "D",
+          "text": "A và C."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-01",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Nút có 10 dương, 10 âm. Phép chia tạo nhánh trái 8 dương 2 âm, nhánh phải 2 dương 8 âm. Gini impurity reduction bằng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,18."
+        },
+        {
+          "id": "B",
+          "text": "0,50."
+        },
+        {
+          "id": "C",
+          "text": "0,36."
+        },
+        {
+          "id": "D",
+          "text": "0,32."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-02",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Ở nút có dữ liệu x=(1,2,3,4,5), y=(0,0,1,1,0). Xét vách x≤1,5; 2,5; 3,5; 4,5 và chấm stump theo nhãn đa số. Vách nào có ít lỗi train nhất?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "4,5."
+        },
+        {
+          "id": "B",
+          "text": "1,5."
+        },
+        {
+          "id": "C",
+          "text": "2,5."
+        },
+        {
+          "id": "D",
+          "text": "3,5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-03",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Rừng gồm 4 cây, bootstrap A,B,C cho cây 1; A,A,D cho cây 2; B,C,D cho cây 3; A,D,D cho cây 4. Dự báo của các cây với B lần lượt (+,−,+,−). OOB dự đoán gì và dùng cây nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hòa, cả bốn cây."
+        },
+        {
+          "id": "B",
+          "text": "+, cây 1 và 3."
+        },
+        {
+          "id": "C",
+          "text": "−, cây 2 và 4."
+        },
+        {
+          "id": "D",
+          "text": "−, chỉ cây 2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-04",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Cây hồi quy xét các điểm đã sắp theo x, với y=(0,2,6,8). Hai vách ứng viên chia sau điểm 1 hoặc điểm 2. Dự báo mỗi lá bằng trung bình. Vách nào nhỏ SSE hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Sau điểm 1, SSE bằng 4."
+        },
+        {
+          "id": "B",
+          "text": "Sau điểm 2, SSE bằng 4."
+        },
+        {
+          "id": "C",
+          "text": "Hai vách cùng SSE."
+        },
+        {
+          "id": "D",
+          "text": "Sau điểm 2, SSE bằng 8."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-05",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Nút có 8 mẫu với phân bố nhãn 4/4. Chia X cho hai con kích thước 4 có phân bố 3/1 và 1/3. Chia Y cho một con thuần kích thước 2, con còn lại 2/4. ID3 chọn gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "X vì hai con cân bằng kích thước."
+        },
+        {
+          "id": "B",
+          "text": "Y vì entropy sau chia nhỏ hơn."
+        },
+        {
+          "id": "C",
+          "text": "Hai phép chia cho entropy sau chia bằng nhau."
+        },
+        {
+          "id": "D",
+          "text": "X vì mỗi con có cả hai nhãn."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-06",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Ở nút cần tỉa, nhãn train đa số là +. Tập validation vào nút có nhãn (+,+,−,−,+), subtree dự đoán (+,−,−,+,+). Dùng reduced-error pruning, khi hòa chọn cây nhỏ hơn. Kết quả?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giữ subtree vì khi hòa không tỉa."
+        },
+        {
+          "id": "B",
+          "text": "Thay bằng lá + vì cả hai đúng 3/5."
+        },
+        {
+          "id": "C",
+          "text": "Thay bằng lá − vì nó đúng 3/5."
+        },
+        {
+          "id": "D",
+          "text": "Giữ subtree vì nó đúng 4/5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c07-07",
+      "subjectId": "IntroML",
+      "chapterId": "decision-trees",
+      "prompt": "Dùng xác suất từ 3 cây có lá lần lượt gồm (1 dương,0 âm), (1 dương,3 âm), (2 dương,3 âm). Ngưỡng 0,5. So sánh bỏ phiếu nhãn đa số từng cây và lấy trung bình tỷ lệ dương cây.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bỏ phiếu dương; trung bình xác suất âm."
+        },
+        {
+          "id": "B",
+          "text": "Bỏ phiếu âm; trung bình xác suất dương."
+        },
+        {
+          "id": "C",
+          "text": "Cả hai dương."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai âm."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-01",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "A=(0,0), B=(0,2), C=(4,0), D=(4,2), E=(3,2). K=2, tâm ban đầu A,C. Sau một lượt gán Euclid và cập nhật, hai tâm là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1,4/3) và (4,1)."
+        },
+        {
+          "id": "B",
+          "text": "(0,2) và (4,2)."
+        },
+        {
+          "id": "C",
+          "text": "(0,1) và (4,1)."
+        },
+        {
+          "id": "D",
+          "text": "(0,1) và (11/3,4/3)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-02",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "K-means 1D có các điểm (0,2,4,8,10), tâm ban đầu (2,8). Sau một vòng gán-cập nhật, tính SSE theo cụm mới.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "8."
+        },
+        {
+          "id": "B",
+          "text": "12."
+        },
+        {
+          "id": "C",
+          "text": "10."
+        },
+        {
+          "id": "D",
+          "text": "17."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-03",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "Online K-means 1D với tâm ban đầu (0,10), η=1/2 cho tâm thắng. Đọc x lần lượt 4,6,5. Nếu hòa chọn tâm trái. Hai tâm cuối là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(4; 8)."
+        },
+        {
+          "id": "B",
+          "text": "(2; 6,5)."
+        },
+        {
+          "id": "C",
+          "text": "(4,5; 10)."
+        },
+        {
+          "id": "D",
+          "text": "(3,5; 8)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-04",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "Các điểm 1D là (0,1,6,7). Khởi tạo tâm (0,1). Sau lần cập nhật đầu và trước khi cập nhật lần hai, cụm trái chứa điểm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ 0."
+        },
+        {
+          "id": "B",
+          "text": "0, 1, 6 và 7."
+        },
+        {
+          "id": "C",
+          "text": "0 và 1."
+        },
+        {
+          "id": "D",
+          "text": "0, 1 và 6."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-05",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "So sánh hai cách chia k=2 của các điểm (0,1,4,5,9). Phân hoạch A=(0,1)/(4,5,9), B=(0,1,4)/(5,9). Sau tối ưu tâm từng cụm, phân hoạch nào SSE thấp hơn?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "B, thấp hơn A đúng 2."
+        },
+        {
+          "id": "B",
+          "text": "Hai cách chia hòa."
+        },
+        {
+          "id": "C",
+          "text": "A, thấp hơn B đúng 13/6."
+        },
+        {
+          "id": "D",
+          "text": "B, thấp hơn A đúng 13/6."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c08-06",
+      "subjectId": "IntroML",
+      "chapterId": "clustering",
+      "prompt": "Hai điểm (0,0),(2,0) thuộc cùng cụm với trọng số lần lượt 1,3. Tâm làm nhỏ nhất tổng bình phương khoảng cách có trọng số và giá trị mục tiêu lần lượt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(1;0) và 4."
+        },
+        {
+          "id": "B",
+          "text": "(1,5;0) và 3."
+        },
+        {
+          "id": "C",
+          "text": "(2;0) và 4."
+        },
+        {
+          "id": "D",
+          "text": "(1,5;0) và 4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-01",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Giả sử nhãn + chiếm 1/4. Xét hai thuộc tính độc lập có điều kiện; likelihood của đặc trưng quan sát lần lượt (0,8;0,6) ở lớp + và (0,4;0,2) ở lớp −. Tính posterior của +.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/2."
+        },
+        {
+          "id": "B",
+          "text": "6/7."
+        },
+        {
+          "id": "C",
+          "text": "2/3."
+        },
+        {
+          "id": "D",
+          "text": "3/4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-02",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Có hai lớp với prior bằng nhau. Từ A,B,C xuất hiện trong train lớp + với count (3,3,0), lớp − với count (1,0,5). Multinomial NB làm trơn cộng 1, văn bản có A và B mỗi từ một lần. Posterior + là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3."
+        },
+        {
+          "id": "B",
+          "text": "4/5."
+        },
+        {
+          "id": "C",
+          "text": "1/2."
+        },
+        {
+          "id": "D",
+          "text": "8/9."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-03",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Một tham số Bernoulli có prior Beta(3,2). Quan sát 4 thành công và 6 thất bại. Posterior mean và MAP lần lượt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "6/13 và 7/15."
+        },
+        {
+          "id": "B",
+          "text": "7/15 và 7/13."
+        },
+        {
+          "id": "C",
+          "text": "4/10 và 7/15."
+        },
+        {
+          "id": "D",
+          "text": "7/15 và 6/13."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-04",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Trong train có 20 mẫu +, 10 mẫu −. Một từ w xuất hiện trong 15 mẫu +, 2 mẫu −. Bernoulli NB cộng 1 cho hai trạng thái có/không. Với mẫu chỉ được mô tả bởi việc thiếu w, điểm chưa chuẩn hóa của lớp + là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2/3."
+        },
+        {
+          "id": "B",
+          "text": "6/22."
+        },
+        {
+          "id": "C",
+          "text": "2/11."
+        },
+        {
+          "id": "D",
+          "text": "8/33."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-05",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Một phép thử có P(+∣bệnh)=0,8 và P(+∣không bệnh)=0,2. Hai lần thử độc lập nếu biết trạng thái. Prior bệnh 10%. Khi cả hai dương tính, posterior bệnh bằng bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,64/0,68."
+        },
+        {
+          "id": "B",
+          "text": "4/13."
+        },
+        {
+          "id": "C",
+          "text": "16/17."
+        },
+        {
+          "id": "D",
+          "text": "16/25."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-06",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Quan sát x có likelihood ratio P(x∣+) / P(x∣−)=2. Prior + là 0,2. Nếu có tín hiệu y độc lập có điều kiện với x, likelihood ratio nhỏ nhất để odds sau cùng đạt ít nhất 1 là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2."
+        },
+        {
+          "id": "B",
+          "text": "8."
+        },
+        {
+          "id": "C",
+          "text": "1/2."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c09-07",
+      "subjectId": "IntroML",
+      "chapterId": "bayesian-models",
+      "prompt": "Hai lớp Gaussian 1D có prior bằng nhau, mean 0 và 6, cùng phương sai 4. Quy tắc MAP đổi lớp ở điểm nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "2."
+        },
+        {
+          "id": "B",
+          "text": "6."
+        },
+        {
+          "id": "C",
+          "text": "3."
+        },
+        {
+          "id": "D",
+          "text": "4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-01",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "GMM hai thành phần có prior (0,25;0,75), mật độ của A,B tại quan sát x là (0,6;0,2). Tính responsibility của A.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,5."
+        },
+        {
+          "id": "B",
+          "text": "0,15."
+        },
+        {
+          "id": "C",
+          "text": "0,75."
+        },
+        {
+          "id": "D",
+          "text": "0,25."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-02",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Ba điểm x=(0,2,6) có trách nhiệm vào A là (0,5;0,5;1). M-step Gaussian 1D cho mean và phương sai của A là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "4 và 6,75."
+        },
+        {
+          "id": "B",
+          "text": "3,5 và 6,25."
+        },
+        {
+          "id": "C",
+          "text": "3,5 và 6,75."
+        },
+        {
+          "id": "D",
+          "text": "3,5 và 13,5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-03",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Hai thành phần ban đầu có cùng mật độ tại từng điểm và trọng số (0,3;0,7). Sau một E-step và M-step chuẩn, điều gì xảy ra nếu cập nhật đủ cả hai Gaussian?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hai Gaussian vẫn giống nhau nhưng trọng số thành (0,5;0,5)."
+        },
+        {
+          "id": "B",
+          "text": "Hai Gaussian tách ra vì prior khác nhau."
+        },
+        {
+          "id": "C",
+          "text": "Hai Gaussian tách ra và trọng số thành (0,5;0,5)."
+        },
+        {
+          "id": "D",
+          "text": "Hai Gaussian mới vẫn giống nhau, trọng số vẫn (0,3;0,7)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-04",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Có ba quan sát với mật độ hỗn hợp p(x)=(0,5;0,25;0,5). Log-likelihood cơ số 2 và log-likelihood trung bình là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "-3 và -1."
+        },
+        {
+          "id": "B",
+          "text": "1/16 và 1/48."
+        },
+        {
+          "id": "C",
+          "text": "-4 và -4/3."
+        },
+        {
+          "id": "D",
+          "text": "-4 và -4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-05",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "E-step GMM cho A trên bốn quan sát là (0,1;0,7;0,8;0,4). Nếu chuyển sang gán cứng lấy thành phần có posterior lớn hơn, so sánh trọng số A theo hai cách.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mềm 0,4, cứng 0,5."
+        },
+        {
+          "id": "B",
+          "text": "Cả hai bằng 0,5."
+        },
+        {
+          "id": "C",
+          "text": "Mềm 2, cứng 0,5."
+        },
+        {
+          "id": "D",
+          "text": "Mềm 0,5, cứng 0,75."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-06",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Trên cùng tập, GMM A có log-likelihood −50, 5 tham số; B có −45, 10 tham số. AIC=2k−2ℓ, càng nhỏ càng tốt. Chọn gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A thắng 10 điểm."
+        },
+        {
+          "id": "B",
+          "text": "B thắng 5 điểm."
+        },
+        {
+          "id": "C",
+          "text": "B thắng 10 điểm."
+        },
+        {
+          "id": "D",
+          "text": "Hòa ở 110."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-07",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Bước E cho unnormalized log-score của A,B,C là (−1000,−1000,−1001). Sau dịch theo max để tránh underflow, responsibility của C là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1/(2e+1)."
+        },
+        {
+          "id": "B",
+          "text": "1/e."
+        },
+        {
+          "id": "C",
+          "text": "1/3."
+        },
+        {
+          "id": "D",
+          "text": "1/(e+2)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-01",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Mạng nhận x=(2,1), hai nơ-ron ẩn có preactivation z₁=x₁−2x₂+1, z₂=−x₁+x₂. Qua ReLU rồi đầu ra 3h₁+2h₂−1. Đầu ra là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3."
+        },
+        {
+          "id": "B",
+          "text": "4."
+        },
+        {
+          "id": "C",
+          "text": "0."
+        },
+        {
+          "id": "D",
+          "text": "2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-02",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Perceptron đi qua (x,y)=(2,+1),(1,−1),(−1,−1), w=0, b=0, η=1. Nếu y(wx+b)≤0 thì cập nhật cả w và b. Sau một lượt, (w,b) bằng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0,0)."
+        },
+        {
+          "id": "B",
+          "text": "(1,0)."
+        },
+        {
+          "id": "C",
+          "text": "(2,1)."
+        },
+        {
+          "id": "D",
+          "text": "(2,0)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-03",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Cho h=ReLU(wx+b), ŷ=2h, L=(ŷ−1)²/2, x=3, w=1, b=−2. Gradient theo (w,b) là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0,0)."
+        },
+        {
+          "id": "B",
+          "text": "(2,6)."
+        },
+        {
+          "id": "C",
+          "text": "(6,2)."
+        },
+        {
+          "id": "D",
+          "text": "(3,1)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-04",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Hai lớp affine có h=(2x+1,−x+2), đầu ra g=3h₁−2h₂+4. Công thức gộp theo x là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "8x+3."
+        },
+        {
+          "id": "B",
+          "text": "8x+7."
+        },
+        {
+          "id": "C",
+          "text": "4x+7."
+        },
+        {
+          "id": "D",
+          "text": "4x+3."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-05",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Một softmax có logits (0,0,ln 2) và nhãn thật là lớp 2. Entropy chéo dùng log tự nhiên. Loss và gradient theo logit lớp 3 lần lượt là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "ln 4 và 1/2."
+        },
+        {
+          "id": "B",
+          "text": "ln 4 và -1/2."
+        },
+        {
+          "id": "C",
+          "text": "ln 2 và 1/4."
+        },
+        {
+          "id": "D",
+          "text": "ln 2 và 1/2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-06",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Full-batch gradient của hai mẫu lần lượt là (1,3) và (−3,1). Với η=0,1 và w=(2,2), dùng gradient trung bình. w mới là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(2,1;1,8)."
+        },
+        {
+          "id": "B",
+          "text": "(1,9;2,2)."
+        },
+        {
+          "id": "C",
+          "text": "(2,2;1,6)."
+        },
+        {
+          "id": "D",
+          "text": "(2;1,8)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-07",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Mạng có một tham số w=2 được dùng để tính h=w² và ŷ=w+h. Loss L=(ŷ−4)²/2. Tính gradient theo w.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "5."
+        },
+        {
+          "id": "B",
+          "text": "10."
+        },
+        {
+          "id": "C",
+          "text": "8."
+        },
+        {
+          "id": "D",
+          "text": "2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c11-08",
+      "subjectId": "IntroML",
+      "chapterId": "neural-networks",
+      "prompt": "Momentum dùng vₜ=0,9vₜ₋₁+gₜ, wₜ=wₜ₋₁−0,1vₜ. Bắt đầu v₀=0,w₀=2, hai gradient lần lượt 3 và −1. Sau hai bước w bằng gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "1,97."
+        },
+        {
+          "id": "B",
+          "text": "1,43."
+        },
+        {
+          "id": "C",
+          "text": "1,80."
+        },
+        {
+          "id": "D",
+          "text": "1,53."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-01",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Xét f(x)=2x−1, năm mẫu A=(−1,−1), B=(0,+1), C=(0,5,+1), D=(1,+1), E=(2,−1). Ký hiệu mỗi mẫu là (x,y). Hinge loss trên A đến E là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(0,0,1,0,4)."
+        },
+        {
+          "id": "B",
+          "text": "(0,1,0,0,3)."
+        },
+        {
+          "id": "C",
+          "text": "(0,2,1,0,4)."
+        },
+        {
+          "id": "D",
+          "text": "(4,2,1,0,0)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-02",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Hard-margin SVM 1D có điểm âm ở −4, −2, điểm dương ở 2,6. Theo chuẩn y f(x)≥1, tìm w,b và khoảng cách giữa hai lề.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "w=0,25, b=0, lề rộng 8."
+        },
+        {
+          "id": "B",
+          "text": "w=1, b=0, lề rộng 2."
+        },
+        {
+          "id": "C",
+          "text": "w=0,5, b=0, lề rộng 4."
+        },
+        {
+          "id": "D",
+          "text": "w=0,5, b=−1, lề rộng 4."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-03",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "SVM đối ngẫu tuyến tính có hai support vector a=(1,0), y=+1, α=2 và b=(0,1), y=−1, α=2. Bias =−1. Score ở x=(2,1) là bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "3."
+        },
+        {
+          "id": "B",
+          "text": "1."
+        },
+        {
+          "id": "C",
+          "text": "−1."
+        },
+        {
+          "id": "D",
+          "text": "5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-04",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Hai nghiệm A và B có (‖w‖², tổng hinge) lần lượt (9,1) và (3,4). Với mục tiêu ½‖w‖²+C·hinge, A thắng B khi nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "C<1."
+        },
+        {
+          "id": "B",
+          "text": "C>1."
+        },
+        {
+          "id": "C",
+          "text": "C>3."
+        },
+        {
+          "id": "D",
+          "text": "C>2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-05",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Kernel RBF với γ=1/2. Q=(0,0), hai support vector A=(1,0) và B=(1,2). Tìm tỷ số K(Q,A)/K(Q,B).",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "e."
+        },
+        {
+          "id": "B",
+          "text": "5."
+        },
+        {
+          "id": "C",
+          "text": "e⁻²."
+        },
+        {
+          "id": "D",
+          "text": "e²."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-06",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Hard-margin SVM tuyến tính 2D xét hai ứng viên f₁(x)=x₁, f₂(x)=x₁+x₂. Ba mẫu dương (2,−2),(2,0),(3,0); hai mẫu âm (−2,1),(−3,2). Hàm nào khả thi với ràng buộc y f(x)≥1?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ f₁."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ f₂."
+        },
+        {
+          "id": "C",
+          "text": "Cả hai khả thi."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai không khả thi."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c12-07",
+      "subjectId": "IntroML",
+      "chapterId": "svm",
+      "prompt": "Cho siêu phẳng x₁+2x₂−3=0 và điểm Q=(3,2). Hình chiếu vuông góc của Q lên siêu phẳng là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "(3; 0)."
+        },
+        {
+          "id": "B",
+          "text": "(4; 4)."
+        },
+        {
+          "id": "C",
+          "text": "(7/5; 6/5)."
+        },
+        {
+          "id": "D",
+          "text": "(11/5; 2/5)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-01",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Giao dịch A–E chứa lần lượt {x,y,z}, {x,y}, {x,z}, {y,z}, {x,y,z}. Với min support count 3, bộ ba {x,y,z} qua bước prune dựa vào các cặp không và có thường xuyên sau quét đếm không?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Không qua prune nhưng thường xuyên."
+        },
+        {
+          "id": "B",
+          "text": "Qua prune và thường xuyên."
+        },
+        {
+          "id": "C",
+          "text": "Không qua prune và không thường xuyên."
+        },
+        {
+          "id": "D",
+          "text": "Qua prune, không thường xuyên."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-02",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Các giỏ là {A,B}, {A,B,C}, {A,C}, {B,C}, {A,B}, {C}. So sánh confidence của A→B, B→A và C→A.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "A→B > B→A > C→A."
+        },
+        {
+          "id": "B",
+          "text": "A→B = B→A > C→A."
+        },
+        {
+          "id": "C",
+          "text": "C→A > B→A = A→B."
+        },
+        {
+          "id": "D",
+          "text": "Cả ba bằng nhau."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-03",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "F₂ chứa AB, AC, AD, BC, BD, CE. Với thứ tự từ điển A<B<C<D<E, dùng join cùng tiền tố rồi prune. C₃ sau prune gồm gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ ABC."
+        },
+        {
+          "id": "B",
+          "text": "ABC, ABD, BCE."
+        },
+        {
+          "id": "C",
+          "text": "ABC, ABD, ACD."
+        },
+        {
+          "id": "D",
+          "text": "ABC, ABD."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-04",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Trên 100 giỏ, support count A=40, B=50, AB=30 và C=80, AC=36. Giữ luật có confidence≥0,7 và lift≥1,2. Luật A→B, A→C qua thế nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chỉ A→B."
+        },
+        {
+          "id": "B",
+          "text": "Chỉ A→C."
+        },
+        {
+          "id": "C",
+          "text": "Cả hai qua."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai rớt."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-05",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Có 60 giao dịch cũ với A=24, AB=18. Thêm 20 giao dịch mới, trong đó 10 chứa A và 4 chứa AB. Tính confidence gộp của A→B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,7."
+        },
+        {
+          "id": "B",
+          "text": "11/17."
+        },
+        {
+          "id": "C",
+          "text": "0,575."
+        },
+        {
+          "id": "D",
+          "text": "11/40."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c13-06",
+      "subjectId": "IntroML",
+      "chapterId": "association-rules",
+      "prompt": "Với số đếm N=20, A=10, B=8, AB=4, so sánh lift của A→B và ¬A→B.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lần lượt 0,5 và 1."
+        },
+        {
+          "id": "B",
+          "text": "Cả hai bằng 1."
+        },
+        {
+          "id": "C",
+          "text": "Lần lượt 1 và 0,5."
+        },
+        {
+          "id": "D",
+          "text": "Cả hai bằng 0,5."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-11",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Điểm phân loại xếp giảm dần theo nhãn thật (+,−,+,−,+). Average precision được tính trung bình precision tại các vị trí gặp mẫu dương. Kết quả xấp xỉ bao nhiêu?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,756."
+        },
+        {
+          "id": "B",
+          "text": "0,600."
+        },
+        {
+          "id": "C",
+          "text": "0,800."
+        },
+        {
+          "id": "D",
+          "text": "0,667."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-12",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Test theo thời gian: dùng ngày 1–4 để train, ngày 5 để validate. Đích của mẫu ngày t cần dữ liệu đến hết ngày t+2. Ngày huấn luyện muộn nhất có nhãn sẵn trước khi bắt đầu ngày 5 là ngày nào?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Ngày 3."
+        },
+        {
+          "id": "B",
+          "text": "Ngày 2."
+        },
+        {
+          "id": "C",
+          "text": "Ngày 4."
+        },
+        {
+          "id": "D",
+          "text": "Ngày 1."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-13",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Mỗi lượt Monte Carlo CV lấy train ngẫu nhiên 80% từ 100 mẫu. Các lượt lấy độc lập. Với 3 lượt, xác suất một mẫu cụ thể xuất hiện ít nhất một lần trong validation là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,600."
+        },
+        {
+          "id": "B",
+          "text": "0,512."
+        },
+        {
+          "id": "C",
+          "text": "0,488."
+        },
+        {
+          "id": "D",
+          "text": "0,008."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-14",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Nhóm A báo MAE=2 trên 25 mẫu; nhóm B báo MAE=6 trên 75 mẫu. Nếu ước lượng lại theo lưu lượng triển khai có tỷ trọng A/B là 60%/40%, MAE theo test và MAE ước lượng triển khai là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "5 và 3,6."
+        },
+        {
+          "id": "B",
+          "text": "3,6 và 5."
+        },
+        {
+          "id": "C",
+          "text": "5 và 4,4."
+        },
+        {
+          "id": "D",
+          "text": "4 và 3,6."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c05-15",
+      "subjectId": "IntroML",
+      "chapterId": "evaluation",
+      "prompt": "Mô hình phân loại ba lớp cho xác suất đúng lớp trên ba mẫu là 1/2, 1/4 và 1/8. Log loss dùng log cơ số 2. Một phép hiệu chuẩn cho cả ba mẫu xác suất đúng lớp 1/4. Hai log loss trung bình trước và sau là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cùng bằng 2."
+        },
+        {
+          "id": "B",
+          "text": "Trước 2, sau 1/4."
+        },
+        {
+          "id": "C",
+          "text": "Trước 1, sau 2."
+        },
+        {
+          "id": "D",
+          "text": "Trước 6, sau 2."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "medium",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-08",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "GMM có ba thành phần với xác suất hỗn hợp π=(1/2,1/4,1/4). Hai quan sát có mật độ thành phần lần lượt (0,2;0,4;0,8) và (0,6;0,4;0,4). M-step cập nhật π của thành phần A thành gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "0,425."
+        },
+        {
+          "id": "B",
+          "text": "0,25."
+        },
+        {
+          "id": "C",
+          "text": "0,40."
+        },
+        {
+          "id": "D",
+          "text": "0,60."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-09",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Hai Gaussian 1D có prior bằng nhau, kỳ vọng cùng bằng 0, độ lệch chuẩn 1 và 2. So sánh responsibility của Gaussian hẹp tại x=0 và khi x rất xa 0.",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tại 0 là 2/3, về 1 khi ra xa."
+        },
+        {
+          "id": "B",
+          "text": "Tại 0 là 2/3, về 0 khi ra xa."
+        },
+        {
+          "id": "C",
+          "text": "Tại 0 là 1/2, về 1 khi ra xa."
+        },
+        {
+          "id": "D",
+          "text": "Tại 0 là 1/3, về 0 khi ra xa."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
+    },
+    {
+      "id": "introml-worked-c10-10",
+      "subjectId": "IntroML",
+      "chapterId": "em-gmm",
+      "prompt": "Hai thành phần Gaussian A và B có covariance đường chéo. M-step cho A từ các điểm (0,2), (2,0), (4,4) với trách nhiệm (1,1,0). Mean và hai phần tử phương sai đường chéo của A là gì?",
+      "type": "single_choice",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mean (1,1), phương sai (0,0)."
+        },
+        {
+          "id": "B",
+          "text": "Mean (1,1), phương sai (2,2)."
+        },
+        {
+          "id": "C",
+          "text": "Mean (2,2), phương sai (1,1)."
+        },
+        {
+          "id": "D",
+          "text": "Mean (1,1), phương sai (1,1)."
+        }
+      ],
+      "isComplete": true,
+      "difficulty": "hard",
+      "questionKind": "exercise"
     }
+  ],
+  "practiceQuestionIds": [
+    "20211-q02",
+    "20211-q03",
+    "20211-q05",
+    "20211-q06",
+    "20211-q08",
+    "20211-q09",
+    "20211-q12",
+    "20211-q17",
+    "20211-q18",
+    "20211-q20",
+    "20211-q23",
+    "20211-q25",
+    "20211-q29",
+    "20211-q30",
+    "20211-q33",
+    "20211-q34",
+    "20211-q40",
+    "20211-q41",
+    "20211-q44",
+    "20211-q45",
+    "20212-q01",
+    "20212-q04",
+    "20212-q07",
+    "20212-q24",
+    "20212-q29",
+    "20212-q37",
+    "20221-p07",
+    "20221-p09",
+    "20221-p14",
+    "20221-p16",
+    "20221-p25",
+    "20221-p26",
+    "20221-p33",
+    "20222-b1b2bc",
+    "20222-532c0d",
+    "20222-16ad1d",
+    "20222-54d929",
+    "20222-31c916",
+    "20242-689d83",
+    "introml-practice-c01-01",
+    "introml-practice-c01-03",
+    "introml-practice-c01-04",
+    "introml-practice-c01-05",
+    "introml-practice-c01-06",
+    "introml-practice-c01-09",
+    "introml-practice-c01-10",
+    "introml-practice-c01-11",
+    "introml-practice-c01-13",
+    "introml-practice-c01-14",
+    "introml-practice-c01-15",
+    "introml-practice-c01-16",
+    "introml-practice-c01-17",
+    "introml-practice-c01-18",
+    "introml-practice-c02-01",
+    "introml-practice-c02-02",
+    "introml-practice-c02-03",
+    "introml-practice-c02-04",
+    "introml-practice-c02-05",
+    "introml-practice-c02-06",
+    "introml-practice-c02-07",
+    "introml-practice-c02-09",
+    "introml-practice-c02-11",
+    "introml-practice-c02-12",
+    "introml-practice-c02-14",
+    "introml-practice-c02-15",
+    "introml-practice-c02-16",
+    "introml-practice-c02-17",
+    "introml-practice-c02-19",
+    "introml-practice-c02-20",
+    "introml-practice-c02-22",
+    "introml-practice-c02-23",
+    "introml-practice-c03-01",
+    "introml-practice-c03-02",
+    "introml-practice-c03-03",
+    "introml-practice-c03-04",
+    "introml-practice-c03-05",
+    "introml-practice-c03-06",
+    "introml-practice-c03-07",
+    "introml-practice-c03-09",
+    "introml-practice-c03-11",
+    "introml-practice-c03-13",
+    "introml-practice-c03-14",
+    "introml-practice-c03-15",
+    "introml-practice-c03-16",
+    "introml-practice-c03-17",
+    "introml-practice-c03-18",
+    "introml-practice-c03-19",
+    "introml-practice-c03-20",
+    "introml-practice-c03-22",
+    "introml-practice-c04-01",
+    "introml-practice-c04-02",
+    "introml-practice-c04-03",
+    "introml-practice-c04-04",
+    "introml-practice-c04-05",
+    "introml-practice-c04-06",
+    "introml-practice-c04-07",
+    "introml-practice-c04-09",
+    "introml-practice-c04-10",
+    "introml-practice-c04-11",
+    "introml-practice-c04-12",
+    "introml-practice-c04-13",
+    "introml-practice-c04-14",
+    "introml-practice-c04-15",
+    "introml-practice-c04-16",
+    "introml-practice-c04-18",
+    "introml-practice-c04-19",
+    "introml-practice-c04-20",
+    "introml-practice-c04-21",
+    "introml-practice-c04-22",
+    "introml-practice-c04-23",
+    "introml-practice-c04-24",
+    "introml-practice-c05-01",
+    "introml-practice-c05-02",
+    "introml-practice-c05-03",
+    "introml-practice-c05-04",
+    "introml-practice-c05-05",
+    "introml-practice-c05-06",
+    "introml-practice-c05-07",
+    "introml-practice-c05-08",
+    "introml-practice-c05-09",
+    "introml-practice-c05-10",
+    "introml-practice-c05-12",
+    "introml-practice-c05-13",
+    "introml-practice-c05-15",
+    "introml-practice-c05-16",
+    "introml-practice-c05-17",
+    "introml-practice-c05-18",
+    "introml-practice-c05-19",
+    "introml-practice-c05-21",
+    "introml-practice-c05-22",
+    "introml-practice-c05-24",
+    "introml-practice-c05-25",
+    "introml-practice-c05-26",
+    "introml-practice-c05-27",
+    "introml-practice-c06-01",
+    "introml-practice-c06-02",
+    "introml-practice-c06-03",
+    "introml-practice-c06-04",
+    "introml-practice-c06-05",
+    "introml-practice-c06-06",
+    "introml-practice-c06-09",
+    "introml-practice-c06-10",
+    "introml-practice-c06-11",
+    "introml-practice-c06-12",
+    "introml-practice-c06-13",
+    "introml-practice-c06-14",
+    "introml-practice-c06-15",
+    "introml-practice-c06-17",
+    "introml-practice-c06-18",
+    "introml-practice-c06-19",
+    "introml-practice-c06-20",
+    "introml-practice-c07-01",
+    "introml-practice-c07-02",
+    "introml-practice-c07-03",
+    "introml-practice-c07-04",
+    "introml-practice-c07-05",
+    "introml-practice-c07-06",
+    "introml-practice-c07-07",
+    "introml-practice-c07-08",
+    "introml-practice-c07-11",
+    "introml-practice-c07-12",
+    "introml-practice-c07-14",
+    "introml-practice-c07-15",
+    "introml-practice-c07-16",
+    "introml-practice-c07-17",
+    "introml-practice-c07-18",
+    "introml-practice-c07-19",
+    "introml-practice-c07-20",
+    "introml-practice-c07-22",
+    "introml-practice-c07-24",
+    "introml-practice-c07-25",
+    "introml-practice-c08-01",
+    "introml-practice-c08-02",
+    "introml-practice-c08-03",
+    "introml-practice-c08-04",
+    "introml-practice-c08-05",
+    "introml-practice-c08-07",
+    "introml-practice-c08-09",
+    "introml-practice-c08-10",
+    "introml-practice-c08-13",
+    "introml-practice-c08-14",
+    "introml-practice-c08-17",
+    "introml-practice-c08-18",
+    "introml-practice-c08-19",
+    "introml-practice-c08-20",
+    "introml-practice-c08-21",
+    "introml-practice-c08-22",
+    "introml-practice-c08-23",
+    "introml-practice-c09-01",
+    "introml-practice-c09-02",
+    "introml-practice-c09-03",
+    "introml-practice-c09-04",
+    "introml-practice-c09-05",
+    "introml-practice-c09-06",
+    "introml-practice-c09-07",
+    "introml-practice-c09-08",
+    "introml-practice-c09-09",
+    "introml-practice-c09-10",
+    "introml-practice-c09-11",
+    "introml-practice-c09-12",
+    "introml-practice-c09-14",
+    "introml-practice-c09-16",
+    "introml-practice-c09-17",
+    "introml-practice-c09-18",
+    "introml-practice-c09-19",
+    "introml-practice-c09-21",
+    "introml-practice-c09-22",
+    "introml-practice-c09-23",
+    "introml-practice-c09-24",
+    "introml-practice-c10-01",
+    "introml-practice-c10-02",
+    "introml-practice-c10-03",
+    "introml-practice-c10-04",
+    "introml-practice-c10-05",
+    "introml-practice-c10-07",
+    "introml-practice-c10-08",
+    "introml-practice-c10-09",
+    "introml-practice-c10-10",
+    "introml-practice-c10-11",
+    "introml-practice-c10-13",
+    "introml-practice-c10-14",
+    "introml-practice-c10-15",
+    "introml-practice-c10-16",
+    "introml-practice-c10-17",
+    "introml-practice-c10-18",
+    "introml-practice-c11-01",
+    "introml-practice-c11-02",
+    "introml-practice-c11-03",
+    "introml-practice-c11-04",
+    "introml-practice-c11-05",
+    "introml-practice-c11-06",
+    "introml-practice-c11-07",
+    "introml-practice-c11-08",
+    "introml-practice-c11-09",
+    "introml-practice-c11-10",
+    "introml-practice-c11-11",
+    "introml-practice-c11-13",
+    "introml-practice-c11-15",
+    "introml-practice-c11-16",
+    "introml-practice-c11-17",
+    "introml-practice-c11-18",
+    "introml-practice-c11-19",
+    "introml-practice-c11-21",
+    "introml-practice-c11-22",
+    "introml-practice-c11-23",
+    "introml-practice-c12-01",
+    "introml-practice-c12-02",
+    "introml-practice-c12-03",
+    "introml-practice-c12-04",
+    "introml-practice-c12-05",
+    "introml-practice-c12-06",
+    "introml-practice-c12-07",
+    "introml-practice-c12-08",
+    "introml-practice-c12-09",
+    "introml-practice-c12-11",
+    "introml-practice-c12-12",
+    "introml-practice-c12-13",
+    "introml-practice-c12-14",
+    "introml-practice-c12-15",
+    "introml-practice-c12-17",
+    "introml-practice-c12-19",
+    "introml-practice-c12-20",
+    "introml-practice-c12-21",
+    "introml-practice-c12-23",
+    "introml-practice-c12-24",
+    "introml-practice-c13-01",
+    "introml-practice-c13-02",
+    "introml-practice-c13-03",
+    "introml-practice-c13-04",
+    "introml-practice-c13-05",
+    "introml-practice-c13-06",
+    "introml-practice-c13-07",
+    "introml-practice-c13-08",
+    "introml-practice-c13-09",
+    "introml-practice-c13-10",
+    "introml-practice-c13-11",
+    "introml-practice-c13-12",
+    "introml-practice-c13-14",
+    "introml-practice-c13-17",
+    "introml-practice-c13-18",
+    "introml-practice-c13-19",
+    "introml-practice-c13-20",
+    "introml-practice-c13-21",
+    "introml-practice-c13-22",
+    "introml-practice-c13-23",
+    "introml-interview-c01-01",
+    "introml-interview-c01-02",
+    "introml-interview-c01-03",
+    "introml-interview-c02-01",
+    "introml-interview-c02-02",
+    "introml-interview-c02-03",
+    "introml-interview-c03-01",
+    "introml-interview-c03-02",
+    "introml-interview-c03-03",
+    "introml-interview-c04-01",
+    "introml-interview-c04-02",
+    "introml-interview-c04-03",
+    "introml-interview-c05-01",
+    "introml-interview-c05-02",
+    "introml-interview-c05-03",
+    "introml-interview-c06-01",
+    "introml-interview-c06-02",
+    "introml-interview-c06-03",
+    "introml-interview-c07-01",
+    "introml-interview-c07-02",
+    "introml-interview-c07-03",
+    "introml-interview-c08-01",
+    "introml-interview-c08-02",
+    "introml-interview-c08-03",
+    "introml-interview-c09-01",
+    "introml-interview-c09-02",
+    "introml-interview-c09-03",
+    "introml-interview-c10-01",
+    "introml-interview-c10-02",
+    "introml-interview-c10-03",
+    "introml-interview-c11-01",
+    "introml-interview-c11-02",
+    "introml-interview-c11-03",
+    "introml-interview-c12-01",
+    "introml-interview-c12-02",
+    "introml-interview-c12-03",
+    "introml-interview-c13-01",
+    "introml-interview-c13-02",
+    "introml-interview-c13-03",
+    "introml-worked-c01-01",
+    "introml-worked-c01-02",
+    "introml-worked-c01-03",
+    "introml-worked-c02-01",
+    "introml-worked-c02-02",
+    "introml-worked-c02-03",
+    "introml-worked-c02-04",
+    "introml-worked-c02-05",
+    "introml-worked-c03-01",
+    "introml-worked-c03-02",
+    "introml-worked-c03-03",
+    "introml-worked-c04-01",
+    "introml-worked-c04-02",
+    "introml-worked-c04-03",
+    "introml-worked-c04-04",
+    "introml-worked-c04-05",
+    "introml-worked-c04-06",
+    "introml-worked-c04-07",
+    "introml-worked-c05-01",
+    "introml-worked-c05-02",
+    "introml-worked-c05-03",
+    "introml-worked-c05-04",
+    "introml-worked-c05-05",
+    "introml-worked-c05-06",
+    "introml-worked-c05-07",
+    "introml-worked-c05-08",
+    "introml-worked-c05-09",
+    "introml-worked-c05-10",
+    "introml-worked-c06-01",
+    "introml-worked-c06-02",
+    "introml-worked-c06-03",
+    "introml-worked-c06-04",
+    "introml-worked-c06-05",
+    "introml-worked-c07-01",
+    "introml-worked-c07-02",
+    "introml-worked-c07-03",
+    "introml-worked-c07-04",
+    "introml-worked-c07-05",
+    "introml-worked-c07-06",
+    "introml-worked-c07-07",
+    "introml-worked-c08-01",
+    "introml-worked-c08-02",
+    "introml-worked-c08-03",
+    "introml-worked-c08-04",
+    "introml-worked-c08-05",
+    "introml-worked-c08-06",
+    "introml-worked-c09-01",
+    "introml-worked-c09-02",
+    "introml-worked-c09-03",
+    "introml-worked-c09-04",
+    "introml-worked-c09-05",
+    "introml-worked-c09-06",
+    "introml-worked-c09-07",
+    "introml-worked-c10-01",
+    "introml-worked-c10-02",
+    "introml-worked-c10-03",
+    "introml-worked-c10-04",
+    "introml-worked-c10-05",
+    "introml-worked-c10-06",
+    "introml-worked-c10-07",
+    "introml-worked-c11-01",
+    "introml-worked-c11-02",
+    "introml-worked-c11-03",
+    "introml-worked-c11-04",
+    "introml-worked-c11-05",
+    "introml-worked-c11-06",
+    "introml-worked-c11-07",
+    "introml-worked-c11-08",
+    "introml-worked-c12-01",
+    "introml-worked-c12-02",
+    "introml-worked-c12-03",
+    "introml-worked-c12-04",
+    "introml-worked-c12-05",
+    "introml-worked-c12-06",
+    "introml-worked-c12-07",
+    "introml-worked-c13-01",
+    "introml-worked-c13-02",
+    "introml-worked-c13-03",
+    "introml-worked-c13-04",
+    "introml-worked-c13-05",
+    "introml-worked-c13-06",
+    "introml-worked-c05-11",
+    "introml-worked-c05-12",
+    "introml-worked-c05-13",
+    "introml-worked-c05-14",
+    "introml-worked-c05-15",
+    "introml-worked-c10-08",
+    "introml-worked-c10-09",
+    "introml-worked-c10-10"
   ]
 }

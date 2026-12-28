@@ -1,6 +1,6 @@
 {
   "subjectId": "IntroML",
-  "version": "reference-3",
+  "version": "reference-5",
   "label": "Đáp án tham khảo đã đối chiếu slide",
   "answers": {
     "20211-q02": [
@@ -1553,6 +1553,390 @@
     ],
     "introml-practice-c13-23": [
       "C"
+    ],
+    "introml-interview-c01-01": [
+      "A"
+    ],
+    "introml-interview-c01-02": [
+      "B"
+    ],
+    "introml-interview-c01-03": [
+      "B"
+    ],
+    "introml-interview-c02-01": [
+      "D"
+    ],
+    "introml-interview-c02-02": [
+      "A"
+    ],
+    "introml-interview-c02-03": [
+      "A"
+    ],
+    "introml-interview-c03-01": [
+      "C"
+    ],
+    "introml-interview-c03-02": [
+      "A"
+    ],
+    "introml-interview-c03-03": [
+      "A"
+    ],
+    "introml-interview-c04-01": [
+      "C"
+    ],
+    "introml-interview-c04-02": [
+      "D"
+    ],
+    "introml-interview-c04-03": [
+      "D"
+    ],
+    "introml-interview-c05-01": [
+      "D"
+    ],
+    "introml-interview-c05-02": [
+      "C"
+    ],
+    "introml-interview-c05-03": [
+      "C"
+    ],
+    "introml-interview-c06-01": [
+      "B"
+    ],
+    "introml-interview-c06-02": [
+      "B"
+    ],
+    "introml-interview-c06-03": [
+      "C"
+    ],
+    "introml-interview-c07-01": [
+      "C"
+    ],
+    "introml-interview-c07-02": [
+      "D"
+    ],
+    "introml-interview-c07-03": [
+      "B"
+    ],
+    "introml-interview-c08-01": [
+      "A"
+    ],
+    "introml-interview-c08-02": [
+      "C"
+    ],
+    "introml-interview-c08-03": [
+      "C"
+    ],
+    "introml-interview-c09-01": [
+      "A"
+    ],
+    "introml-interview-c09-02": [
+      "C"
+    ],
+    "introml-interview-c09-03": [
+      "D"
+    ],
+    "introml-interview-c10-01": [
+      "B"
+    ],
+    "introml-interview-c10-02": [
+      "D"
+    ],
+    "introml-interview-c10-03": [
+      "A"
+    ],
+    "introml-interview-c11-01": [
+      "D"
+    ],
+    "introml-interview-c11-02": [
+      "B"
+    ],
+    "introml-interview-c11-03": [
+      "B"
+    ],
+    "introml-interview-c12-01": [
+      "B"
+    ],
+    "introml-interview-c12-02": [
+      "B"
+    ],
+    "introml-interview-c12-03": [
+      "C"
+    ],
+    "introml-interview-c13-01": [
+      "A"
+    ],
+    "introml-interview-c13-02": [
+      "D"
+    ],
+    "introml-interview-c13-03": [
+      "A"
+    ],
+    "introml-worked-c01-01": [
+      "B"
+    ],
+    "introml-worked-c01-02": [
+      "C"
+    ],
+    "introml-worked-c01-03": [
+      "D"
+    ],
+    "introml-worked-c02-01": [
+      "C"
+    ],
+    "introml-worked-c02-02": [
+      "C"
+    ],
+    "introml-worked-c02-03": [
+      "D"
+    ],
+    "introml-worked-c02-04": [
+      "A"
+    ],
+    "introml-worked-c02-05": [
+      "A"
+    ],
+    "introml-worked-c03-01": [
+      "C"
+    ],
+    "introml-worked-c03-02": [
+      "D"
+    ],
+    "introml-worked-c03-03": [
+      "B"
+    ],
+    "introml-worked-c04-01": [
+      "D"
+    ],
+    "introml-worked-c04-02": [
+      "C"
+    ],
+    "introml-worked-c04-03": [
+      "B"
+    ],
+    "introml-worked-c04-04": [
+      "A"
+    ],
+    "introml-worked-c04-05": [
+      "D"
+    ],
+    "introml-worked-c04-06": [
+      "D"
+    ],
+    "introml-worked-c04-07": [
+      "D"
+    ],
+    "introml-worked-c05-01": [
+      "D"
+    ],
+    "introml-worked-c05-02": [
+      "C"
+    ],
+    "introml-worked-c05-03": [
+      "D"
+    ],
+    "introml-worked-c05-04": [
+      "B"
+    ],
+    "introml-worked-c05-05": [
+      "A"
+    ],
+    "introml-worked-c05-06": [
+      "A"
+    ],
+    "introml-worked-c05-07": [
+      "B"
+    ],
+    "introml-worked-c05-08": [
+      "A"
+    ],
+    "introml-worked-c05-09": [
+      "D"
+    ],
+    "introml-worked-c05-10": [
+      "B"
+    ],
+    "introml-worked-c06-01": [
+      "A"
+    ],
+    "introml-worked-c06-02": [
+      "A"
+    ],
+    "introml-worked-c06-03": [
+      "C"
+    ],
+    "introml-worked-c06-04": [
+      "A"
+    ],
+    "introml-worked-c06-05": [
+      "A"
+    ],
+    "introml-worked-c07-01": [
+      "A"
+    ],
+    "introml-worked-c07-02": [
+      "C"
+    ],
+    "introml-worked-c07-03": [
+      "C"
+    ],
+    "introml-worked-c07-04": [
+      "B"
+    ],
+    "introml-worked-c07-05": [
+      "B"
+    ],
+    "introml-worked-c07-06": [
+      "B"
+    ],
+    "introml-worked-c07-07": [
+      "B"
+    ],
+    "introml-worked-c08-01": [
+      "D"
+    ],
+    "introml-worked-c08-02": [
+      "C"
+    ],
+    "introml-worked-c08-03": [
+      "C"
+    ],
+    "introml-worked-c08-04": [
+      "C"
+    ],
+    "introml-worked-c08-05": [
+      "C"
+    ],
+    "introml-worked-c08-06": [
+      "B"
+    ],
+    "introml-worked-c09-01": [
+      "C"
+    ],
+    "introml-worked-c09-02": [
+      "D"
+    ],
+    "introml-worked-c09-03": [
+      "D"
+    ],
+    "introml-worked-c09-04": [
+      "C"
+    ],
+    "introml-worked-c09-05": [
+      "D"
+    ],
+    "introml-worked-c09-06": [
+      "A"
+    ],
+    "introml-worked-c09-07": [
+      "C"
+    ],
+    "introml-worked-c10-01": [
+      "A"
+    ],
+    "introml-worked-c10-02": [
+      "C"
+    ],
+    "introml-worked-c10-03": [
+      "D"
+    ],
+    "introml-worked-c10-04": [
+      "C"
+    ],
+    "introml-worked-c10-05": [
+      "B"
+    ],
+    "introml-worked-c10-06": [
+      "D"
+    ],
+    "introml-worked-c10-07": [
+      "A"
+    ],
+    "introml-worked-c11-01": [
+      "D"
+    ],
+    "introml-worked-c11-02": [
+      "B"
+    ],
+    "introml-worked-c11-03": [
+      "C"
+    ],
+    "introml-worked-c11-04": [
+      "A"
+    ],
+    "introml-worked-c11-05": [
+      "A"
+    ],
+    "introml-worked-c11-06": [
+      "A"
+    ],
+    "introml-worked-c11-07": [
+      "B"
+    ],
+    "introml-worked-c11-08": [
+      "D"
+    ],
+    "introml-worked-c12-01": [
+      "C"
+    ],
+    "introml-worked-c12-02": [
+      "C"
+    ],
+    "introml-worked-c12-03": [
+      "B"
+    ],
+    "introml-worked-c12-04": [
+      "B"
+    ],
+    "introml-worked-c12-05": [
+      "D"
+    ],
+    "introml-worked-c12-06": [
+      "A"
+    ],
+    "introml-worked-c12-07": [
+      "D"
+    ],
+    "introml-worked-c13-01": [
+      "D"
+    ],
+    "introml-worked-c13-02": [
+      "B"
+    ],
+    "introml-worked-c13-03": [
+      "D"
+    ],
+    "introml-worked-c13-04": [
+      "A"
+    ],
+    "introml-worked-c13-05": [
+      "B"
+    ],
+    "introml-worked-c13-06": [
+      "B"
+    ],
+    "introml-worked-c05-11": [
+      "A"
+    ],
+    "introml-worked-c05-12": [
+      "B"
+    ],
+    "introml-worked-c05-13": [
+      "C"
+    ],
+    "introml-worked-c05-14": [
+      "A"
+    ],
+    "introml-worked-c05-15": [
+      "A"
+    ],
+    "introml-worked-c10-08": [
+      "A"
+    ],
+    "introml-worked-c10-09": [
+      "B"
+    ],
+    "introml-worked-c10-10": [
+      "D"
     ]
   },
   "excluded": {

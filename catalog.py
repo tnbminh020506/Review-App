@@ -5,7 +5,10 @@ from random import SystemRandom
 
 
 MULTIPLE_CHOICE_TYPES = {'single_choice', 'multiple_choice', 'true_false'}
+DIFFICULTIES = {'easy', 'medium', 'hard'}
+QUESTION_KINDS = {'theory', 'exercise'}
 QUIZ_SIZE = 20
+RECENT_QUIZ_LIMIT = 3
 random = SystemRandom()
 
 
@@ -51,6 +54,9 @@ class Subject:
                 raise ValueError(f'{manifest}: môn hoặc chương không hợp lệ cho {q["id"]}.')
             if not q.get('isComplete', True):
                 continue
+            if 'questionKind' in q and (
+                    q['questionKind'] not in QUESTION_KINDS or q.get('difficulty') not in DIFFICULTIES):
+                raise ValueError(f'{manifest}: nhãn câu hỏi không hợp lệ cho {q["id"]}.')
             options = q['options']
             if (q['type'] not in MULTIPLE_CHOICE_TYPES or len(options) < 2
                     or len({o['id'] for o in options}) != len(options)):
@@ -90,8 +96,17 @@ class Subject:
             raise ValueError(f'{manifest}: tệp tự luận không hợp lệ.')
 
         self.complete = [q for q in questions if q.get('isComplete', True)]
+        practice_ids = bank.get('practiceQuestionIds')
+        self.curated = practice_ids is not None
+        self.practice = self.complete
+        if self.curated:
+            if (not isinstance(practice_ids, list)
+                    or any(not isinstance(qid, str) or qid not in self.answers for qid in practice_ids)
+                    or len(set(practice_ids)) != len(practice_ids)):
+                raise ValueError(f'{manifest}: danh sách câu luyện không hợp lệ.')
+            self.practice = [self.questions[qid] for qid in practice_ids]
         self.quiz_groups = {}
-        for q in self.complete:
+        for q in self.practice:
             if q['id'] in self.answers:
                 self.quiz_groups.setdefault(fingerprint(q), []).append(q)
 
@@ -99,29 +114,44 @@ class Subject:
         return {
             'id': self.id,
             'title': self.title,
-            'questionCount': len(self.complete),
-            'gradedCount': len(self.answers),
+            'questionCount': len(self.practice),
+            'gradedCount': sum(q['id'] in self.answers for q in self.practice),
             'quizPoolCount': len(self.quiz_groups),
             'essayCount': len(self.essays),
             'answerLabel': self.answer_label,
             'chapters': [
                 {
                     **chapter,
-                    'questionCount': sum(q['chapterId'] == chapter['id'] for q in self.complete),
+                    'questionCount': sum(q['chapterId'] == chapter['id'] for q in self.practice),
                 }
                 for chapter in self.chapters
             ],
         }
 
-    def select(self, mode, chapter_id):
+    def select(self, mode, chapter_id, recent=()):
         if mode == 'random':
-            groups = random.sample(list(self.quiz_groups.values()), QUIZ_SIZE)
-            return [random.choice(group) for group in groups]
-        return [q for q in self.complete if q['chapterId'] == chapter_id]
+            groups = list(self.quiz_groups.values())
+            if recent:
+                # Rank unseen groups first, then prefer the least recently used.
+                last_seen = {}
+                for age, ids in enumerate(reversed(recent), start=1):
+                    last_seen.update(dict.fromkeys(ids, age))
+                random.shuffle(groups)
+                groups.sort(key=lambda group: max(last_seen.get(q['id'], 0) for q in group))
+                groups = groups[:QUIZ_SIZE]
+            else:
+                groups = random.sample(groups, QUIZ_SIZE)
+            questions = [random.choice(group) for group in groups]
+            random.shuffle(questions)
+            return questions
+        return [q for q in self.practice if q['chapterId'] == chapter_id]
 
     def snapshot(self, question):
         question_id = question['id']
-        public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media', 'difficulty')
+        public_fields = (
+            'id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media',
+            'difficulty', 'questionKind',
+        )
         public = {field: question[field] for field in public_fields if field in question}
         public['gradable'] = question_id in self.answers
         snapshot = {'question': public, 'correct': self.answers.get(question_id)}

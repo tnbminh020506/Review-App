@@ -1498,5 +1498,389 @@
   },
   "introml-practice-c13-23": {
     "text": "Giảm minsup làm điều kiện support lỏng hơn. Support và confidence của một luật đã có không đổi khi dữ liệu giữ nguyên, nên các luật đã qua vẫn qua."
+  },
+  "introml-interview-c01-01": {
+    "text": "Recall cần cả TP và FN trong quần thể. Khi mọi đơn có xác suất được gán nhãn dương, trọng số nghịch đảo xác suất giúp ước lượng tổng TP/FN. Các cách còn lại để sót ít nhất một vùng hoặc chỉ cân bằng dữ liệu đã tuyển chọn."
+  },
+  "introml-interview-c01-02": {
+    "text": "Hiệu số tỷ lệ giữa hai nhánh ngẫu nhiên ước lượng mức tăng do gửi. Xếp theo xác suất mua sẽ ưu tiên cả những người vốn đã mua."
+  },
+  "introml-interview-c01-03": {
+    "text": "Những mốc chưa đủ theo dõi chứa dữ liệu bị kiểm duyệt. Coi chúng là âm hoặc chỉ giữ ca dương sớm làm lệch nhãn. Đổi cửa sổ theo mẫu làm thay đổi mục tiêu dự báo."
+  },
+  "introml-interview-c02-01": {
+    "text": "Median train là 2. Train sau điền là [0,2,4,2], mean 2 và phương sai 2. Validation thành [(8−2)/√2,0]. √6 tương ứng dùng độ lệch chuẩn mẫu."
+  },
+  "introml-interview-c02-02": {
+    "text": "Thông tin chỉ dùng được khi đã có hiệu lực và đã đến hệ thống. Holdout theo thời gian không sửa được một phép join phục dựng sai ở từng mẫu."
+  },
+  "introml-interview-c02-03": {
+    "text": "Encoding ngoài fold giữ nhãn của dòng ngoài phép tính. Validation áp dụng thống kê train; dùng nhãn validation ở bất kỳ bước fit nào gây rò rỉ."
+  },
+  "introml-interview-c03-01": {
+    "text": "Khoảng cách nhỏ và loss cao hơn đường cơ sở gợi ý sai số xấp xỉ hoặc tối ưu. So sánh có kiểm soát với họ linh hoạt hơn kiểm tra trực tiếp giả thuyết về năng lực biểu diễn."
+  },
+  "introml-interview-c03-02": {
+    "text": "Tính lồng nhau chỉ áp dụng cho giá trị tối ưu của cùng hàm mục tiêu. Nghiệm H1 khả thi trong H2; nghiệm H2 có thể đổi loss lấy penalty nhỏ hơn."
+  },
+  "introml-interview-c03-03": {
+    "text": "Vòng ngoài giữ vai trò đánh giá sau chọn. So sánh theo cặp giảm nhiễu do cách chia. Các cách dùng lại validation không xử lý được việc cấu hình thắng đã được chọn dựa vào chính tập đó."
+  },
+  "introml-interview-c04-01": {
+    "text": "Tổng bình phương nhỏ nhất khi chia đều. Bất đẳng thức tam giác cho abs(w₁)+abs(w₂)≥s, bằng s cho mọi cặp không âm có tổng s."
+  },
+  "introml-interview-c04-02": {
+    "text": "Trực giao cho hai bài toán một chiều. Với w>0, đạo hàm 8w−2xᵀy+6 cho w₁=0,75. Tại w₂=0, abs(2x₂ᵀy)=4≤6 nên điều kiện dưới gradient thỏa."
+  },
+  "introml-interview-c04-03": {
+    "text": "Hệ số slope trở thành w/10 và intercept hấp thụ phần cộng 7. Để λ′(w/10)²=λw² cần λ′=100λ."
+  },
+  "introml-interview-c05-01": {
+    "text": "A có 76 FN và 16 FP, chi phí 396. B có 78 FN và 18 FP, chi phí 408. AUC xét toàn miền ngưỡng nên có thể xếp hạng khác top 40."
+  },
+  "introml-interview-c05-02": {
+    "text": "Thiết bị là đơn vị độc lập và đơn vị triển khai. Bootstrap theo thiết bị duy trì tương quan nội cụm. Giữ hai mô hình trên cùng mẫu để tính chênh lệch theo cặp."
+  },
+  "introml-interview-c05-03": {
+    "text": "Thứ tự thời gian mô phỏng drift. Loại khách đã thấy khỏi test mô phỏng cold start. Chỉ thỏa một điều kiện sẽ đo một mục tiêu khác."
+  },
+  "introml-interview-c06-01": {
+    "text": "Phiếu + là 1/√(1+4s²)+1/3. Để vượt 1/2, cần √(1+4s²)<6, tức s<√35/2."
+  },
+  "introml-interview-c06-02": {
+    "text": "Hai điểm trùng có cùng trọng số 1/ε và chiếm gần như toàn bộ tổng trọng số. Giới hạn là trung bình của 2 và 10."
+  },
+  "introml-interview-c06-03": {
+    "text": "Đối chiếu top-k đo chất lượng truy xuất; so dự đoán trên cùng truy vấn đo ảnh hưởng lên tác vụ. Thay láng giềng cùng nhãn có thể không đổi kết quả."
+  },
+  "introml-interview-c07-01": {
+    "text": "Var(trung bình)=σ²[ρ+(1−ρ)/T]. Tăng số cây làm giảm phần độc lập, nhưng phần tương quan để lại sàn phương sai."
+  },
+  "introml-interview-c07-02": {
+    "text": "Sau A, entropy có trọng số H(1/8)≈0,544 và 2 lỗi. Sau B, entropy (12/16)H(1/3)≈0,689 và 4 lỗi. Entropy cha giống nhau."
+  },
+  "introml-interview-c07-03": {
+    "text": "Một dòng OOB không có nghĩa khách tương ứng OOB. Bootstrap theo khách bảo đảm cây đánh giá chưa thấy khách đó."
+  },
+  "introml-interview-c08-01": {
+    "text": "Bỏ x khỏi cụm 1 làm giảm (4/3)·4=16/3. Thêm vào cụm 2 làm tăng (6/7)·9=54/7. Hiệu là 50/21; mức 5 giữ cố định tâm."
+  },
+  "introml-interview-c08-02": {
+    "text": "Với (0,3), ranh giới lần đầu 1,5, sau cập nhật thành 2,5 rồi khoảng 3,75 rồi 35/6, lần lượt kéo điểm 2 và 3 về trái. (2,10) tách đúng hai cụm ngay."
+  },
+  "introml-interview-c08-03": {
+    "text": "Bước 1/n duy trì trung bình tích lũy, cho 100/109. Bước cố định để lại tỉ lệ sai lệch 0,9¹⁰, cho 10(1−0,9¹⁰)."
+  },
+  "introml-interview-c09-01": {
+    "text": "Odds train là 1,5, bằng likelihood ratio vì prior cân bằng. Odds mới là 1,5·0,25=3/8, posterior 3/11. Ngưỡng chi phí là 1/(3+1)."
+  },
+  "introml-interview-c09-02": {
+    "text": "Odds ban đầu là 3/5. Nhân bản cột làm odds tính toán thành 9/5. Bản sao không cung cấp thêm bằng chứng thực."
+  },
+  "introml-interview-c09-03": {
+    "text": "Bernoulli dùng cả sự vắng mặt. Điểm tỉ lệ với 0,8·0,4=0,32 và 0,4·0,9=0,36; chuẩn hóa được 8/17."
+  },
+  "introml-interview-c10-01": {
+    "text": "Số mẫu hiệu dụng A là 1,6 trên tổng 3. Tổng x có trọng số bằng 3,2, nên mean là 3,2/1,6=2."
+  },
+  "introml-interview-c10-02": {
+    "text": "Log tỉ số posterior là 2+[(x−4)²−x²]/2=10−4x. Đặt bằng 0 cho x=2,5."
+  },
+  "introml-interview-c10-03": {
+    "text": "Bước E chính xác đặt phân phối biến ẩn bằng posterior, làm cận dưới chạm likelihood cũ. Cắt responsibility phá tính chặt; việc tối ưu cận khi đó chưa đủ."
+  },
+  "introml-interview-c11-01": {
+    "text": "f=4 và dL/df=3. Đạo hàm f có ba đóng góp bằng 2 từ trọng số ngoài, trọng số trong ReLU và nhánh tắt. Tổng là 6, nhân 3 được 18."
+  },
+  "introml-interview-c11-02": {
+    "text": "Gradient trung bình toàn tập là (4·2+4·(−1)+2·5)/10=1,4. Trung bình đều giữa các batch làm batch cuối 2 mẫu có trọng số quá lớn."
+  },
+  "introml-interview-c11-03": {
+    "text": "BCE cho dL/dz=p−y. Bình phương nhân thêm p(1−p)=0,0099 vì đạo hàm sigmoid. Tỉ số là 1/0,0099≈101."
+  },
+  "introml-interview-c12-01": {
+    "text": "Chọn w′=w/3, giữ b. Điểm số và hinge giữ nguyên, norm bình phương chia 9. Chọn C′=C/9 để toàn mục tiêu chia 9."
+  },
+  "introml-interview-c12-02": {
+    "text": "C không xuất hiện trong kernel. Một γ chung chỉ bù chính xác khi mọi khoảng cách bình phương liên quan thay đổi cùng tỷ lệ, điều không đảm bảo với dãn một trục."
+  },
+  "introml-interview-c12-03": {
+    "text": "Margin<1 kéo theo slack dương nên KKT buộc α=C. Ở margin đúng 1, α không bắt buộc đạt C; margin>1 buộc α=0."
+  },
+  "introml-interview-c13-01": {
+    "text": "Support đổi từ 12% xuống 10%, confidence giữ 60%. Support B giảm từ 40% xuống 1/3 nên lift tăng từ 1,5 lên 1,8."
+  },
+  "introml-interview-c13-02": {
+    "text": "Các tập AB và AC cùng nằm trong 40 giỏ có A nên giao ít nhất 30+30−40=20. Cận đạt được với 20 giỏ ABC, 10 giỏ cho mỗi cặp đúng hai mục, 50 giỏ không có cả ba mục."
+  },
+  "introml-interview-c13-03": {
+    "text": "Các luật đều có cùng tử số support(ABCD). AB⊂ABC nên support(AB)≥support(ABC), confidence của AB→CD không thể lớn hơn. Các vế trái khác không lồng nhau."
+  },
+  "introml-worked-c01-01": {
+    "text": "Gộp các dòng theo đơn, rồi cộng giá mỗi đơn. Mỗi đơn là một mẫu với giá trị đích của chính đơn."
+  },
+  "introml-worked-c01-02": {
+    "text": "A trả sau 6 ngày, B sau 8 ngày. C mới theo dõi được 6 ngày."
+  },
+  "introml-worked-c01-03": {
+    "text": "Giữ lượng bán số để đổi chính sách sau này. Áp ngưỡng 5 xác định đúng B và E."
+  },
+  "introml-worked-c02-01": {
+    "text": "Điền 6. Dải train là 8, offset 2, nên áp dụng (x−2)/8."
+  },
+  "introml-worked-c02-02": {
+    "text": "Bin cuối có biên 8 và 15. Khoảng cách từ 10 đến hai biên là 2 và 5."
+  },
+  "introml-worked-c02-03": {
+    "text": "A có d²=2,25. B khác hai cột one-hot nên d²=2."
+  },
+  "introml-worked-c02-04": {
+    "text": "Thô là (30+50+40)/3=40. Giá cuối X=50 và Y=40, trung bình 45."
+  },
+  "introml-worked-c02-05": {
+    "text": "Các độ lệch là [0,0,0,4], median của chúng bằng 0."
+  },
+  "introml-worked-c03-01": {
+    "text": "Dự báo tối ưu bằng kỳ vọng 2. Rủi ro là 0,75·4+0,25·36=12."
+  },
+  "introml-worked-c03-02": {
+    "text": "Chỉ 1 và 3 đủ nhanh. Validation loss 0,39 của 3 thấp hơn 0,41 của 1."
+  },
+  "introml-worked-c03-03": {
+    "text": "A có sai số tuyệt đối (2,0,8), tổng 10 và SSE 68. B có (4,2,6), tổng 12 và SSE 56."
+  },
+  "introml-worked-c04-01": {
+    "text": "Trung bình x=1, y=3. Slope=[2+3]/2=2,5, intercept=0,5. Tại x=3 được 8."
+  },
+  "introml-worked-c04-02": {
+    "text": "Σxy=11, Σx²=5. OLS là 11/5; Ridge là 11/(5+5)."
+  },
+  "introml-worked-c04-03": {
+    "text": "Hai phần dư dự báo trừ đích đều −2. Gradient theo b là −2, theo w là −4."
+  },
+  "introml-worked-c04-04": {
+    "text": "Phần dư y−x=(1,0,2), chặn tối ưu bằng mean 1. Phần dư mới (0,−1,1), SSE=2."
+  },
+  "introml-worked-c04-05": {
+    "text": "Giải (XᵀX+2I)w=Xᵀy, nên w=(4/4,8/10)."
+  },
+  "introml-worked-c04-06": {
+    "text": "Dự đoán (2,3,4), lấy đích trừ dự báo được (−1,2,−1)."
+  },
+  "introml-worked-c04-07": {
+    "text": "Mục tiêu lần lượt 18; 16; 16,5. Xếp thứ tự theo tổng."
+  },
+  "introml-worked-c05-01": {
+    "text": "TP=2, FP=2, FN=1. Precision=2/4, recall=2/3 và F1=4/(4+2+1)."
+  },
+  "introml-worked-c05-02": {
+    "text": "Điểm dương 0,9 thắng 3 cặp. Điểm 0,5 thắng 1, hòa 1, thua 1; tổng 4,5/6."
+  },
+  "introml-worked-c05-03": {
+    "text": "Cột 2 có 1+5+1=7 dự đoán lớp 2, đúng 5."
+  },
+  "introml-worked-c05-04": {
+    "text": "Gộp: 76/100. Accuracy từng fold 90%,70%,60%,80%, trung bình 75%."
+  },
+  "introml-worked-c05-05": {
+    "text": "Bình phương lỗi lần lượt 0,01;0,36;0,36;0,01. Tổng 0,74 chia 4."
+  },
+  "introml-worked-c05-06": {
+    "text": "So sánh 21+4c<12+9c, tương đương 9<5c."
+  },
+  "introml-worked-c05-07": {
+    "text": "Mỗi fold ngoài cần 3·4·4=48 lần thử và 1 lần refit. Tổng 5·49=245."
+  },
+  "introml-worked-c05-08": {
+    "text": "TPR=30/50=0,6, TNR=90/100=0,9. Trung bình 0,75."
+  },
+  "introml-worked-c05-09": {
+    "text": "Hai kết quả gộp đều 98/120; macro A=(90%+40%)/2=65%, B=(84%+70%)/2=77%."
+  },
+  "introml-worked-c05-10": {
+    "text": "TP=40, FP=4%·950=38, precision=40/78≈51%."
+  },
+  "introml-worked-c06-01": {
+    "text": "Ba điểm gần là A,B,C. Phiếu đều cho −. Theo 1/d², + có 1, − có 1/2+1/4."
+  },
+  "introml-worked-c06-02": {
+    "text": "Hai điểm gần nhất là B,C cùng cách 1, phiếu hòa. B đứng trước C."
+  },
+  "introml-worked-c06-03": {
+    "text": "Trọng số ba điểm gần là 1,1/2,1/3. Tổng tử 3+4,5+5=12,5; mẫu 11/6, kết quả 75/11."
+  },
+  "introml-worked-c06-04": {
+    "text": "Láng giềng của A,B,C,D,E lần lượt là B,A,D,C,D. Chỉ E sai."
+  },
+  "introml-worked-c06-05": {
+    "text": "Manhattan: 5,6,6. Chebyshev: 4,3,6. Hai độ đo chọn khác nhau."
+  },
+  "introml-worked-c07-01": {
+    "text": "Gini cha=0,5, Gini mỗi con=1−0,8²−0,2²=0,32. Mức giảm 0,18."
+  },
+  "introml-worked-c07-02": {
+    "text": "Ở 2,5 nhánh trái thuần, nhánh phải (1,1,0) sai 1. Ba vách còn lại đều sai 2."
+  },
+  "introml-worked-c07-03": {
+    "text": "B không có trong bootstrap cây 2 và 4. Hai cây này đều dự đoán âm."
+  },
+  "introml-worked-c07-04": {
+    "text": "Vách sau điểm 2 cho hai cặp (0,2),(6,8), mỗi cặp SSE=2. Vách sau điểm 1 chứa (2,6,8) cùng lá, SSE lớn hơn."
+  },
+  "introml-worked-c07-05": {
+    "text": "Entropy của X≈0,811. Y cho (6/8)·H(1/3)≈0,689. Cùng entropy cha nên Y có IG cao hơn."
+  },
+  "introml-worked-c07-06": {
+    "text": "Subtree đúng vị trí 1,3,5. Lá + đúng 1,2,5. Khi hòa, chọn lá."
+  },
+  "introml-worked-c07-07": {
+    "text": "Bỏ phiếu là +,−,−. Trung bình (1+0,25+0,4)/3=0,55, trên ngưỡng."
+  },
+  "introml-worked-c08-01": {
+    "text": "A,B về tâm A; C,D,E về tâm C. Lấy mean tọa độ từng cụm."
+  },
+  "introml-worked-c08-02": {
+    "text": "Cụm (0,2,4) tâm 2 có SSE 8. Cụm (8,10) tâm 9 có SSE 2."
+  },
+  "introml-worked-c08-03": {
+    "text": "Sau x=4 tâm trái là 2. Tại x=6 hòa 4–4 nên tâm trái thành 4. Tại x=5 trái thắng và thành 4,5, tâm phải còn 10."
+  },
+  "introml-worked-c08-04": {
+    "text": "Lần đầu cụm phải là (1,6,7), tâm 14/3. Ranh giới mới 7/3 đẩy 1 về trái."
+  },
+  "introml-worked-c08-05": {
+    "text": "A có SSE 1/2+14=14,5. B có SSE 26/3+8=50/3. Vậy A thấp hơn B đúng 13/6."
+  },
+  "introml-worked-c08-06": {
+    "text": "Trung bình trọng số là (1·0+3·2)/4=1,5; SSE=2,25+3·0,25=3."
+  },
+  "introml-worked-c09-01": {
+    "text": "Điểm + là 0,25·0,8·0,6=0,12; điểm − là 0,75·0,4·0,2=0,06."
+  },
+  "introml-worked-c09-02": {
+    "text": "Hai mẫu số đều 9. Tích tử của + là 4·4=16, của − là 2·1=2; chuẩn hóa 16/18."
+  },
+  "introml-worked-c09-03": {
+    "text": "Posterior là Beta(7,8). Mean=7/15 và mode=(7−1)/(7+8−2)=6/13."
+  },
+  "introml-worked-c09-04": {
+    "text": "P(+)=2/3, P(vắng w∣+)=(5+1)/(20+2)=6/22. Tích bằng 2/11."
+  },
+  "introml-worked-c09-05": {
+    "text": "Odds mới=(1/9)·4²=16/9. Posterior là 16/25."
+  },
+  "introml-worked-c09-06": {
+    "text": "Prior odds là 1/4, sau x là 1/2. Nhân thêm ratio 2 sẽ đạt 1."
+  },
+  "introml-worked-c09-07": {
+    "text": "Hệ số chuẩn hóa và prior triệt tiêu. Hai bình phương khoảng cách bằng nhau tại trung điểm 3."
+  },
+  "introml-worked-c10-01": {
+    "text": "Điểm có trọng số đều bằng 0,15; chuẩn hóa cho 0,5."
+  },
+  "introml-worked-c10-02": {
+    "text": "Mean=(0+1+6)/2=3,5. E[x²]=(0+2+36)/2=19, trừ 3,5² được 6,75."
+  },
+  "introml-worked-c10-03": {
+    "text": "Trách nhiệm là hằng theo mẫu, bằng prior tương ứng. Các moment có trọng số sau chuẩn hóa bằng moment toàn tập cho cả hai."
+  },
+  "introml-worked-c10-04": {
+    "text": "Cộng log₂ theo từng điểm: −1−2−1=−4. Chia 3 được −4/3."
+  },
+  "introml-worked-c10-05": {
+    "text": "Trọng số mềm =2,0/4. Gán cứng chọn A ở hai quan sát, cho 2/4."
+  },
+  "introml-worked-c10-06": {
+    "text": "A: 10+100=110; B: 20+90=110. Likelihood tăng vừa đủ bù số tham số."
+  },
+  "introml-worked-c10-07": {
+    "text": "Trừ max cho score (0,0,−1). Chuẩn hóa (1,1,e⁻¹) cho e⁻¹/(2+e⁻¹)."
+  },
+  "introml-worked-c11-01": {
+    "text": "z₁=1, z₂=−1; h=(1,0), đầu ra 2."
+  },
+  "introml-worked-c11-02": {
+    "text": "Mẫu 1 cập nhật (2,1), mẫu 2 cập nhật (1,0), mẫu 3 có margin dương nên giữ nguyên."
+  },
+  "introml-worked-c11-03": {
+    "text": "z=1, h=1, ŷ=2. Gradient qua ReLU nhánh dương bằng 2 theo z, nhân x ra 6 theo w."
+  },
+  "introml-worked-c11-04": {
+    "text": "Khai triển 6x+3+2x−4+4=8x+3."
+  },
+  "introml-worked-c11-05": {
+    "text": "Softmax cho (1/4,1/4,1/2); loss −ln(1/4). Gradient lớp không phải nhãn bằng xác suất."
+  },
+  "introml-worked-c11-06": {
+    "text": "Gradient mean là (−1,2). Trừ 0,1 lần véc-tơ đó."
+  },
+  "introml-worked-c11-07": {
+    "text": "ŷ=6; đạo hàm ŷ theo w là 1+2w=5. Nhân hệ số ŷ−4=2 cho 10."
+  },
+  "introml-worked-c11-08": {
+    "text": "v₁=3, w₁=1,7. v₂=2,7−1=1,7; w₂=1,7−0,17."
+  },
+  "introml-worked-c12-01": {
+    "text": "Margin lần lượt (3,−1,0,1,−3). Áp dụng max(0,1−margin)."
+  },
+  "introml-worked-c12-02": {
+    "text": "Hai điểm sát nhất là −2 và 2. Đặt f(−2)=−1, f(2)=1 để suy ra w=1/2,b=0, bề rộng 2/abs(w)=4."
+  },
+  "introml-worked-c12-03": {
+    "text": "Tổng đối ngẫu cho 2(a·x)−2(b·x)−1=4−2−1=1."
+  },
+  "introml-worked-c12-04": {
+    "text": "4,5+C<1,5+4C tương đương 3<3C."
+  },
+  "introml-worked-c12-05": {
+    "text": "Bình phương khoảng cách là 1 và 5. Tỷ số e^{−1/2}/e^{−5/2}=e²."
+  },
+  "introml-worked-c12-06": {
+    "text": "f₁ cho mọi margin ≥2. f₂ cho điểm (2,−2) score 0, vi phạm ràng buộc."
+  },
+  "introml-worked-c12-07": {
+    "text": "Chiếu theo phương pháp tuyến (1,2). Trừ [f(Q)/‖w‖²]w=(4/5)(1,2) khỏi Q."
+  },
+  "introml-worked-c13-01": {
+    "text": "Mỗi cặp xuất hiện 3 lần, nên không cắt trước quét. Bộ ba chỉ nằm trong A và E, count 2."
+  },
+  "introml-worked-c13-02": {
+    "text": "A và B có count 4, AB có 3, cho 3/4 hai hướng. C có 4, AC có 2, cho 1/2."
+  },
+  "introml-worked-c13-03": {
+    "text": "Join từ tiền tố A cho ABC, ABD, ACD, tiền tố B cho BCD. ACD và BCD bị bỏ vì thiếu CD. BCE không sinh vì thiếu BE."
+  },
+  "introml-worked-c13-04": {
+    "text": "A→B có confidence 0,75, lift 1,5. A→C có confidence 0,9 nhưng lift 1,125."
+  },
+  "introml-worked-c13-05": {
+    "text": "Tổng AB=22 và tổng A=34. Confidence gộp là 22/34, theo mẫu số giao dịch chứa A."
+  },
+  "introml-worked-c13-06": {
+    "text": "Cả hai confidence đều 0,4 vì group có A và không A cùng kích thước 10 và mỗi group có 4 giỏ B. Support B cũng 0,4."
+  },
+  "introml-worked-c05-11": {
+    "text": "Ba mẫu dương ở hạng 1,3,5. AP=(1+2/3+3/5)/3≈0,756."
+  },
+  "introml-worked-c05-12": {
+    "text": "Đến hết ngày 4 mới biết nhãn của ngày 2. Nhãn ngày 3 cần đến hết ngày 5, lúc bắt đầu ngày 5 vẫn chưa có."
+  },
+  "introml-worked-c05-13": {
+    "text": "Xác suất cả ba lượt đều vào train là 0,8³. Lấy bù được 0,488."
+  },
+  "introml-worked-c05-14": {
+    "text": "Test: (25·2+75·6)/100=5. Theo cơ cấu triển khai: 0,6·2+0,4·6=3,6, giả sử MAE theo nhóm giữ nguyên."
+  },
+  "introml-worked-c05-15": {
+    "text": "Trước có loss 1,2,3; sau có 2,2,2. Cả hai trung bình 2."
+  },
+  "introml-worked-c10-08": {
+    "text": "Responsibility A là 0,1/0,4=0,25 và 0,3/0,5=0,60. Lấy trung bình được 0,425."
+  },
+  "introml-worked-c10-09": {
+    "text": "Mật độ tại 0 tỉ lệ nghịch độ lệch chuẩn, tỉ số 2. Ở đuôi, Gaussian rộng giảm chậm hơn nên chiếm gần hết posterior."
+  },
+  "introml-worked-c10-10": {
+    "text": "Chỉ hai điểm đầu có trọng số. Hai trục đều có độ lệch ±1 so với mean. Phương sai ML dùng mẫu số 2."
   }
 }

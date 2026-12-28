@@ -14,7 +14,7 @@ from socketserver import ThreadingMixIn
 from urllib.parse import parse_qs
 from wsgiref.simple_server import WSGIRequestHandler, WSGIServer
 
-from catalog import QUIZ_SIZE, load_subjects
+from catalog import QUIZ_SIZE, RECENT_QUIZ_LIMIT, load_subjects
 from database import SQLiteDatabase
 
 
@@ -310,11 +310,24 @@ class ReviewRequest:
         else:
             raise ApiError(400, 'Chọn chế độ luyện tập.')
 
-        items = [subject.snapshot(q) for q in subject.select(mode, chapter_id)]
-        if not items:
-            raise ApiError(409, 'Chương này chưa có câu hỏi trắc nghiệm.')
         now = int(time.time())
         with self.app.database.connect(write=True) as db:
+            recent = []
+            if mode == 'random' and subject.curated:
+                # Serialize random attempts so each tab sees the attempts already created.
+                db.execute('SELECT id FROM users WHERE id = ?' + self.app.database.lock_attempt,
+                           (user_id,)).fetchone()
+                attempts = db.execute(
+                    f'''SELECT question_snapshot FROM attempts
+                       WHERE user_id = ? AND subject_id = ? AND mode = 'random'
+                       ORDER BY created_at DESC, {self.app.database.attempt_order} DESC LIMIT ?''',
+                    (user_id, subject.id, RECENT_QUIZ_LIMIT),
+                )
+                recent = [{item['question']['id'] for item in json.loads(attempt['question_snapshot'])}
+                          for attempt in attempts]
+            items = [subject.snapshot(q) for q in subject.select(mode, chapter_id, recent)]
+            if not items:
+                raise ApiError(409, 'Chương này chưa có câu hỏi trắc nghiệm.')
             row = db.execute(
                 '''INSERT INTO attempts (id, user_id, subject_id, chapter_id, mode, created_at,
                           updated_at, total, gradable, answer_label, answer_version, question_snapshot)
