@@ -97,12 +97,23 @@ def summarize(row):
     }
 
 
-def attempt_detail(row):
+def attempt_detail(row, subject=None):
     questions = json.loads(row['question_snapshot'])
     if row['submitted_at'] is not None:
         for item in questions:
+            question = item['question']
             if 'referenceMedia' in item:
-                item['question']['referenceMedia'] = item['referenceMedia']
+                question['referenceMedia'] = item['referenceMedia']
+            explanation = item.get('explanation')
+            if not explanation and subject and question['id'] in subject.explanations:
+                current = subject.questions[question['id']]
+                same_question = all(question.get(field) == current.get(field) for field in
+                                    ('prompt', 'options', 'type', 'media', 'tables', 'referenceMedia'))
+                same_answer = set(item['correct'] or []) == set(subject.answers[question['id']])
+                if same_question and same_answer:
+                    explanation = subject.explanations[question['id']]
+            if explanation:
+                question['explanation'] = explanation
     response = {**summarize(row), 'questions': [item['question'] for item in questions],
                 'answers': json.loads(row['answers'])}
     if row['submitted_at'] is not None:
@@ -305,11 +316,12 @@ class ReviewRequest:
                              (attempt_id, user_id)).fetchone()
             if not row:
                 raise ApiError(404, 'Không tìm thấy bài làm.')
+            subject = self.app.subjects.get(row['subject_id'])
             if not action:
-                return attempt_detail(row)
+                return attempt_detail(row, subject)
             if row['submitted_at'] is not None:
                 if action == 'submit':
-                    return attempt_detail(row)
+                    return attempt_detail(row, subject)
                 raise ApiError(409, 'Bài này đã được nộp.')
             if body.get('revision') != row['revision']:
                 raise ApiError(409, 'Bài làm đã thay đổi. Hãy mở lại bài trong mục Bài đã làm.')
@@ -329,7 +341,7 @@ class ReviewRequest:
                    WHERE id = ? RETURNING *''',
                 (json.dumps(answers), len(answers), now, submitted, score, attempt_id),
             ).fetchone()
-        return attempt_detail(row) if submitted else summarize(row)
+        return attempt_detail(row, subject) if submitted else summarize(row)
 
 
 class ReviewServer(ThreadingMixIn, WSGIServer):

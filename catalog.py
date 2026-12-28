@@ -71,6 +71,14 @@ class Subject:
                     or (q['type'] != 'multiple_choice' and len(answer) != 1)):
                 raise ValueError(f'{manifest}: đáp án không hợp lệ cho {question_id}.')
 
+        explanation_path = self.directory / 'explanations.json'
+        self.explanations = read_json(explanation_path) if explanation_path.is_file() else {}
+        if (not isinstance(self.explanations, dict)
+                or self.explanations.keys() - self.answers.keys()
+                or any(not isinstance(entry, dict) or not isinstance(entry.get('text'), str)
+                       or not entry['text'].strip() for entry in self.explanations.values())):
+            raise ValueError(f'{explanation_path}: mã câu hoặc nội dung giải thích không hợp lệ.')
+
         essays = read_json(manifest.parent / config['essays'])
         self.essays = essays['questions']
         self.supporting_material = essays.get('supportingMaterial', [])
@@ -119,6 +127,8 @@ class Subject:
         if question_id in self.excluded:
             public['gradingNote'] = self.excluded[question_id]
         snapshot = {'question': public, 'correct': self.answers.get(question_id)}
+        if question_id in self.explanations:
+            snapshot['explanation'] = self.explanations[question_id]
         if 'referenceMedia' in question:
             hide_reference = public['gradable'] and not question.get('referenceDuringAttempt')
             destination = snapshot if hide_reference else public

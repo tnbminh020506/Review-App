@@ -163,6 +163,15 @@ h3 { font-size: 1.04rem; letter-spacing: -.015em; }
 .option.correct { background: #dcf5e4; border-color: #4f9867; }
 .option.incorrect { background: #fde2df; border-color: #c95953; }
 .option.incorrect .option-id { color: var(--rust); }
+.answer-explanation {
+  padding: .85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--paper);
+  overflow-wrap: anywhere;
+}
+.answer-explanation h4 { margin: 0 0 .4rem; }
+.answer-explanation p { margin: 0; white-space: pre-line; }
 .option:has(input:disabled), .option input:disabled { cursor: default; }
 .quiz-controls { display: flex; justify-content: space-between; gap: .65rem; flex-wrap: wrap; }
 .navigator { display: grid; gap: .65rem; }

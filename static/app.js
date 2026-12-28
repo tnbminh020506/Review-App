@@ -379,6 +379,12 @@ function renderQuiz(main) {
   if (!question.gradable) {
     card.append(element('p', { class: 'muted small' }, question.gradingNote || 'Câu này chưa có đáp án để tính điểm.'));
   }
+  if (submitted && question.explanation) {
+    card.append(element('section', { class: 'answer-explanation' },
+      element('h4', {}, 'Giải thích đáp án'),
+      element('p', {}, question.explanation.text),
+    ));
+  }
   appendReference(card, question);
   appendSource(card, question);
   if (!submitted) card.append(saveStatus);
