@@ -1,6 +1,6 @@
 {
   "subjectId": "IntroML",
-  "version": "reference-2",
+  "version": "reference-3",
   "label": "Đáp án tham khảo đã đối chiếu slide",
   "answers": {
     "20211-q02": [
@@ -641,6 +641,917 @@
       "B"
     ],
     "20242-f03cfa": [
+      "C"
+    ],
+    "introml-practice-c01-01": [
+      "A"
+    ],
+    "introml-practice-c01-02": [
+      "B"
+    ],
+    "introml-practice-c01-03": [
+      "B"
+    ],
+    "introml-practice-c01-04": [
+      "C"
+    ],
+    "introml-practice-c01-05": [
+      "C"
+    ],
+    "introml-practice-c01-06": [
+      "B"
+    ],
+    "introml-practice-c01-07": [
+      "B"
+    ],
+    "introml-practice-c01-08": [
+      "A"
+    ],
+    "introml-practice-c01-09": [
+      "C"
+    ],
+    "introml-practice-c01-10": [
+      "C"
+    ],
+    "introml-practice-c01-11": [
+      "A"
+    ],
+    "introml-practice-c01-12": [
+      "A"
+    ],
+    "introml-practice-c01-13": [
+      "C"
+    ],
+    "introml-practice-c01-14": [
+      "C"
+    ],
+    "introml-practice-c01-15": [
+      "A"
+    ],
+    "introml-practice-c01-16": [
+      "A"
+    ],
+    "introml-practice-c01-17": [
+      "A"
+    ],
+    "introml-practice-c01-18": [
+      "C"
+    ],
+    "introml-practice-c02-01": [
+      "A"
+    ],
+    "introml-practice-c02-02": [
+      "C"
+    ],
+    "introml-practice-c02-03": [
+      "B"
+    ],
+    "introml-practice-c02-04": [
+      "A"
+    ],
+    "introml-practice-c02-05": [
+      "A"
+    ],
+    "introml-practice-c02-06": [
+      "C"
+    ],
+    "introml-practice-c02-07": [
+      "C"
+    ],
+    "introml-practice-c02-08": [
+      "B"
+    ],
+    "introml-practice-c02-09": [
+      "B"
+    ],
+    "introml-practice-c02-10": [
+      "A"
+    ],
+    "introml-practice-c02-11": [
+      "B"
+    ],
+    "introml-practice-c02-12": [
+      "C"
+    ],
+    "introml-practice-c02-13": [
+      "B"
+    ],
+    "introml-practice-c02-14": [
+      "C"
+    ],
+    "introml-practice-c02-15": [
+      "C"
+    ],
+    "introml-practice-c02-16": [
+      "A"
+    ],
+    "introml-practice-c02-17": [
+      "B"
+    ],
+    "introml-practice-c02-18": [
+      "C"
+    ],
+    "introml-practice-c02-19": [
+      "A",
+      "C"
+    ],
+    "introml-practice-c02-20": [
+      "A"
+    ],
+    "introml-practice-c02-21": [
+      "C"
+    ],
+    "introml-practice-c02-22": [
+      "C"
+    ],
+    "introml-practice-c02-23": [
+      "A"
+    ],
+    "introml-practice-c02-24": [
+      "B"
+    ],
+    "introml-practice-c03-01": [
+      "B"
+    ],
+    "introml-practice-c03-02": [
+      "B"
+    ],
+    "introml-practice-c03-03": [
+      "A"
+    ],
+    "introml-practice-c03-04": [
+      "B",
+      "D"
+    ],
+    "introml-practice-c03-05": [
+      "A"
+    ],
+    "introml-practice-c03-06": [
+      "B"
+    ],
+    "introml-practice-c03-07": [
+      "B"
+    ],
+    "introml-practice-c03-08": [
+      "B"
+    ],
+    "introml-practice-c03-09": [
+      "C"
+    ],
+    "introml-practice-c03-10": [
+      "A"
+    ],
+    "introml-practice-c03-11": [
+      "B"
+    ],
+    "introml-practice-c03-12": [
+      "B"
+    ],
+    "introml-practice-c03-13": [
+      "B"
+    ],
+    "introml-practice-c03-14": [
+      "C"
+    ],
+    "introml-practice-c03-15": [
+      "B"
+    ],
+    "introml-practice-c03-16": [
+      "C"
+    ],
+    "introml-practice-c03-17": [
+      "A"
+    ],
+    "introml-practice-c03-18": [
+      "B"
+    ],
+    "introml-practice-c03-19": [
+      "C"
+    ],
+    "introml-practice-c03-20": [
+      "C"
+    ],
+    "introml-practice-c03-21": [
+      "A"
+    ],
+    "introml-practice-c03-22": [
+      "B"
+    ],
+    "introml-practice-c04-01": [
+      "A"
+    ],
+    "introml-practice-c04-02": [
+      "A"
+    ],
+    "introml-practice-c04-03": [
+      "C"
+    ],
+    "introml-practice-c04-04": [
+      "A"
+    ],
+    "introml-practice-c04-05": [
+      "A"
+    ],
+    "introml-practice-c04-06": [
+      "C"
+    ],
+    "introml-practice-c04-07": [
+      "B"
+    ],
+    "introml-practice-c04-08": [
+      "A"
+    ],
+    "introml-practice-c04-09": [
+      "B"
+    ],
+    "introml-practice-c04-10": [
+      "B"
+    ],
+    "introml-practice-c04-11": [
+      "B"
+    ],
+    "introml-practice-c04-12": [
+      "A"
+    ],
+    "introml-practice-c04-13": [
+      "B"
+    ],
+    "introml-practice-c04-14": [
+      "C"
+    ],
+    "introml-practice-c04-15": [
+      "A"
+    ],
+    "introml-practice-c04-16": [
+      "C"
+    ],
+    "introml-practice-c04-17": [
+      "A"
+    ],
+    "introml-practice-c04-18": [
+      "B"
+    ],
+    "introml-practice-c04-19": [
+      "B"
+    ],
+    "introml-practice-c04-20": [
+      "B"
+    ],
+    "introml-practice-c04-21": [
+      "B"
+    ],
+    "introml-practice-c04-22": [
+      "C"
+    ],
+    "introml-practice-c04-23": [
+      "A"
+    ],
+    "introml-practice-c04-24": [
+      "A"
+    ],
+    "introml-practice-c04-25": [
+      "A"
+    ],
+    "introml-practice-c04-26": [
+      "B"
+    ],
+    "introml-practice-c05-01": [
+      "B"
+    ],
+    "introml-practice-c05-02": [
+      "C"
+    ],
+    "introml-practice-c05-03": [
+      "B"
+    ],
+    "introml-practice-c05-04": [
+      "C"
+    ],
+    "introml-practice-c05-05": [
+      "B"
+    ],
+    "introml-practice-c05-06": [
+      "A"
+    ],
+    "introml-practice-c05-07": [
+      "B",
+      "D"
+    ],
+    "introml-practice-c05-08": [
+      "C"
+    ],
+    "introml-practice-c05-09": [
+      "C"
+    ],
+    "introml-practice-c05-10": [
+      "B"
+    ],
+    "introml-practice-c05-11": [
+      "C"
+    ],
+    "introml-practice-c05-12": [
+      "A"
+    ],
+    "introml-practice-c05-13": [
+      "A"
+    ],
+    "introml-practice-c05-14": [
+      "A"
+    ],
+    "introml-practice-c05-15": [
+      "A"
+    ],
+    "introml-practice-c05-16": [
+      "A"
+    ],
+    "introml-practice-c05-17": [
+      "A"
+    ],
+    "introml-practice-c05-18": [
+      "B"
+    ],
+    "introml-practice-c05-19": [
+      "C"
+    ],
+    "introml-practice-c05-20": [
+      "B"
+    ],
+    "introml-practice-c05-21": [
+      "C"
+    ],
+    "introml-practice-c05-22": [
+      "A"
+    ],
+    "introml-practice-c05-23": [
+      "A"
+    ],
+    "introml-practice-c05-24": [
+      "C"
+    ],
+    "introml-practice-c05-25": [
+      "C"
+    ],
+    "introml-practice-c05-26": [
+      "C"
+    ],
+    "introml-practice-c05-27": [
+      "B"
+    ],
+    "introml-practice-c05-28": [
+      "A"
+    ],
+    "introml-practice-c06-01": [
+      "C"
+    ],
+    "introml-practice-c06-02": [
+      "A"
+    ],
+    "introml-practice-c06-03": [
+      "A",
+      "B"
+    ],
+    "introml-practice-c06-04": [
+      "C"
+    ],
+    "introml-practice-c06-05": [
+      "B"
+    ],
+    "introml-practice-c06-06": [
+      "B"
+    ],
+    "introml-practice-c06-07": [
+      "C"
+    ],
+    "introml-practice-c06-08": [
+      "C"
+    ],
+    "introml-practice-c06-09": [
+      "A"
+    ],
+    "introml-practice-c06-10": [
+      "A"
+    ],
+    "introml-practice-c06-11": [
+      "A"
+    ],
+    "introml-practice-c06-12": [
+      "A"
+    ],
+    "introml-practice-c06-13": [
+      "B"
+    ],
+    "introml-practice-c06-14": [
+      "C"
+    ],
+    "introml-practice-c06-15": [
+      "C"
+    ],
+    "introml-practice-c06-16": [
+      "C"
+    ],
+    "introml-practice-c06-17": [
+      "A"
+    ],
+    "introml-practice-c06-18": [
+      "C"
+    ],
+    "introml-practice-c06-19": [
+      "A"
+    ],
+    "introml-practice-c06-20": [
+      "C"
+    ],
+    "introml-practice-c07-01": [
+      "B"
+    ],
+    "introml-practice-c07-02": [
+      "C"
+    ],
+    "introml-practice-c07-03": [
+      "B"
+    ],
+    "introml-practice-c07-04": [
+      "B"
+    ],
+    "introml-practice-c07-05": [
+      "C"
+    ],
+    "introml-practice-c07-06": [
+      "A"
+    ],
+    "introml-practice-c07-07": [
+      "C"
+    ],
+    "introml-practice-c07-08": [
+      "B"
+    ],
+    "introml-practice-c07-09": [
+      "B"
+    ],
+    "introml-practice-c07-10": [
+      "C"
+    ],
+    "introml-practice-c07-11": [
+      "A"
+    ],
+    "introml-practice-c07-12": [
+      "A"
+    ],
+    "introml-practice-c07-13": [
+      "A"
+    ],
+    "introml-practice-c07-14": [
+      "B"
+    ],
+    "introml-practice-c07-15": [
+      "A"
+    ],
+    "introml-practice-c07-16": [
+      "B"
+    ],
+    "introml-practice-c07-17": [
+      "B"
+    ],
+    "introml-practice-c07-18": [
+      "B"
+    ],
+    "introml-practice-c07-19": [
+      "B"
+    ],
+    "introml-practice-c07-20": [
+      "B"
+    ],
+    "introml-practice-c07-21": [
+      "A"
+    ],
+    "introml-practice-c07-22": [
+      "B",
+      "D"
+    ],
+    "introml-practice-c07-23": [
+      "A"
+    ],
+    "introml-practice-c07-24": [
+      "A"
+    ],
+    "introml-practice-c07-25": [
+      "A"
+    ],
+    "introml-practice-c08-01": [
+      "C"
+    ],
+    "introml-practice-c08-02": [
+      "C"
+    ],
+    "introml-practice-c08-03": [
+      "A"
+    ],
+    "introml-practice-c08-04": [
+      "B"
+    ],
+    "introml-practice-c08-05": [
+      "C"
+    ],
+    "introml-practice-c08-06": [
+      "A"
+    ],
+    "introml-practice-c08-07": [
+      "B"
+    ],
+    "introml-practice-c08-08": [
+      "C"
+    ],
+    "introml-practice-c08-09": [
+      "C"
+    ],
+    "introml-practice-c08-10": [
+      "B"
+    ],
+    "introml-practice-c08-11": [
+      "A"
+    ],
+    "introml-practice-c08-12": [
+      "C"
+    ],
+    "introml-practice-c08-13": [
+      "B"
+    ],
+    "introml-practice-c08-14": [
+      "C",
+      "D"
+    ],
+    "introml-practice-c08-15": [
+      "C"
+    ],
+    "introml-practice-c08-16": [
+      "A"
+    ],
+    "introml-practice-c08-17": [
+      "B"
+    ],
+    "introml-practice-c08-18": [
+      "A"
+    ],
+    "introml-practice-c08-19": [
+      "B"
+    ],
+    "introml-practice-c08-20": [
+      "C"
+    ],
+    "introml-practice-c08-21": [
+      "C"
+    ],
+    "introml-practice-c08-22": [
+      "A"
+    ],
+    "introml-practice-c08-23": [
+      "A"
+    ],
+    "introml-practice-c09-01": [
+      "B"
+    ],
+    "introml-practice-c09-02": [
+      "C"
+    ],
+    "introml-practice-c09-03": [
+      "A"
+    ],
+    "introml-practice-c09-04": [
+      "B"
+    ],
+    "introml-practice-c09-05": [
+      "C"
+    ],
+    "introml-practice-c09-06": [
+      "C"
+    ],
+    "introml-practice-c09-07": [
+      "B"
+    ],
+    "introml-practice-c09-08": [
+      "C"
+    ],
+    "introml-practice-c09-09": [
+      "C"
+    ],
+    "introml-practice-c09-10": [
+      "C"
+    ],
+    "introml-practice-c09-11": [
+      "C"
+    ],
+    "introml-practice-c09-12": [
+      "B"
+    ],
+    "introml-practice-c09-13": [
+      "C"
+    ],
+    "introml-practice-c09-14": [
+      "C"
+    ],
+    "introml-practice-c09-15": [
+      "C"
+    ],
+    "introml-practice-c09-16": [
+      "A"
+    ],
+    "introml-practice-c09-17": [
+      "C",
+      "D"
+    ],
+    "introml-practice-c09-18": [
+      "C"
+    ],
+    "introml-practice-c09-19": [
+      "C"
+    ],
+    "introml-practice-c09-20": [
+      "A"
+    ],
+    "introml-practice-c09-21": [
+      "B"
+    ],
+    "introml-practice-c09-22": [
+      "B"
+    ],
+    "introml-practice-c09-23": [
+      "B"
+    ],
+    "introml-practice-c09-24": [
+      "B"
+    ],
+    "introml-practice-c10-01": [
+      "C"
+    ],
+    "introml-practice-c10-02": [
+      "B"
+    ],
+    "introml-practice-c10-03": [
+      "B"
+    ],
+    "introml-practice-c10-04": [
+      "A"
+    ],
+    "introml-practice-c10-05": [
+      "C"
+    ],
+    "introml-practice-c10-06": [
+      "B"
+    ],
+    "introml-practice-c10-07": [
+      "B"
+    ],
+    "introml-practice-c10-08": [
+      "B"
+    ],
+    "introml-practice-c10-09": [
+      "B"
+    ],
+    "introml-practice-c10-10": [
+      "A"
+    ],
+    "introml-practice-c10-11": [
+      "A"
+    ],
+    "introml-practice-c10-12": [
+      "B"
+    ],
+    "introml-practice-c10-13": [
+      "A"
+    ],
+    "introml-practice-c10-14": [
+      "B"
+    ],
+    "introml-practice-c10-15": [
+      "B",
+      "D"
+    ],
+    "introml-practice-c10-16": [
+      "C"
+    ],
+    "introml-practice-c10-17": [
+      "C"
+    ],
+    "introml-practice-c10-18": [
+      "B"
+    ],
+    "introml-practice-c11-01": [
+      "B"
+    ],
+    "introml-practice-c11-02": [
+      "C"
+    ],
+    "introml-practice-c11-03": [
+      "A"
+    ],
+    "introml-practice-c11-04": [
+      "A"
+    ],
+    "introml-practice-c11-05": [
+      "A"
+    ],
+    "introml-practice-c11-06": [
+      "B"
+    ],
+    "introml-practice-c11-07": [
+      "A",
+      "C"
+    ],
+    "introml-practice-c11-08": [
+      "A"
+    ],
+    "introml-practice-c11-09": [
+      "C"
+    ],
+    "introml-practice-c11-10": [
+      "B"
+    ],
+    "introml-practice-c11-11": [
+      "C"
+    ],
+    "introml-practice-c11-12": [
+      "B"
+    ],
+    "introml-practice-c11-13": [
+      "B"
+    ],
+    "introml-practice-c11-14": [
+      "C"
+    ],
+    "introml-practice-c11-15": [
+      "A"
+    ],
+    "introml-practice-c11-16": [
+      "A"
+    ],
+    "introml-practice-c11-17": [
+      "B"
+    ],
+    "introml-practice-c11-18": [
+      "C"
+    ],
+    "introml-practice-c11-19": [
+      "B"
+    ],
+    "introml-practice-c11-20": [
+      "B"
+    ],
+    "introml-practice-c11-21": [
+      "B"
+    ],
+    "introml-practice-c11-22": [
+      "C"
+    ],
+    "introml-practice-c11-23": [
+      "A"
+    ],
+    "introml-practice-c11-24": [
+      "B"
+    ],
+    "introml-practice-c11-25": [
+      "A"
+    ],
+    "introml-practice-c12-01": [
+      "B"
+    ],
+    "introml-practice-c12-02": [
+      "C"
+    ],
+    "introml-practice-c12-03": [
+      "C"
+    ],
+    "introml-practice-c12-04": [
+      "B"
+    ],
+    "introml-practice-c12-05": [
+      "B"
+    ],
+    "introml-practice-c12-06": [
+      "B"
+    ],
+    "introml-practice-c12-07": [
+      "A"
+    ],
+    "introml-practice-c12-08": [
+      "A"
+    ],
+    "introml-practice-c12-09": [
+      "B"
+    ],
+    "introml-practice-c12-10": [
+      "B"
+    ],
+    "introml-practice-c12-11": [
+      "C"
+    ],
+    "introml-practice-c12-12": [
+      "B"
+    ],
+    "introml-practice-c12-13": [
+      "A"
+    ],
+    "introml-practice-c12-14": [
+      "A"
+    ],
+    "introml-practice-c12-15": [
+      "B"
+    ],
+    "introml-practice-c12-16": [
+      "B"
+    ],
+    "introml-practice-c12-17": [
+      "A"
+    ],
+    "introml-practice-c12-18": [
+      "C"
+    ],
+    "introml-practice-c12-19": [
+      "A"
+    ],
+    "introml-practice-c12-20": [
+      "B"
+    ],
+    "introml-practice-c12-21": [
+      "B"
+    ],
+    "introml-practice-c12-22": [
+      "B"
+    ],
+    "introml-practice-c12-23": [
+      "A",
+      "D"
+    ],
+    "introml-practice-c12-24": [
+      "A"
+    ],
+    "introml-practice-c13-01": [
+      "A"
+    ],
+    "introml-practice-c13-02": [
+      "C"
+    ],
+    "introml-practice-c13-03": [
+      "B"
+    ],
+    "introml-practice-c13-04": [
+      "B"
+    ],
+    "introml-practice-c13-05": [
+      "A"
+    ],
+    "introml-practice-c13-06": [
+      "C"
+    ],
+    "introml-practice-c13-07": [
+      "B"
+    ],
+    "introml-practice-c13-08": [
+      "A"
+    ],
+    "introml-practice-c13-09": [
+      "B"
+    ],
+    "introml-practice-c13-10": [
+      "C"
+    ],
+    "introml-practice-c13-11": [
+      "C"
+    ],
+    "introml-practice-c13-12": [
+      "A"
+    ],
+    "introml-practice-c13-13": [
+      "C"
+    ],
+    "introml-practice-c13-14": [
+      "B"
+    ],
+    "introml-practice-c13-15": [
+      "A"
+    ],
+    "introml-practice-c13-16": [
+      "A"
+    ],
+    "introml-practice-c13-17": [
+      "C"
+    ],
+    "introml-practice-c13-18": [
+      "C"
+    ],
+    "introml-practice-c13-19": [
+      "B",
+      "D"
+    ],
+    "introml-practice-c13-20": [
+      "C"
+    ],
+    "introml-practice-c13-21": [
+      "A"
+    ],
+    "introml-practice-c13-22": [
+      "A"
+    ],
+    "introml-practice-c13-23": [
       "C"
     ]
   },

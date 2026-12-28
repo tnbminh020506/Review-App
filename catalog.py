@@ -41,9 +41,8 @@ class Subject:
         if bank.get('subjectId') != self.id or len(self.chapter_ids) != len(self.chapters):
             raise ValueError(f'{manifest}: môn học hoặc mã chương không hợp lệ.')
 
-        questions = bank.get('questions', [])
-        if 'exams' in bank:
-            questions = [q for exam in bank['exams'] for q in exam['questions']]
+        questions = [q for exam in bank.get('exams', []) for q in exam['questions']]
+        questions.extend(bank.get('questions', []))
         self.questions = {q['id']: q for q in questions}
         if len(self.questions) != len(questions):
             raise ValueError(f'{manifest}: mã câu hỏi bị trùng.')
@@ -114,7 +113,7 @@ class Subject:
 
     def snapshot(self, question):
         question_id = question['id']
-        public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media')
+        public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media', 'difficulty')
         public = {field: question[field] for field in public_fields if field in question}
         public['gradable'] = question_id in self.answers
         if question_id in self.excluded:

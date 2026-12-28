@@ -330,11 +330,14 @@ function renderQuiz(main) {
   const correct = attempt.correctAnswers?.[question.id] || [];
   const selected = attempt.answers[question.id] || [];
   const rule = question.type === 'multiple_choice' ? 'Chọn tất cả phương án phù hợp' : 'Chọn một phương án';
+  const difficulty = { easy: 'Dễ', medium: 'Vừa', hard: 'Khó' }[question.difficulty];
   const questionHeading = element('h3', { id: 'question-heading', tabindex: -1, class: 'question-count' },
     'Câu ' + (state.index + 1) + '/' + attempt.total);
   const card = element('article', { class: 'card question' }, element('div', { class: 'question-top' },
     questionHeading,
-    element('span', { class: 'muted small' }, state.subject.chapters.find(chapter => chapter.id === question.chapterId)?.title || ''),
+    element('span', { class: 'muted small' },
+      [state.subject.chapters.find(chapter => chapter.id === question.chapterId)?.title, difficulty]
+        .filter(Boolean).join(' · ')),
   ));
   appendPrompt(card, question);
   if (question.note) card.append(element('p', { class: 'small muted' }, question.note));
