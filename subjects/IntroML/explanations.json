@@ -1,4 +1,604 @@
 {
+  "20211-q02": {
+    "text": "Bước 1. Dùng d²(x,m)=Σ(xⱼ−mⱼ)². Với tâm A=(0,2), B=(0,1), điểm C=(1,0) có d²(C,A)=5 và d²(C,B)=2, nên C về cụm B. A và B về cụm của chính mình.\nBước 2. Cụm {A} giữ tâm A. Cụm {B,C} có tâm M=((0+1)/2,(1+0)/2)=(0,5; 0,5).\nBước 3. B có d² đến M bằng 0,5, nhỏ hơn 1 đến A. C có d² đến M bằng 0,5, nhỏ hơn 5 đến A. A ở nguyên, nên phép gán đã ổn định."
+  },
+  "20211-q03": {
+    "text": "ReLU(z)=max(0,z). Đạo hàm bằng 1 với z>0 và 0 với z<0, trong khi sigmoid có đạo hàm σ(z)(1−σ(z)) và bão hòa ở hai đầu. ReLU dễ tính và giảm suy giảm gradient ở nhánh dương. Phi tuyến và khả năng dùng ở đầu ra không phải lợi thế độc quyền của ReLU."
+  },
+  "20211-q04": {
+    "text": "Cây quyết định dùng nhãn hoặc giá trị đích của tập huấn luyện để chọn phép chia và tính dự đoán ở lá. Vì vậy cây phân loại và cây hồi quy trong ngữ cảnh này đều là học có giám sát."
+  },
+  "20211-q05": {
+    "text": "Biến quan sát biểu diễn giá trị hoặc sự kiện được ghi nhận trong dữ liệu, như nhiệt độ đo được. Biến ẩn, chẳng hạn thành phần sinh ra một quan sát trong GMM, cần được suy ra."
+  },
+  "20211-q06": {
+    "text": "Information Gain có thể thích thuộc tính định danh nhiều giá trị vì nó tạo nhiều nhánh nhỏ, thậm chí mỗi mẫu một nhánh. Gain Ratio = IG/SplitInfo, với SplitInfo = −Σⱼpⱼlog₂pⱼ là entropy của tỷ lệ mẫu rơi vào các nhánh, giúp điều chỉnh thiên lệch đó."
+  },
+  "20211-q07": {
+    "text": "Với cùng tập N điểm và cùng K, tính SSE = Σᵢ‖xᵢ−m_{cᵢ}‖² cho từng lần khởi tạo rồi chọn lần có giá trị nhỏ nhất. Chia SSE cho cùng N không đổi thứ tự. Đây là kết quả tốt nhất trong 50 lần đã thử, chưa bảo đảm tối ưu toàn cục."
+  },
+  "20211-q08": {
+    "text": "Quá khớp là tình huống một mô hình khớp tập train tốt hơn mô hình so sánh, nhưng dự đoán dữ liệu chưa thấy kém hơn. Chỉ biết một mình sai số train thấp chưa đủ kết luận."
+  },
+  "20211-q09": {
+    "text": "OLS chọn hệ số để tối thiểu Σᵢ(yᵢ−ŷᵢ)², không buộc độ dốc hay hệ số chặn dương. Chẳng hạn hai điểm (0,2) và (1,1) được khớp hoàn hảo bởi ŷ=2−x, có độ dốc âm."
+  },
+  "20211-q10": {
+    "text": "Theo cách chấm của đề, các phát biểu được chọn là “không có vector hỗ trợ”, “sai lớp mọi mẫu” và “số vector hỗ trợ độc lập với m”. Trong SVM nhị phân chuẩn có cả hai lớp và nghiệm không suy biến, các mẫu hỗ trợ có αᵢ>0 và số lượng phụ thuộc hình học dữ liệu, m có thể có ảnh hưởng và C có thể đổi tập hỗ trợ. Các khẳng định tuyệt đối trong đề cần giả thiết: chẳng hạn bộ dữ liệu suy biến hoặc quy ước dự đoán tại f(x)=0 làm câu chữ về mọi mẫu không còn phát biểu tốt."
+  },
+  "20211-q11": {
+    "text": "Ở nghiệm tối ưu chuẩn với C>0, ξᵢ=max(0,1−yᵢf(xᵢ)). Nếu sai lớp thì yᵢf(xᵢ)<0 nên ξᵢ>1. Nếu đúng lớp nhưng lọt trong lề thì 0<yᵢf(xᵢ)<1 nên 0<ξᵢ<1. Trên siêu phẳng lề đúng phía có yᵢf(xᵢ)=1, nên ξᵢ=0."
+  },
+  "20211-q12": {
+    "text": "W chứa các vector hệ số, còn F chứa các hàm dự đoán. Quan hệ có ích là ánh xạ w↦f(·;w). Hỏi giao nhau hay rời nhau như hai tập cùng kiểu không mô tả đúng quan hệ này."
+  },
+  "20211-q13": {
+    "text": "f(x)=w₀+Σⱼwⱼxⱼ là tổ hợp tuyến tính của các đặc trưng kèm hệ số chặn. Chính xác hơn nó affine theo x khi w₀≠0, nhưng thuộc họ mô hình được gọi là hồi quy tuyến tính."
+  },
+  "20211-q14": {
+    "text": "Mode là giá trị xuất hiện nhiều nhất. Nó khác mean là trung bình và median là trung vị. Dữ liệu có thể có nhiều mode nếu các giá trị đồng hạng về tần suất cao nhất."
+  },
+  "20211-q15": {
+    "text": "Lỗi train giảm nhưng lỗi trên dữ liệu mới cao gợi ý quá khớp hoặc thay đổi phân phối. Dữ liệu đại diện hơn và regularization có thể cải thiện tổng quát hóa. Trung bình dự đoán các mạng khởi tạo khác nhau có thể giảm phương sai. Đổi learning rate chủ yếu tác động tối ưu và nên được thử trên validation, không phải bảo đảm giảm quá khớp."
+  },
+  "20211-q16": {
+    "text": "Ridge tối thiểu SSE+λ‖w‖₂². Khi λ→0, nghiệm tiến về bài toán OLS và ít bị ràng buộc, nên có thể quá khớp. Khi λ rất lớn, các hệ số chịu phạt bị co mạnh, mô hình có thể quá đơn giản và kém khớp. Đây là xu hướng, chưa phải kết luận bắt buộc cho mọi dữ liệu."
+  },
+  "20211-q17": {
+    "text": "Hold-out ngẫu nhiên có thể vô tình làm lớp hiếm vắng mặt hoặc sai tỷ lệ ở một phần chia. Phân tầng giữ gần đúng tỷ lệ lớp của dữ liệu gốc trong mỗi phần. Nó không tự cân bằng số lượng các lớp hoặc xóa mọi biến động do cách chia."
+  },
+  "20211-q18": {
+    "text": "Bước 1. Tính d²=(x₁−1)²+(x₂−1)². Theo thứ tự 8 dòng bảng, d² lần lượt là 4, 1, 2, 4, 1, 1, 2, 5. Bình phương giữ nguyên thứ tự Euclid.\nBước 2. Với k=7, loại đúng dòng (2,3) có d²=5, nhãn c₁.\nBước 3. Trong bảy dòng còn lại, c₂ có 4 phiếu (dòng 1, 3, 4, 7), c₁ có 3 phiếu (dòng 2, 5, 6). Kết luận c₂."
+  },
+  "20211-q19": {
+    "text": "KNN so sánh độ gần qua khoảng cách. Một tọa độ có thang đo lớn sẽ có thể chi phối Euclid hoặc Manhattan. Đưa các cột về thang so sánh được thường hữu ích khi khác biệt đơn vị không phản ánh mức quan trọng. Việc này không bảo đảm tăng accuracy trong mọi bài."
+  },
+  "20211-q20": {
+    "text": "MAP chọn θ̂=argmaxθ p(θ|D)=argmaxθ p(D|θ)p(θ). Vì cần một prior, phát biểu “không cần tri thức/prior” không mô tả MAP nói chung. MAP trả một điểm cực đại, không trả toàn bộ phân bố posterior. Prior đều là trường hợp đặc biệt có thể cho cùng nghiệm với MLE."
+  },
+  "20211-q21": {
+    "text": "Đánh giá mô hình ước lượng chất lượng hoặc hiệu quả của mô hình trên dữ liệu và theo một độ đo. Thực tế có thể dùng hold-out hoặc CV và cần tách dữ liệu dùng để lựa chọn cấu hình khỏi lần đánh giá cuối."
+  },
+  "20211-q22": {
+    "text": "KNN cơ bản là lazy learning: lúc train chủ yếu lưu mẫu, trong khi các mô hình khác cần fit tham số. Khi dự đoán, nếu duyệt thẳng n mẫu d chiều, riêng bước tính khoảng cách tốn O(nd). Chi phí còn phụ thuộc có xây chỉ mục hay tiền xử lý hay không."
+  },
+  "20211-q23": {
+    "text": "Kém khớp xảy ra khi mô hình không nắm đủ cấu trúc của dữ liệu. So với một mô hình phù hợp hơn, nó có thể sai nhiều cả trên train lẫn dữ liệu mới; mô hình quá đơn giản là một nguyên nhân thường gặp."
+  },
+  "20211-q24": {
+    "text": "Apriori có hai pha. Trước hết tìm tập mục có support≥minsup, loại cả những ứng viên chứa tập con không thường xuyên. Sau đó tách các tập còn lại thành luật và giữ luật có confidence≥minconf. Các ngưỡng chuẩn là “lớn hơn hoặc bằng”, dù cách diễn đạt của đề dùng “lớn hơn”."
+  },
+  "20211-q25": {
+    "text": "MLE chọn θ̂=argmaxθ p(D|θ), tức học điểm tham số cực đại likelihood cho dữ liệu train và cho phép tính giá trị cực đại đó. Có thể dùng mô hình đã fit để dự đoán quan sát mới bằng plug-in p(x mới|θ̂). MLE tự nó là quy tắc ước lượng chứ không phải một phân bố posterior cho dự đoán."
+  },
+  "20211-q26": {
+    "text": "Manhattan là d(x,y)=Σⱼ|xⱼ−yⱼ|. Hiệu và độ lớn có ý nghĩa trên đặc trưng số liên tục. Với mã danh mục tùy ý, chênh lệch số chưa chắc nói lên độ khác biệt thật."
+  },
+  "20211-q27": {
+    "text": "Phân cụm cố gắng gom các điểm giống nhau theo biểu diễn và độ đo đã chọn. Một cụm có các điểm gần hoặc tương tự nhau tương đối so với các nhóm khác, dù biên giữa các cụm có thể không rõ tuyệt đối."
+  },
+  "20211-q28": {
+    "text": "Ở mỗi nút, giá trị thuộc tính của mẫu quyết định nhánh tiếp theo. Với cây chuẩn và dữ liệu đủ để đánh giá phép chia, ta đi một đường từ gốc tới lá lấy nhãn, không bỏ phiếu giữa các đường đi."
+  },
+  "20211-q29": {
+    "text": "Apriori chuẩn chỉ xét một item có xuất hiện trong giao dịch hay không. Giá không thay đổi support hoặc confidence nếu không được mã hóa vào định nghĩa item hoặc dùng trong một biến thể có trọng số."
+  },
+  "20211-q30": {
+    "text": "Với m tập mục đơn qua ngưỡng, có thể sinh tới m(m−1)/2 cặp. Cần đếm nhiều ứng viên trước khi biết cặp nào qua support, nên vòng 2 thường tốn bộ nhớ. Các vòng sau có thể được giảm mạnh nhờ kết quả cắt tỉa trước."
+  },
+  "20211-q31": {
+    "text": "IG=H(cha)−ΣⱼpⱼH(conⱼ). Thuộc tính làm giảm entropy nhiều có cơ hội được chọn sớm, gần gốc. Những thuộc tính giảm ít có thể chỉ hữu ích ở nút sâu hơn. Thứ tự không cố định cho mọi nhánh vì tập mẫu tại mỗi nút khác nhau."
+  },
+  "20211-q32": {
+    "text": "Rời rạc hóa thay giá trị liên tục bằng mức hoặc khoảng, chẳng hạn 0–17, 18–59, 60+. Việc gom khoảng làm mất một phần độ phân giải số."
+  },
+  "20211-q33": {
+    "text": "Bước 1. Ở ngưỡng 6, cặp {I1,I4} chỉ xuất hiện 4 lần nên không thường xuyên.\nBước 2. Mọi giao dịch chứa {I1,I2,I4} đều chứa {I1,I4}, nên count({I1,I2,I4})≤4<6. Loại tập này.\nBước 3. Các tập còn lại có thể qua bước cắt tỉa nếu mọi cặp con đủ ngưỡng, nhưng vẫn cần quét để biết count chính xác của tập ba."
+  },
+  "20211-q34": {
+    "text": "Tính phần dư eᵢ=yᵢ−(w₀+Σⱼwⱼxᵢⱼ). Bình phương và cộng thành SSE=Σᵢeᵢ². OLS trả vector w đạt argmin SSE, không phải vector cực tiểu tổng phần dư có dấu."
+  },
+  "20211-q35": {
+    "text": "Khi k tăng, vùng lân cận lớn làm quyết định mượt hơn và ít phản ánh cấu trúc cục bộ. Nếu k bằng toàn bộ tập train, KNN phân loại bỏ phiếu đều dự đoán lớp đa số toàn cục. Đó là ví dụ dự đoán tầm thường và dễ kém khớp."
+  },
+  "20211-q36": {
+    "text": "Với mạng nhiều lớp có activation phi tuyến, hàm f(x;w) thường phi tuyến cả theo tín hiệu x lẫn theo bộ trọng số w. Đây là nhận xét cho kiến trúc đang nói tới, không áp cho một lớp tuyến tính."
+  },
+  "20211-q37": {
+    "text": "Chưa chốt một phương án duy nhất. Trong ‖w‖²+CΣξᵢ, giảm C làm phạt mỗi mức vi phạm nhẹ hơn, thường cho phép bỏ qua điểm ngoại lai và có thể giảm quá khớp. Cả hai hệ quả có cơ sở, trong khi đề chỉ cho chọn một. C quá nhỏ còn có thể kém khớp."
+  },
+  "20211-q38": {
+    "text": "K-means cập nhật luân phiên gán điểm và tâm nên kết quả có thể phụ thuộc tâm ban đầu. Tâm là trung bình và loss dùng khoảng cách bình phương, do đó ngoại lai xa có thể kéo tâm khá mạnh."
+  },
+  "20211-q39": {
+    "text": "Mệnh đề “tất cả” sai. Một nơ-ron có activation đồng nhất và f(x;w)=w·x+b là affine theo tham số khi x cố định. Mạng có activation phi tuyến hoặc nhiều tích trọng số thường phi tuyến theo tham số."
+  },
+  "20211-q40": {
+    "text": "Giảm chiều tạo ít đặc trưng hơn trước khi huấn luyện, nên có thể áp dụng cho cây, K-means hoặc mạng nơ-ron. Có thể giúp giảm chi phí và nhiễu nhưng cần kiểm tra thông tin hữu ích có bị mất không."
+  },
+  "20211-q41": {
+    "text": "Nhân tử Lagrange đưa các ràng buộc bất đẳng thức của SVM vào bài toán đối ngẫu. Dữ liệu x đi vào biểu thức đối ngẫu thông qua tích vô hướng xᵢ·xⱼ, cùng với nhãn và C. Điều đó mở đường dùng kernel, không có nghĩa dữ liệu hay nhãn đều không cần."
+  },
+  "20211-q42": {
+    "text": "Theo mất mát 0–1, chọn lớp có posterior P(y|x) lớn nhất. Bayes cho P(y|x) ∝ p(x|y)P(y). Tần suất có thể dùng để ước lượng các thành phần nhưng quyết định dựa trên posterior, không dùng Information Gain."
+  },
+  "20211-q43": {
+    "text": "Học máy dùng dữ liệu và tiêu chí học để tìm mô hình hoặc quy luật. Với bài toán dự đoán, mô hình học từ quan sát đã có và áp dụng cho các quan sát mới."
+  },
+  "20211-q44": {
+    "text": "Model selection so các cấu hình hoặc họ mô hình và chọn theo chất lượng validation, chẳng hạn chọn K của KNN hoặc C của SVM. Fit tham số bên trong một cấu hình khác với đánh giá cuối trên dữ liệu chưa dùng để chọn."
+  },
+  "20211-q45": {
+    "text": "Cross-validation lần lượt giữ fold để đánh giá và có thể dùng để so cấu hình. Phải fit nhiều lần nên có chi phí. Cách chia vẫn có thể ảnh hưởng điểm, và cần test riêng hoặc nested CV nếu dùng điểm để chọn rồi báo hiệu năng cuối."
+  },
+  "20212-q01": {
+    "text": "Thứ tự phù hợp là thu thập dữ liệu → tiền xử lý → học mô hình → đánh giá kết quả. Khi làm thực tế, chia train/test trước khi fit các biến đổi học từ dữ liệu để tránh rò rỉ, và có thể lặp lại quy trình sau khi xem kết quả."
+  },
+  "20212-q02": {
+    "text": "Học máy dùng dữ liệu và tiêu chí học để tìm mô hình hoặc quy luật. Với bài toán dự đoán, mô hình học từ quan sát đã có và áp dụng cho các quan sát mới."
+  },
+  "20212-q03": {
+    "text": "Quá khớp là tình huống một mô hình khớp tập train tốt hơn mô hình so sánh, nhưng dự đoán dữ liệu chưa thấy kém hơn. Chỉ biết một mình sai số train thấp chưa đủ kết luận."
+  },
+  "20212-q04": {
+    "text": "Regularization thêm ràng buộc hoặc hạng phạt, như λ‖w‖₂². Nó giảm ưu tiên những nghiệm quá phức tạp hoặc hệ số lớn, có thể giảm phương sai. Chọn mức phạt bằng validation."
+  },
+  "20212-q05": {
+    "text": "K-means nhận các điểm và số cụm K, rồi luân phiên gán điểm vào tâm gần và cập nhật tâm. Nó không cần nhãn đúng của từng điểm trong dữ liệu huấn luyện."
+  },
+  "20212-q06": {
+    "text": "Hai phát biểu sai theo đáp án đề. K-means có mục tiêu SSE=Σᵢ‖xᵢ−m_{cᵢ}‖². Tăng K cho phép mô hình linh hoạt hơn, thậm chí tách từng điểm và học nhiễu, nên không phải lý do điển hình dẫn tới underfitting. K quá nhỏ mới thường làm gộp những cấu trúc khác nhau."
+  },
+  "20212-q07": {
+    "text": "Cả phân khúc khách hàng theo đặc trưng và nhóm người dùng theo hành vi web đều nhằm phát hiện nhóm chưa biết nhãn. Khi đã có nhãn đích và muốn dự báo nhãn cho người mới, đó lại là phân loại có giám sát."
+  },
+  "20212-q08": {
+    "text": "K là đầu vào của K-means chuẩn. Có thể chạy nhiều K rồi dùng tiêu chí ngoài như elbow, silhouette hoặc hiểu biết nghiệp vụ. Một lần fit chuẩn không tự đổi K."
+  },
+  "20212-q09": {
+    "text": "W chứa các vector hệ số, còn F chứa các hàm dự đoán. Quan hệ có ích là ánh xạ w↦f(·;w). Hỏi giao nhau hay rời nhau như hai tập cùng kiểu không mô tả đúng quan hệ này."
+  },
+  "20212-q10": {
+    "text": "Mệnh đề B đúng: có thể fit hồi quy tuyến tính bằng cách cực tiểu độ lệch, chẳng hạn SSE. C đúng theo nghĩa dùng giá trị dự đoán hồi quy làm điểm và đặt ngưỡng để ra nhãn. Bản thân OLS tối ưu loss hồi quy, chứ không trực tiếp tối ưu loss phân loại hoặc trả xác suất đã hiệu chuẩn."
+  },
+  "20212-q11": {
+    "text": "Tính phần dư eᵢ=yᵢ−(w₀+Σⱼwⱼxᵢⱼ). Bình phương và cộng thành SSE=Σᵢeᵢ². OLS trả vector w đạt argmin SSE, không phải vector cực tiểu tổng phần dư có dấu."
+  },
+  "20212-q12": {
+    "text": "Ridge tối thiểu SSE+λ‖w‖₂². Khi λ→0, nghiệm tiến về bài toán OLS và ít bị ràng buộc, nên có thể quá khớp. Khi λ rất lớn, các hệ số chịu phạt bị co mạnh, mô hình có thể quá đơn giản và kém khớp. Đây là xu hướng, chưa phải kết luận bắt buộc cho mọi dữ liệu."
+  },
+  "20212-q13": {
+    "text": "Model selection so các cấu hình hoặc họ mô hình và chọn theo chất lượng validation, chẳng hạn chọn K của KNN hoặc C của SVM. Fit tham số bên trong một cấu hình khác với đánh giá cuối trên dữ liệu chưa dùng để chọn."
+  },
+  "20212-q14": {
+    "text": "Đánh giá mô hình ước lượng chất lượng hoặc hiệu quả của mô hình trên dữ liệu và theo một độ đo. Thực tế có thể dùng hold-out hoặc CV và cần tách dữ liệu dùng để lựa chọn cấu hình khỏi lần đánh giá cuối."
+  },
+  "20212-q15": {
+    "text": "Nếu luôn đoán “rác” thì accuracy đã đạt 99,9% nhưng recall của lớp thư thường bằng 0. Với mỗi lớp coi nó là dương, tính precision=TP/(TP+FP) và recall=TP/(TP+FN). Độ đo theo lớp làm lộ sự thất bại ở lớp hiếm; cần quy ước nếu mẫu số bằng 0."
+  },
+  "20212-q16": {
+    "text": "Khoảng cách train 99% và dữ liệu ngoài 67% gợi ý quá khớp hoặc lệch phân phối. Chọn siêu tham số trên validation đại diện và huấn luyện thêm dữ liệu phù hợp có thể giúp. Hai can thiệp này không bảo đảm cải thiện nếu gốc vấn đề là rò rỉ hoặc phân phối khác."
+  },
+  "20212-q17": {
+    "text": "Bước 1. Tính d²=(x₁−1)²+(x₂−1)². Theo thứ tự bảng, các d² là 4, 1, 2, 4, 1, 1, 2, 5.\nBước 2. Ba điểm d²=1 là (0,1), (1,0), (1,2), đều có nhãn c₁.\nBước 3. Đếm phiếu 3–0, nên dự đoán c₁."
+  },
+  "20212-q18": {
+    "text": "KNN cơ bản lưu mẫu, không giải một bài toán tối ưu mô hình ở giai đoạn train, nhưng có thể phải tính nhiều khoảng cách lúc dự đoán. Với các giả thiết phù hợp và k tăng theo cỡ mẫu trong khi k/n→0, KNN có thể tiệm cận rủi ro Bayes. Điều đó không bảo đảm KNN luôn nhanh hoặc chính xác hơn SVM."
+  },
+  "20212-q19": {
+    "text": "Khi k tăng, vùng lân cận lớn làm quyết định mượt hơn và ít phản ánh cấu trúc cục bộ. Nếu k bằng toàn bộ tập train, KNN phân loại bỏ phiếu đều dự đoán lớp đa số toàn cục. Đó là ví dụ dự đoán tầm thường và dễ kém khớp."
+  },
+  "20212-q20": {
+    "text": "Bước 1. Tính d²=(x₁−1)²+(x₂−1)². Theo thứ tự 8 dòng bảng, d² lần lượt là 4, 1, 2, 4, 1, 1, 2, 5. Bình phương giữ nguyên thứ tự Euclid.\nBước 2. Với k=7, loại đúng dòng (2,3) có d²=5, nhãn c₁.\nBước 3. Trong bảy dòng còn lại, c₂ có 4 phiếu (dòng 1, 3, 4, 7), c₁ có 3 phiếu (dòng 2, 5, 6). Kết luận c₂."
+  },
+  "20212-q21": {
+    "text": "Mode là giá trị xuất hiện nhiều nhất. Nó khác mean là trung bình và median là trung vị. Dữ liệu có thể có nhiều mode nếu các giá trị đồng hạng về tần suất cao nhất."
+  },
+  "20212-q22": {
+    "text": "Tiền xử lý làm dữ liệu thô phù hợp cho phân tích, như điền khuyết, làm sạch, mã hóa hoặc chuẩn hóa. Thu thập diễn ra trước, còn phân tích mô tả và fit mô hình là những công việc khác."
+  },
+  "20212-q23": {
+    "text": "Chưa chấm câu này vì phương án A của nguồn thiếu từ. Nếu cách đọc dự kiến là “tiền xử lý giữ toàn bộ thông tin”, phát biểu đó sai: rời rạc hóa hoặc giảm chiều có thể làm mất chi tiết. Không có đủ nguyên văn để khẳng định chắc chắn phương án."
+  },
+  "20212-q24": {
+    "text": "Khi mô hình hóa, bất định có thể đến từ dữ liệu nhiễu hoặc thiếu, từ việc chỉ quan sát một mẫu hữu hạn, và từ việc chọn họ mô hình hay tham số. Không chỉ có một nguồn bất định."
+  },
+  "20212-q25": {
+    "text": "Posterior p(θ|D) là xác suất hoặc mật độ của giả thuyết, tham số sau khi đã quan sát D. Theo Bayes, p(θ|D)=p(D|θ)p(θ)/p(D). Nó khác likelihood p(D|θ)."
+  },
+  "20212-q26": {
+    "text": "Theo mất mát 0–1, chọn lớp có posterior P(y|x) lớn nhất. Bayes cho P(y|x) ∝ p(x|y)P(y). Tần suất có thể dùng để ước lượng các thành phần nhưng quyết định dựa trên posterior, không dùng Information Gain."
+  },
+  "20212-q27": {
+    "text": "Nhân tử Lagrange đưa các ràng buộc bất đẳng thức của SVM vào bài toán đối ngẫu. Dữ liệu x đi vào biểu thức đối ngẫu thông qua tích vô hướng xᵢ·xⱼ, cùng với nhãn và C. Điều đó mở đường dùng kernel, không có nghĩa dữ liệu hay nhãn đều không cần."
+  },
+  "20212-q28": {
+    "text": "Trong ‖w‖²+CΣξᵢ, C lớn phạt vi phạm lề nhiều hơn. Với các C được đề cho, 100 lớn nhất và dễ ép mô hình khớp train, kể cả các điểm nhiễu. Nó có nguy cơ quá khớp cao hơn theo xu hướng, không phải quy luật bắt buộc."
+  },
+  "20212-q29": {
+    "text": "SVM tuyến tính cho điểm f(x)=w·x+b và lớp bằng dấu của điểm số. Điểm này không phải trực tiếp P(y=1|x); muốn xác suất cần hiệu chỉnh thêm, ví dụ Platt scaling hoặc isotonic với dữ liệu phù hợp."
+  },
+  "20212-q31": {
+    "text": "Tăng C làm cùng một mức slack tốn hơn. Nghiệm thường ưu tiên giảm vi phạm train và có thể chấp nhận ‖w‖ lớn hơn, tức bề rộng lề 2/‖w‖ nhỏ hơn. “Giảm lỗi” ở đây chủ yếu là xu hướng giảm tổng vi phạm lề, không bảo đảm số mẫu sai nhãn giảm nghiêm ngặt."
+  },
+  "20212-q32": {
+    "text": "Ở mỗi nút, giá trị thuộc tính của mẫu quyết định nhánh tiếp theo. Với cây chuẩn và dữ liệu đủ để đánh giá phép chia, ta đi một đường từ gốc tới lá lấy nhãn, không bỏ phiếu giữa các đường đi."
+  },
+  "20212-q33": {
+    "text": "Thuộc tính phân biệt tốt gom các nhãn giống nhau về cùng nhánh. Điểm được lượng hóa, chẳng hạn bằng IG=entropy cha−entropy con trung bình có trọng số. IG lớn nghĩa là các nhánh thuần hơn theo tiêu chí đó."
+  },
+  "20212-q34": {
+    "text": "Dừng sớm giới hạn cây khi xây, giảm thuộc tính có thể hạn chế cơ hội chia theo nhiễu, và cắt tỉa tập luật giảm độ phức tạp sau khi cây đã fit. Cả ba có thể giảm quá khớp; nên kiểm tra trên validation."
+  },
+  "20212-q35": {
+    "text": "Hai phát biểu sai là dùng rừng để xử lý “underfitting” bằng các cây overfit và nói bắt buộc phải pruning. Random Forest chuẩn thường dùng nhiều cây sâu, bootstrap và lấy ngẫu nhiên đặc trưng để giảm tương quan; tổng hợp chủ yếu giảm phương sai. Pruning không phải bước bắt buộc."
+  },
+  "20212-q36": {
+    "text": "K-means cập nhật luân phiên gán điểm và tâm nên kết quả có thể phụ thuộc tâm ban đầu. Tâm là trung bình và loss dùng khoảng cách bình phương, do đó ngoại lai xa có thể kéo tâm khá mạnh."
+  },
+  "20212-q37": {
+    "text": "Học có giám sát nhận cặp (x,y) lúc train để học ánh xạ sang đích. Học không giám sát thường chỉ nhận x và tìm cấu trúc như cụm. Khác biệt chính của hai lựa chọn là thông tin nhãn hoặc đầu ra trong dữ liệu học."
+  },
+  "20212-q38": {
+    "text": "Đáp án theo cách hiểu của đề: lỗi thực nghiệm 0 nghĩa là khớp hoàn toàn tập train theo loss đang xét, nên không có dấu hiệu kém khớp trên tập đó, và không chứng minh có rủi ro tổng quát thấp nhất. Mô hình vẫn có thể tổng quát tốt hoặc kém. Nếu dùng “underfitting” để nói về họ hàm so với cấu trúc thật ngoài train, lỗi train 0 không đủ để loại trừ cách hiểu rộng đó."
+  },
+  "20212-q39": {
+    "text": "Phát biểu “hoàn toàn độc lập” sai: ta dùng kết quả đánh giá trên validation/CV để lựa chọn mô hình, rồi đánh giá cuối trên dữ liệu chưa tham gia lựa chọn. Hai mục tiêu khác nhau nhưng liên hệ trong quy trình."
+  },
+  "20212-q40": {
+    "text": "KNN cơ bản chủ yếu ghi nhớ tập huấn luyện. Khi dự đoán một truy vấn, phải tính khoảng cách và tìm k láng giềng, nên cách duyệt thẳng thường tốn công nhiều hơn ở giai đoạn dự đoán."
+  },
+  "20221-p01": {
+    "text": "Hold-out chia dữ liệu thành phần huấn luyện và phần giữ lại để đo chất lượng hoặc chọn cấu hình. Nó là một phương pháp đánh giá, không phải thao tác làm sạch, biến đổi hoặc hiểu dữ liệu."
+  },
+  "20221-p02": {
+    "text": "Cây quyết định dùng nhãn hoặc giá trị đích của tập huấn luyện để chọn phép chia và tính dự đoán ở lá. Vì vậy cây phân loại và cây hồi quy trong ngữ cảnh này đều là học có giám sát."
+  },
+  "20221-p03": {
+    "text": "Số ứng viên có thể tăng tổ hợp theo số item. Riêng từ m item đơn thường xuyên có thể sinh tới m(m−1)/2 cặp. Sinh và đếm các ứng viên này gây chi phí; Apriori cắt sớm nếu tập con không thường xuyên."
+  },
+  "20221-p04": {
+    "text": "Theo mất mát 0–1, chọn lớp có posterior P(y|x) lớn nhất. Bayes cho P(y|x) ∝ p(x|y)P(y). Tần suất có thể dùng để ước lượng các thành phần nhưng quyết định dựa trên posterior, không dùng Information Gain."
+  },
+  "20221-p05": {
+    "text": "ReLU(z)=max(0,z). Đạo hàm bằng 1 với z>0 và 0 với z<0, trong khi sigmoid có đạo hàm σ(z)(1−σ(z)) và bão hòa ở hai đầu. ReLU dễ tính và giảm suy giảm gradient ở nhánh dương. Phi tuyến và khả năng dùng ở đầu ra không phải lợi thế độc quyền của ReLU."
+  },
+  "20221-p06": {
+    "text": "K-means Euclid batch gán điểm vào tâm gần nhất rồi cập nhật tâm bằng trung bình. Cả hai bước không làm tăng SSE. Với quy tắc xử lý hòa, cụm rỗng và dừng phù hợp, thuật toán dừng ở cấu hình ổn định, thường là nghiệm cục bộ hoặc điểm dừng, không bảo đảm cực tiểu toàn cục."
+  },
+  "20221-p07": {
+    "text": "Apriori sinh tập kích thước k từ kết quả kích thước k−1. Nếu tồn tại tập thường xuyên lớn hơn thì phải đi qua nhiều mức hơn, có thể thêm một vòng để xác định rằng không còn ứng viên qua ngưỡng."
+  },
+  "20221-p08": {
+    "text": "KNN so sánh độ gần qua khoảng cách. Một tọa độ có thang đo lớn sẽ có thể chi phối Euclid hoặc Manhattan. Đưa các cột về thang so sánh được thường hữu ích khi khác biệt đơn vị không phản ánh mức quan trọng. Việc này không bảo đảm tăng accuracy trong mọi bài."
+  },
+  "20221-p09": {
+    "text": "Biến đổi dữ liệu chuẩn bị biểu diễn đầu vào cho KDD. Phân loại, phân cụm và luật kết hợp tìm mô hình hoặc mẫu, còn biến đổi dữ liệu là bước chuẩn bị chứ không phải tác vụ khai phá trong câu hỏi."
+  },
+  "20221-p10": {
+    "text": "Học máy dùng dữ liệu và tiêu chí học để tìm mô hình hoặc quy luật. Với bài toán dự đoán, mô hình học từ quan sát đã có và áp dụng cho các quan sát mới."
+  },
+  "20221-p11": {
+    "text": "Ở mỗi nút, giá trị thuộc tính của mẫu quyết định nhánh tiếp theo. Với cây chuẩn và dữ liệu đủ để đánh giá phép chia, ta đi một đường từ gốc tới lá lấy nhãn, không bỏ phiếu giữa các đường đi."
+  },
+  "20221-p12": {
+    "text": "Biến quan sát biểu diễn giá trị hoặc sự kiện được ghi nhận trong dữ liệu, như nhiệt độ đo được. Biến ẩn, chẳng hạn thành phần sinh ra một quan sát trong GMM, cần được suy ra."
+  },
+  "20221-p14": {
+    "text": "Với ràng buộc yᵢ(w·xᵢ+b)≥1, các điểm hỗ trợ của hard-margin SVM nằm trên lề yᵢ(w·xᵢ+b)=1. Tức f(x)=+1 hoặc f(x)=−1, hai đường biên lề, không phải đường quyết định f(x)=0."
+  },
+  "20221-p16": {
+    "text": "Bước 1. H(S)=−Σp log₂p. Có 6 Yes, 4 No, nên H(S)=H(0,6;0,4)≈0,9710 bit.\nBước 2. Theo Age, Young và Old mỗi nhóm (2 Yes, 2 No) có entropy 1. Medium (2 Yes, 0 No) có entropy 0. H(S|Age)=(4×1+2×0+4×1)/10=0,8. IG(Age)≈0,1710.\nBước 3. Theo Income, Low (1 Yes, 4 No) có H≈0,7219, High (5 Yes, 0 No) có H=0. H(S|Income)=(5×0,7219+5×0)/10≈0,3610. IG(Income)≈0,6100. ID3 chọn Income vì IG lớn hơn."
+  },
+  "20221-p17": {
+    "text": "Hai phát biểu sai theo đáp án đề. K-means có mục tiêu SSE=Σᵢ‖xᵢ−m_{cᵢ}‖². Tăng K cho phép mô hình linh hoạt hơn, thậm chí tách từng điểm và học nhiễu, nên không phải lý do điển hình dẫn tới underfitting. K quá nhỏ mới thường làm gộp những cấu trúc khác nhau."
+  },
+  "20221-p18": {
+    "text": "Giảm chiều tạo ít đặc trưng hơn trước khi huấn luyện, nên có thể áp dụng cho cây, K-means hoặc mạng nơ-ron. Có thể giúp giảm chi phí và nhiễu nhưng cần kiểm tra thông tin hữu ích có bị mất không."
+  },
+  "20221-p19": {
+    "text": "Biến quan sát biểu diễn giá trị hoặc sự kiện được ghi nhận trong dữ liệu, như nhiệt độ đo được. Biến ẩn, chẳng hạn thành phần sinh ra một quan sát trong GMM, cần được suy ra."
+  },
+  "20221-p20": {
+    "text": "Theo cách chấm của đề, các phát biểu được chọn là “không có vector hỗ trợ”, “sai lớp mọi mẫu” và “số vector hỗ trợ độc lập với m”. Trong SVM nhị phân chuẩn có cả hai lớp và nghiệm không suy biến, các mẫu hỗ trợ có αᵢ>0 và số lượng phụ thuộc hình học dữ liệu, m có thể có ảnh hưởng và C có thể đổi tập hỗ trợ. Các khẳng định tuyệt đối trong đề cần giả thiết: chẳng hạn bộ dữ liệu suy biến hoặc quy ước dự đoán tại f(x)=0 làm câu chữ về mọi mẫu không còn phát biểu tốt."
+  },
+  "20221-p21": {
+    "text": "Mệnh đề “tất cả” sai. Một nơ-ron có activation đồng nhất và f(x;w)=w·x+b là affine theo tham số khi x cố định. Mạng có activation phi tuyến hoặc nhiều tích trọng số thường phi tuyến theo tham số."
+  },
+  "20221-p22": {
+    "text": "ID3 cổ điển xây cây phân loại có giám sát từ các nhãn rời rạc. Nó chọn phép chia theo Information Gain và dùng nhãn ở lá; cây hồi quy dùng tiêu chí khác như giảm SSE."
+  },
+  "20221-p23": {
+    "text": "Rời rạc hóa thay giá trị liên tục bằng mức hoặc khoảng, chẳng hạn 0–17, 18–59, 60+. Việc gom khoảng làm mất một phần độ phân giải số."
+  },
+  "20221-p25": {
+    "text": "Hamming đếm số thuộc tính định danh không bằng nhau, không đặt thứ tự cho các mức. Manhattan hoặc Euclid trên mã số tùy ý không có ý nghĩa định danh trực tiếp. Có thể dùng các khoảng cách số sau khi chọn một biểu diễn phù hợp, nhưng đó là câu hỏi khác."
+  },
+  "20221-p26": {
+    "text": "Định lý hội tụ perceptron chuẩn yêu cầu dữ liệu huấn luyện phân tách tuyến tính, với bias được xử lý tương ứng. Khi không tách được, các cập nhật có thể tiếp tục và không bảo đảm hội tụ."
+  },
+  "20221-p28": {
+    "text": "Tiền xử lý làm dữ liệu thô phù hợp cho phân tích, như điền khuyết, làm sạch, mã hóa hoặc chuẩn hóa. Thu thập diễn ra trước, còn phân tích mô tả và fit mô hình là những công việc khác."
+  },
+  "20221-p29": {
+    "text": "Cây quyết định dùng nhãn hoặc giá trị đích của tập huấn luyện để chọn phép chia và tính dự đoán ở lá. Vì vậy cây phân loại và cây hồi quy trong ngữ cảnh này đều là học có giám sát."
+  },
+  "20221-p31": {
+    "text": "Support count của A đếm số giao dịch chứa tất cả mục trong A, kể cả giao dịch chứa thêm mục khác. Chia con số này cho tổng giao dịch mới thành support dạng tỷ lệ."
+  },
+  "20221-p32": {
+    "text": "Mệnh đề “tất cả” sai. Một nơ-ron có activation đồng nhất và f(x;w)=w·x+b là affine theo tham số khi x cố định. Mạng có activation phi tuyến hoặc nhiều tích trọng số thường phi tuyến theo tham số."
+  },
+  "20221-p33": {
+    "text": "Bước 1. Accuracy = số dự đoán đúng / tổng số mẫu. Các ô đúng nằm trên đường chéo, bất kể quy ước hàng/cột là nhãn thật hay dự đoán.\nBước 2. Cộng 6.954 + 2.588 = 9.542 đúng trên 10.000 mẫu.\nBước 3. Accuracy = 9.542/10.000 = 0,9542 = 95,42%."
+  },
+  "20221-p35": {
+    "text": "K-means Euclid batch gán điểm vào tâm gần nhất rồi cập nhật tâm bằng trung bình. Cả hai bước không làm tăng SSE. Với quy tắc xử lý hòa, cụm rỗng và dừng phù hợp, thuật toán dừng ở cấu hình ổn định, thường là nghiệm cục bộ hoặc điểm dừng, không bảo đảm cực tiểu toàn cục."
+  },
+  "20221-p36": {
+    "text": "Apriori chuẩn chỉ xét một item có xuất hiện trong giao dịch hay không. Giá không thay đổi support hoặc confidence nếu không được mã hóa vào định nghĩa item hoặc dùng trong một biến thể có trọng số."
+  },
+  "20221-p38": {
+    "text": "Chưa chốt một phương án duy nhất. Trong ‖w‖²+CΣξᵢ, giảm C làm phạt mỗi mức vi phạm nhẹ hơn, thường cho phép bỏ qua điểm ngoại lai và có thể giảm quá khớp. Cả hai hệ quả có cơ sở, trong khi đề chỉ cho chọn một. C quá nhỏ còn có thể kém khớp."
+  },
+  "20221-p39": {
+    "text": "Với m tập mục đơn qua ngưỡng, có thể sinh tới m(m−1)/2 cặp. Cần đếm nhiều ứng viên trước khi biết cặp nào qua support, nên vòng 2 thường tốn bộ nhớ. Các vòng sau có thể được giảm mạnh nhờ kết quả cắt tỉa trước."
+  },
+  "20221-p40": {
+    "text": "Ở nghiệm tối ưu chuẩn với C>0, ξᵢ=max(0,1−yᵢf(xᵢ)). Nếu sai lớp thì yᵢf(xᵢ)<0 nên ξᵢ>1. Nếu đúng lớp nhưng lọt trong lề thì 0<yᵢf(xᵢ)<1 nên 0<ξᵢ<1. Trên siêu phẳng lề đúng phía có yᵢf(xᵢ)=1, nên ξᵢ=0."
+  },
+  "20222-04be97": {
+    "text": "ID3 cổ điển xây cây phân loại có giám sát từ các nhãn rời rạc. Nó chọn phép chia theo Information Gain và dùng nhãn ở lá; cây hồi quy dùng tiêu chí khác như giảm SSE."
+  },
+  "20222-0a4211": {
+    "text": "Manhattan là d(x,y)=Σⱼ|xⱼ−yⱼ|. Hiệu và độ lớn có ý nghĩa trên đặc trưng số liên tục. Với mã danh mục tùy ý, chênh lệch số chưa chắc nói lên độ khác biệt thật."
+  },
+  "20222-0c26ac": {
+    "text": "Kém khớp xảy ra khi mô hình không nắm đủ cấu trúc của dữ liệu. So với một mô hình phù hợp hơn, nó có thể sai nhiều cả trên train lẫn dữ liệu mới; mô hình quá đơn giản là một nguyên nhân thường gặp."
+  },
+  "20222-10315e": {
+    "text": "Support count của A đếm số giao dịch chứa tất cả mục trong A, kể cả giao dịch chứa thêm mục khác. Chia con số này cho tổng giao dịch mới thành support dạng tỷ lệ."
+  },
+  "20222-16ad1d": {
+    "text": "Trong các lựa chọn, nhận định phù hợp là cắt tỉa sau khi xây có thể đạt test tốt hơn dừng sớm. Một phép chia yếu lúc đầu có thể mở đường cho các chia hữu ích sau đó. Đây là xu hướng kinh nghiệm, không bảo đảm luôn thắng. Cây dùng được cho phân loại lẫn hồi quy và lá không bắt buộc thuần."
+  },
+  "20222-265f13": {
+    "text": "Posterior p(θ|D) là xác suất hoặc mật độ của giả thuyết, tham số sau khi đã quan sát D. Theo Bayes, p(θ|D)=p(D|θ)p(θ)/p(D). Nó khác likelihood p(D|θ)."
+  },
+  "20222-27df10": {
+    "text": "Ở mỗi nút, giá trị thuộc tính của mẫu quyết định nhánh tiếp theo. Với cây chuẩn và dữ liệu đủ để đánh giá phép chia, ta đi một đường từ gốc tới lá lấy nhãn, không bỏ phiếu giữa các đường đi."
+  },
+  "20222-2fbde8": {
+    "text": "Học có giám sát nhận cặp (x,y) lúc train để học ánh xạ sang đích. Học không giám sát thường chỉ nhận x và tìm cấu trúc như cụm. Khác biệt chính của hai lựa chọn là thông tin nhãn hoặc đầu ra trong dữ liệu học."
+  },
+  "20222-31c916": {
+    "text": "Tâm từng cụm là trung bình riêng mỗi tọa độ.\nC1: ((0+6)/2,(6+0)/2)=(3,3).\nC2: ((2+4+6)/3,(2+4+6)/3)=(4,4).\nC3: ((5+7)/2,(5+7)/2)=(6,6)."
+  },
+  "20222-352277": {
+    "text": "Thiếu dữ kiện, không chấm. Trang PDF còn T1 nhưng thiếu nội dung các giao dịch T2–T6, phần yêu cầu và các phương án. Không suy ra được support count hoặc luật từ một giao dịch. Nếu có đủ bảng, bắt đầu bằng đếm số giao dịch chứa từng tập mục, rồi chia cho 6 để tính support nếu đề yêu cầu."
+  },
+  "20222-3a5111": {
+    "text": "Có thể phối hợp activation, chẳng hạn ReLU ở tầng ẩn và sigmoid ở đầu ra nhị phân. Mạng nhiều tham số hơn số điểm vẫn có thể tổng quát nếu có dữ liệu, quy trình tối ưu và hiệu chỉnh thích hợp. Số tham số lớn không tự bảo đảm tốt hoặc xấu."
+  },
+  "20222-3aa9b4": {
+    "text": "Với kiến trúc cố định, tối ưu tìm w trong không gian trọng số để giảm loss. Mỗi bộ w xác định một hàm f_w ánh xạ input tới output trong họ mạng, nên hai cách mô tả tương ứng cùng bài toán."
+  },
+  "20222-4193c1": {
+    "text": "W chứa các vector hệ số, còn F chứa các hàm dự đoán. Quan hệ có ích là ánh xạ w↦f(·;w). Hỏi giao nhau hay rời nhau như hai tập cùng kiểu không mô tả đúng quan hệ này."
+  },
+  "20222-41dbd9": {
+    "text": "K-means Euclid tìm cách giảm độ phân tán trong cụm theo SSE=Σᵢ‖xᵢ−m_{cᵢ}‖² với K cho trước. Sau khi gán, trung bình cụm tối thiểu tổng bình phương bên trong cụm. Điều này không bảo đảm tối ưu toàn cục."
+  },
+  "20222-4f3e62": {
+    "text": "Nếu luôn đoán “rác” thì accuracy đã đạt 99,9% nhưng recall của lớp thư thường bằng 0. Với mỗi lớp coi nó là dương, tính precision=TP/(TP+FP) và recall=TP/(TP+FN). Độ đo theo lớp làm lộ sự thất bại ở lớp hiếm; cần quy ước nếu mẫu số bằng 0."
+  },
+  "20222-4fb77e": {
+    "text": "Tiền xử lý làm dữ liệu thô phù hợp cho phân tích, như điền khuyết, làm sạch, mã hóa hoặc chuẩn hóa. Thu thập diễn ra trước, còn phân tích mô tả và fit mô hình là những công việc khác."
+  },
+  "20222-5255e8": {
+    "text": "Mode là giá trị xuất hiện nhiều nhất. Nó khác mean là trung bình và median là trung vị. Dữ liệu có thể có nhiều mode nếu các giá trị đồng hạng về tần suất cao nhất."
+  },
+  "20222-532c0d": {
+    "text": "Loss định lượng mức sai giữa đầu ra dự đoán và giá trị cần học, ví dụ (y−ŷ)². Trong học có giám sát, ta thường tối ưu loss trung bình trên train, có thể cộng thêm penalty. Độ đo báo cáo khi đánh giá không nhất thiết trùng loss."
+  },
+  "20222-54d929": {
+    "text": "Nơ-ron tính net input z=w·x+b rồi đầu ra a=g(z). Hàm kích hoạt g quyết định đầu ra và thường tạo phi tuyến; nó không đồng nghĩa riêng với trọng số hay bias."
+  },
+  "20222-59f1a9": {
+    "text": "Với mạng nhiều lớp có activation phi tuyến, hàm f(x;w) thường phi tuyến cả theo tín hiệu x lẫn theo bộ trọng số w. Đây là nhận xét cho kiến trúc đang nói tới, không áp cho một lớp tuyến tính."
+  },
+  "20222-6454b7": {
+    "text": "MAP chọn θ̂=argmaxθ p(θ|D)=argmaxθ p(D|θ)p(θ). Vì cần một prior, phát biểu “không cần tri thức/prior” không mô tả MAP nói chung. MAP trả một điểm cực đại, không trả toàn bộ phân bố posterior. Prior đều là trường hợp đặc biệt có thể cho cùng nghiệm với MLE."
+  },
+  "20222-6fef7a": {
+    "text": "Quá khớp là tình huống một mô hình khớp tập train tốt hơn mô hình so sánh, nhưng dự đoán dữ liệu chưa thấy kém hơn. Chỉ biết một mình sai số train thấp chưa đủ kết luận."
+  },
+  "20222-89a2ec": {
+    "text": "Hold-out chia dữ liệu thành phần huấn luyện và phần giữ lại để đo chất lượng hoặc chọn cấu hình. Nó là một phương pháp đánh giá, không phải thao tác làm sạch, biến đổi hoặc hiểu dữ liệu."
+  },
+  "20222-8d15ad": {
+    "text": "Bước 1. Dùng d²(x,m)=Σ(xⱼ−mⱼ)². Với tâm A=(0,2), B=(0,1), điểm C=(1,0) có d²(C,A)=5 và d²(C,B)=2, nên C về cụm B. A và B về cụm của chính mình.\nBước 2. Cụm {A} giữ tâm A. Cụm {B,C} có tâm M=((0+1)/2,(1+0)/2)=(0,5; 0,5).\nBước 3. B có d² đến M bằng 0,5, nhỏ hơn 1 đến A. C có d² đến M bằng 0,5, nhỏ hơn 5 đến A. A ở nguyên, nên phép gán đã ổn định."
+  },
+  "20222-949251": {
+    "text": "KDD là quy trình phát hiện tri thức từ dữ liệu, gồm chọn dữ liệu, chuẩn bị, tìm mẫu và đánh giá/diễn giải. Data mining là bước tìm mẫu bên trong quy trình đó."
+  },
+  "20222-96339b": {
+    "text": "KNN phân loại bằng phiếu của các nhãn láng giềng, còn KNN hồi quy thường lấy trung bình hoặc trung bình có trọng số của đích số. Cùng nguyên tắc tìm điểm gần có thể dùng cho cả hai."
+  },
+  "20222-9bc723": {
+    "text": "Apriori có hai pha. Trước hết tìm tập mục có support≥minsup, loại cả những ứng viên chứa tập con không thường xuyên. Sau đó tách các tập còn lại thành luật và giữ luật có confidence≥minconf. Các ngưỡng chuẩn là “lớn hơn hoặc bằng”, dù cách diễn đạt của đề dùng “lớn hơn”."
+  },
+  "20222-9f0a3e": {
+    "text": "Chưa chốt vì nguyên văn dùng “can” và cho λ≥0. Khi λ=0, Ridge và OLS tối ưu cùng SSE nên có thể khớp train như nhau. Khi λ>0, Ridge đổi độ khớp train lấy hệ số nhỏ hơn; SSE train không thể thấp hơn SSE tối ưu của OLS trên cùng họ hàm. Hiệu quả test phụ thuộc dữ liệu, không bảo đảm theo mọi λ."
+  },
+  "20222-a23c56": {
+    "text": "Cây quyết định dùng nhãn hoặc giá trị đích của tập huấn luyện để chọn phép chia và tính dự đoán ở lá. Vì vậy cây phân loại và cây hồi quy trong ngữ cảnh này đều là học có giám sát."
+  },
+  "20222-a9c1ae": {
+    "text": "f(x)=w₀+Σⱼwⱼxⱼ là tổ hợp tuyến tính của các đặc trưng kèm hệ số chặn. Chính xác hơn nó affine theo x khi w₀≠0, nhưng thuộc họ mô hình được gọi là hồi quy tuyến tính."
+  },
+  "20222-ab0712": {
+    "text": "Phân cụm cố gắng gom các điểm giống nhau theo biểu diễn và độ đo đã chọn. Một cụm có các điểm gần hoặc tương tự nhau tương đối so với các nhóm khác, dù biên giữa các cụm có thể không rõ tuyệt đối."
+  },
+  "20222-b1b2bc": {
+    "text": "Binning có thể làm trơn các dao động nhỏ bằng trung bình hoặc trung vị của khoảng. Phát hiện ngoại lai giúp đưa quan sát bất thường ra kiểm tra trước khi sửa/xóa. Chuẩn hóa chỉ đổi thang đo, không tự loại nhiễu."
+  },
+  "20222-b2a230": {
+    "text": "Hold-out ngẫu nhiên có thể vô tình làm lớp hiếm vắng mặt hoặc sai tỷ lệ ở một phần chia. Phân tầng giữ gần đúng tỷ lệ lớp của dữ liệu gốc trong mỗi phần. Nó không tự cân bằng số lượng các lớp hoặc xóa mọi biến động do cách chia."
+  },
+  "20222-b9aede": {
+    "text": "Bước 1. Tính d²=(x₁−1)²+(x₂−1)². Theo thứ tự 8 dòng bảng, d² lần lượt là 4, 1, 2, 4, 1, 1, 2, 5. Bình phương giữ nguyên thứ tự Euclid.\nBước 2. Với k=7, loại đúng dòng (2,3) có d²=5, nhãn c₁.\nBước 3. Trong bảy dòng còn lại, c₂ có 4 phiếu (dòng 1, 3, 4, 7), c₁ có 3 phiếu (dòng 2, 5, 6). Kết luận c₂."
+  },
+  "20222-bc8473": {
+    "text": "Cả hai nhận định có cơ sở. K quá lớn có thể lấy điểm từ nhiều lớp và làm mờ biên quyết định. K quá nhỏ khiến kết quả bị chi phối bởi một vài điểm, trong đó có thể có điểm nhiễu hoặc gán nhãn sai."
+  },
+  "20222-c02f95": {
+    "text": "K-means cập nhật luân phiên gán điểm và tâm nên kết quả có thể phụ thuộc tâm ban đầu. Tâm là trung bình và loss dùng khoảng cách bình phương, do đó ngoại lai xa có thể kéo tâm khá mạnh."
+  },
+  "20222-c42a8e": {
+    "text": "Tăng cường dữ liệu bằng các biến đổi giữ nhãn làm đa dạng các ví dụ hợp lý, giảm khả năng mạng nhớ nguyên mẫu train. Ví dụ dịch nhẹ ảnh chữ nếu không đổi chữ. Biến đổi làm đổi nhãn có thể phản tác dụng."
+  },
+  "20222-c6c360": {
+    "text": "Khi k tăng, vùng lân cận lớn làm quyết định mượt hơn và ít phản ánh cấu trúc cục bộ. Nếu k bằng toàn bộ tập train, KNN phân loại bỏ phiếu đều dự đoán lớp đa số toàn cục. Đó là ví dụ dự đoán tầm thường và dễ kém khớp."
+  },
+  "20222-c96b71": {
+    "text": "Rời rạc hóa thay giá trị liên tục bằng mức hoặc khoảng, chẳng hạn 0–17, 18–59, 60+. Việc gom khoảng làm mất một phần độ phân giải số."
+  },
+  "20222-ca8430": {
+    "text": "Bước 1. Chênh tọa độ là 1−4=−3 và 7−3=4.\nBước 2. d_E=√((−3)²+4²)=√(9+16)=√25=5."
+  },
+  "20222-dc8ba6": {
+    "text": "Dừng sớm giới hạn cây khi xây, giảm thuộc tính có thể hạn chế cơ hội chia theo nhiễu, và cắt tỉa tập luật giảm độ phức tạp sau khi cây đã fit. Cả ba có thể giảm quá khớp; nên kiểm tra trên validation."
+  },
+  "20222-e22c51": {
+    "text": "Normalization trong các lựa chọn là đưa dữ liệu về khoảng so sánh được. Ví dụ min–max dùng x′=(x−min)/(max−min) để đưa giá trị train vào [0,1] nếu cột không hằng. Các tham số biến đổi phải lấy từ train."
+  },
+  "20222-e6aa98": {
+    "text": "Phát biểu “hoàn toàn độc lập” sai: ta dùng kết quả đánh giá trên validation/CV để lựa chọn mô hình, rồi đánh giá cuối trên dữ liệu chưa tham gia lựa chọn. Hai mục tiêu khác nhau nhưng liên hệ trong quy trình."
+  },
+  "20222-f4bde8": {
+    "text": "OLS chọn hệ số để tối thiểu Σᵢ(yᵢ−ŷᵢ)², không buộc độ dốc hay hệ số chặn dương. Chẳng hạn hai điểm (0,2) và (1,1) được khớp hoàn hảo bởi ŷ=2−x, có độ dốc âm."
+  },
+  "20222-fc7a08": {
+    "text": "MLE chọn θ̂=argmaxθ p(D|θ), tức học điểm tham số cực đại likelihood cho dữ liệu train và cho phép tính giá trị cực đại đó. Có thể dùng mô hình đã fit để dự đoán quan sát mới bằng plug-in p(x mới|θ̂). MLE tự nó là quy tắc ước lượng chứ không phải một phân bố posterior cho dự đoán."
+  },
+  "20242-00c7da": {
+    "text": "Nếu luôn đoán “rác” thì accuracy đã đạt 99,9% nhưng recall của lớp thư thường bằng 0. Với mỗi lớp coi nó là dương, tính precision=TP/(TP+FP) và recall=TP/(TP+FN). Độ đo theo lớp làm lộ sự thất bại ở lớp hiếm; cần quy ước nếu mẫu số bằng 0."
+  },
+  "20242-011705": {
+    "text": "Thuộc tính phân biệt tốt gom các nhãn giống nhau về cùng nhánh. Điểm được lượng hóa, chẳng hạn bằng IG=entropy cha−entropy con trung bình có trọng số. IG lớn nghĩa là các nhánh thuần hơn theo tiêu chí đó."
+  },
+  "20242-02078d": {
+    "text": "Không có chỉ mục tăng tốc, dự đoán KNN phải so truy vấn với n mẫu train d chiều, nên tính riêng khoảng cách tốn O(nd). Vì vậy số ví dụ học trực tiếp ảnh hưởng khối lượng tính toán."
+  },
+  "20242-086f91": {
+    "text": "Trong ‖w‖²+CΣξᵢ, C lớn phạt vi phạm lề nhiều hơn. Với các C được đề cho, 100 lớn nhất và dễ ép mô hình khớp train, kể cả các điểm nhiễu. Nó có nguy cơ quá khớp cao hơn theo xu hướng, không phải quy luật bắt buộc."
+  },
+  "20242-0bc6d1": {
+    "text": "Normalization trong các lựa chọn là đưa dữ liệu về khoảng so sánh được. Ví dụ min–max dùng x′=(x−min)/(max−min) để đưa giá trị train vào [0,1] nếu cột không hằng. Các tham số biến đổi phải lấy từ train."
+  },
+  "20242-0e": {
+    "text": "ID3 cổ điển xây cây phân loại có giám sát từ các nhãn rời rạc. Nó chọn phép chia theo Information Gain và dùng nhãn ở lá; cây hồi quy dùng tiêu chí khác như giảm SSE."
+  },
+  "20242-1364df": {
+    "text": "Biến quan sát biểu diễn giá trị hoặc sự kiện được ghi nhận trong dữ liệu, như nhiệt độ đo được. Biến ẩn, chẳng hạn thành phần sinh ra một quan sát trong GMM, cần được suy ra."
+  },
+  "20242-19863e": {
+    "text": "Ở nghiệm tối ưu chuẩn với C>0, ξᵢ=max(0,1−yᵢf(xᵢ)). Nếu sai lớp thì yᵢf(xᵢ)<0 nên ξᵢ>1. Nếu đúng lớp nhưng lọt trong lề thì 0<yᵢf(xᵢ)<1 nên 0<ξᵢ<1. Trên siêu phẳng lề đúng phía có yᵢf(xᵢ)=1, nên ξᵢ=0."
+  },
+  "20242-2692a2": {
+    "text": "Tính phần dư eᵢ=yᵢ−(w₀+Σⱼwⱼxᵢⱼ). Bình phương và cộng thành SSE=Σᵢeᵢ². OLS trả vector w đạt argmin SSE, không phải vector cực tiểu tổng phần dư có dấu."
+  },
+  "20242-2f9f9d": {
+    "text": "Chưa chấm câu này vì phương án A của nguồn thiếu từ. Nếu cách đọc dự kiến là “tiền xử lý giữ toàn bộ thông tin”, phát biểu đó sai: rời rạc hóa hoặc giảm chiều có thể làm mất chi tiết. Không có đủ nguyên văn để khẳng định chắc chắn phương án."
+  },
+  "20242-4071ff": {
+    "text": "Hai phát biểu sai là dùng rừng để xử lý “underfitting” bằng các cây overfit và nói bắt buộc phải pruning. Random Forest chuẩn thường dùng nhiều cây sâu, bootstrap và lấy ngẫu nhiên đặc trưng để giảm tương quan; tổng hợp chủ yếu giảm phương sai. Pruning không phải bước bắt buộc."
+  },
+  "20242-4d167": {
+    "text": "Kém khớp xảy ra khi mô hình không nắm đủ cấu trúc của dữ liệu. So với một mô hình phù hợp hơn, nó có thể sai nhiều cả trên train lẫn dữ liệu mới; mô hình quá đơn giản là một nguyên nhân thường gặp."
+  },
+  "20242-4d49c0": {
+    "text": "Hai phát biểu sai theo đáp án đề. K-means có mục tiêu SSE=Σᵢ‖xᵢ−m_{cᵢ}‖². Tăng K cho phép mô hình linh hoạt hơn, thậm chí tách từng điểm và học nhiễu, nên không phải lý do điển hình dẫn tới underfitting. K quá nhỏ mới thường làm gộp những cấu trúc khác nhau."
+  },
+  "20242-4e47d2": {
+    "text": "Cả hai nhận định có cơ sở. K quá lớn có thể lấy điểm từ nhiều lớp và làm mờ biên quyết định. K quá nhỏ khiến kết quả bị chi phối bởi một vài điểm, trong đó có thể có điểm nhiễu hoặc gán nhãn sai."
+  },
+  "20242-5a8cf7": {
+    "text": "Bước 1. H(S)=−Σp log₂p. Có 6 Yes, 4 No, nên H(S)=H(0,6;0,4)≈0,9710 bit.\nBước 2. Theo Age, Young và Old mỗi nhóm (2 Yes, 2 No) có entropy 1. Medium (2 Yes, 0 No) có entropy 0. H(S|Age)=(4×1+2×0+4×1)/10=0,8. IG(Age)≈0,1710.\nBước 3. Theo Income, Low (1 Yes, 4 No) có H≈0,7219, High (5 Yes, 0 No) có H=0. H(S|Income)=(5×0,7219+5×0)/10≈0,3610. IG(Income)≈0,6100. ID3 chọn Income vì IG lớn hơn."
+  },
+  "20242-6": {
+    "text": "K là đầu vào của K-means chuẩn. Có thể chạy nhiều K rồi dùng tiêu chí ngoài như elbow, silhouette hoặc hiểu biết nghiệp vụ. Một lần fit chuẩn không tự đổi K."
+  },
+  "20242-689d83": {
+    "text": "Điền thủ công có thể dùng nếu biết giá trị đáng tin. Mean hoặc median theo nhóm có thể dùng khi nhóm đã biết tại thời điểm dự đoán. Không được dùng nhãn thật chưa biết của test để chọn nhóm, vì như vậy làm rò rỉ nhãn."
+  },
+  "20242-693a3f": {
+    "text": "Quá khớp là tình huống một mô hình khớp tập train tốt hơn mô hình so sánh, nhưng dự đoán dữ liệu chưa thấy kém hơn. Chỉ biết một mình sai số train thấp chưa đủ kết luận."
+  },
+  "20242-7957b4": {
+    "text": "f(x)=w₀+Σⱼwⱼxⱼ là tổ hợp tuyến tính của các đặc trưng kèm hệ số chặn. Chính xác hơn nó affine theo x khi w₀≠0, nhưng thuộc họ mô hình được gọi là hồi quy tuyến tính."
+  },
+  "20242-7ec027": {
+    "text": "K-means nhận các điểm và số cụm K, rồi luân phiên gán điểm vào tâm gần và cập nhật tâm. Nó không cần nhãn đúng của từng điểm trong dữ liệu huấn luyện."
+  },
+  "20242-864715": {
+    "text": "Accuracy=(TP+TN)/N trong nhị phân, hoặc tổng các ô đường chéo chia tổng số mẫu trong nhiều lớp. Đây là tỷ lệ đúng, có thể gây hiểu nhầm khi phân bố lớp rất lệch."
+  },
+  "20242-96915c": {
+    "text": "Ở mỗi nút, giá trị thuộc tính của mẫu quyết định nhánh tiếp theo. Với cây chuẩn và dữ liệu đủ để đánh giá phép chia, ta đi một đường từ gốc tới lá lấy nhãn, không bỏ phiếu giữa các đường đi."
+  },
+  "20242-9b63db": {
+    "text": "Với ràng buộc yᵢ(w·xᵢ+b)≥1, các điểm hỗ trợ của hard-margin SVM nằm trên lề yᵢ(w·xᵢ+b)=1. Tức f(x)=+1 hoặc f(x)=−1, hai đường biên lề, không phải đường quyết định f(x)=0."
+  },
+  "20242-aad623": {
+    "text": "Bước 1. Chênh tọa độ là 1−4=−3 và 7−3=4.\nBước 2. d_E=√((−3)²+4²)=√(9+16)=√25=5."
+  },
+  "20242-b569df": {
+    "text": "Hold-out ngẫu nhiên có thể vô tình làm lớp hiếm vắng mặt hoặc sai tỷ lệ ở một phần chia. Phân tầng giữ gần đúng tỷ lệ lớp của dữ liệu gốc trong mỗi phần. Nó không tự cân bằng số lượng các lớp hoặc xóa mọi biến động do cách chia."
+  },
+  "20242-b5cd72": {
+    "text": "Phát biểu “hoàn toàn độc lập” sai: ta dùng kết quả đánh giá trên validation/CV để lựa chọn mô hình, rồi đánh giá cuối trên dữ liệu chưa tham gia lựa chọn. Hai mục tiêu khác nhau nhưng liên hệ trong quy trình."
+  },
+  "20242-bd7229": {
+    "text": "Đáp án theo cách hiểu của đề: lỗi thực nghiệm 0 nghĩa là khớp hoàn toàn tập train theo loss đang xét, nên không có dấu hiệu kém khớp trên tập đó, và không chứng minh có rủi ro tổng quát thấp nhất. Mô hình vẫn có thể tổng quát tốt hoặc kém. Nếu dùng “underfitting” để nói về họ hàm so với cấu trúc thật ngoài train, lỗi train 0 không đủ để loại trừ cách hiểu rộng đó."
+  },
+  "20242-c9c54f": {
+    "text": "W chứa các vector hệ số, còn F chứa các hàm dự đoán. Quan hệ có ích là ánh xạ w↦f(·;w). Hỏi giao nhau hay rời nhau như hai tập cùng kiểu không mô tả đúng quan hệ này."
+  },
+  "20242-d5061b": {
+    "text": "Khoảng cách train 99% và dữ liệu ngoài 67% gợi ý quá khớp hoặc lệch phân phối. Chọn siêu tham số trên validation đại diện và huấn luyện thêm dữ liệu phù hợp có thể giúp. Hai can thiệp này không bảo đảm cải thiện nếu gốc vấn đề là rò rỉ hoặc phân phối khác."
+  },
+  "20242-da4088": {
+    "text": "KNN cơ bản là lazy learning: lúc train chủ yếu lưu mẫu, trong khi các mô hình khác cần fit tham số. Khi dự đoán, nếu duyệt thẳng n mẫu d chiều, riêng bước tính khoảng cách tốn O(nd). Chi phí còn phụ thuộc có xây chỉ mục hay tiền xử lý hay không."
+  },
+  "20242-dd93": {
+    "text": "Học máy dùng dữ liệu và tiêu chí học để tìm mô hình hoặc quy luật. Với bài toán dự đoán, mô hình học từ quan sát đã có và áp dụng cho các quan sát mới."
+  },
+  "20242-de2dc4": {
+    "text": "Hamming đếm số thuộc tính định danh không bằng nhau, không đặt thứ tự cho các mức. Manhattan hoặc Euclid trên mã số tùy ý không có ý nghĩa định danh trực tiếp. Có thể dùng các khoảng cách số sau khi chọn một biểu diễn phù hợp, nhưng đó là câu hỏi khác."
+  },
+  "20242-decb2e": {
+    "text": "Theo mất mát 0–1, chọn lớp có posterior P(y|x) lớn nhất. Bayes cho P(y|x) ∝ p(x|y)P(y). Tần suất có thể dùng để ước lượng các thành phần nhưng quyết định dựa trên posterior, không dùng Information Gain."
+  },
+  "20242-e7f735": {
+    "text": "Nhiễu, mô hình quá linh hoạt hoặc cách lựa chọn cấu hình không phù hợp có thể làm mô hình học chi tiết ngẫu nhiên của train và tổng quát kém. “Độ phức tạp của bài toán” một mình không xác lập quá khớp; cần so chất lượng train với dữ liệu ngoài train."
+  },
+  "20242-eb37f3": {
+    "text": "MLE chọn θ̂=argmaxθ p(D|θ), tức học điểm tham số cực đại likelihood cho dữ liệu train và cho phép tính giá trị cực đại đó. Có thể dùng mô hình đã fit để dự đoán quan sát mới bằng plug-in p(x mới|θ̂). MLE tự nó là quy tắc ước lượng chứ không phải một phân bố posterior cho dự đoán."
+  },
+  "20242-f03cfa": {
+    "text": "Bước 1. Dùng d²(x,m)=Σ(xⱼ−mⱼ)². Với tâm A=(0,2), B=(0,1), điểm C=(1,0) có d²(C,A)=5 và d²(C,B)=2, nên C về cụm B. A và B về cụm của chính mình.\nBước 2. Cụm {A} giữ tâm A. Cụm {B,C} có tâm M=((0+1)/2,(1+0)/2)=(0,5; 0,5).\nBước 3. B có d² đến M bằng 0,5, nhỏ hơn 1 đến A. C có d² đến M bằng 0,5, nhỏ hơn 5 đến A. A ở nguyên, nên phép gán đã ổn định."
+  },
+  "20242-f2ae1f": {
+    "text": "Cả phân khúc khách hàng theo đặc trưng và nhóm người dùng theo hành vi web đều nhằm phát hiện nhóm chưa biết nhãn. Khi đã có nhãn đích và muốn dự báo nhãn cho người mới, đó lại là phân loại có giám sát."
+  },
+  "20242-f720aa": {
+    "text": "OLS chọn hệ số để tối thiểu Σᵢ(yᵢ−ŷᵢ)², không buộc độ dốc hay hệ số chặn dương. Chẳng hạn hai điểm (0,2) và (1,1) được khớp hoàn hảo bởi ŷ=2−x, có độ dốc âm."
+  },
+  "20242-f73": {
+    "text": "Trong học có giám sát, từ các cặp (x,y) máy học một ánh xạ f từ đầu vào đến đầu ra. Áp dụng f lên x mới cho dự đoán. Học máy còn gồm tác vụ khác, như tìm cấu trúc không giám sát."
+  },
   "introml-practice-c01-01": {
     "text": "Trong ký hiệu T–P–E, T là tác vụ, P là cách đo chất lượng và E là kinh nghiệm học. Chẳng hạn nhận dạng chữ là T, tỷ lệ nhận đúng là P, tập ảnh gán nhãn là E."
   },

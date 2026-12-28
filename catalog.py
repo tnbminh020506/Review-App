@@ -74,7 +74,7 @@ class Subject:
         explanation_path = self.directory / 'explanations.json'
         self.explanations = read_json(explanation_path) if explanation_path.is_file() else {}
         if (not isinstance(self.explanations, dict)
-                or self.explanations.keys() - self.answers.keys()
+                or self.explanations.keys() - self.questions.keys()
                 or any(not isinstance(entry, dict) or not isinstance(entry.get('text'), str)
                        or not entry['text'].strip() for entry in self.explanations.values())):
             raise ValueError(f'{explanation_path}: mã câu hoặc nội dung giải thích không hợp lệ.')
@@ -124,9 +124,10 @@ class Subject:
         public_fields = ('id', 'chapterId', 'prompt', 'type', 'options', 'tables', 'source', 'note', 'media', 'difficulty')
         public = {field: question[field] for field in public_fields if field in question}
         public['gradable'] = question_id in self.answers
-        if question_id in self.excluded:
-            public['gradingNote'] = self.excluded[question_id]
         snapshot = {'question': public, 'correct': self.answers.get(question_id)}
+        if question_id in self.excluded:
+            destination = snapshot if question_id in self.explanations else public
+            destination['gradingNote'] = self.excluded[question_id]
         if question_id in self.explanations:
             snapshot['explanation'] = self.explanations[question_id]
         if 'referenceMedia' in question:

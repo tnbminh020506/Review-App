@@ -376,12 +376,12 @@ function renderQuiz(main) {
       (attempt.answerLabel || 'Đáp án') + ' · ' + correct.join(', '),
     ));
   }
-  if (!question.gradable) {
+  if (!question.gradable && !(submitted && question.explanation)) {
     card.append(element('p', { class: 'muted small' }, question.gradingNote || 'Câu này chưa có đáp án để tính điểm.'));
   }
   if (submitted && question.explanation) {
     card.append(element('section', { class: 'answer-explanation' },
-      element('h4', {}, 'Giải thích đáp án'),
+      element('h4', {}, question.gradable ? 'Giải thích đáp án' : 'Ghi chú về đề và đáp án'),
       element('p', {}, question.explanation.text),
     ));
   }
@@ -402,6 +402,12 @@ function renderQuiz(main) {
       element('h3', {}, attempt.score == null ? 'Đã nộp bài' : attempt.score + '/' + attempt.gradable + ' câu đúng'),
       element('p', { class: 'small muted' }, explanation),
     ));
+    if (attempt.incompleteSourceNotes?.length) {
+      main.append(element('section', { class: 'answer-explanation' },
+        element('h4', {}, 'Câu thiếu dữ kiện trong đề gốc'),
+        ...attempt.incompleteSourceNotes.map(note => element('p', {}, note.id + ' · ' + note.text)),
+      ));
+    }
   } else {
     const submit = button('Nộp bài', submitQuiz);
     const hint = element('p', { class: 'small muted', role: 'status' });
