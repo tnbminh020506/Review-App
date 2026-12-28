@@ -1594,7 +1594,7 @@
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-02",
       "prompt": "Phát biểu nào sau đây là đúng về biểu đồ lớp sau đây?",
-      "type": "single_choice",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -1634,7 +1634,8 @@
           "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
           "page": 1
         }
-      ]
+      ],
+      "note": "Đề gốc hiển thị chọn một, nhưng theo bội số trên sơ đồ có 3 phát biểu đúng (đối chiếu tn-08-040)."
     },
     {
       "id": "tn-02-002",
@@ -1686,7 +1687,7 @@
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-02",
       "prompt": "Phát biểu nào sau đây là đúng về biểu đồ lớp trong UML?",
-      "type": "single_choice",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -1717,7 +1718,8 @@
         "section": "Trắc nghiệm",
         "number": "3"
       },
-      "answerStatus": "unavailable"
+      "answerStatus": "unavailable",
+      "note": "Đề gốc hiển thị chọn một, nhưng cả C và D đều đúng theo chuẩn UML."
     },
     {
       "id": "tn-02-004",
@@ -1825,8 +1827,8 @@
       "id": "tn-02-007",
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-02",
-      "prompt": "Phát biểu nào sau đây là đúng về quan hệ composition giữa hai lớp A và B?",
-      "type": "single_choice",
+      "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -1860,14 +1862,15 @@
           "file": "Công nghệ phần mềm - cuối kì 20211.pdf",
           "page": 8
         }
-      ]
+      ],
+      "note": "Bản PDF gốc ghi nhầm câu dẫn thành \"quan hệ composition giữa hai lớp A và B\"; đã đối chiếu sơ đồ đính kèm (kế thừa và liên kết) cùng câu tương đồng tn-08-048."
     },
     {
       "id": "tn-02-008",
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-02",
       "prompt": "Tình huống sau đây có thể được biểu diễn như thế nào? Mỗi talk chỉ được phép thực hiện bởi 1 Professor hoặc 1 trợ giảng.",
-      "type": "single_choice",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -1924,7 +1927,8 @@
         "number": "8"
       },
       "answerStatus": "unavailable",
-      "review": "ocr"
+      "review": "ocr",
+      "note": "Đề gốc hiển thị chọn một, nhưng cả Sơ đồ 1 ({xor}) và Sơ đồ 3 ({abstract} Staff) đều biểu diễn đúng tình huống (đối chiếu tn-08-047)."
     },
     {
       "id": "tn-02-009",
@@ -2580,7 +2584,7 @@
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-03",
       "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây?",
-      "type": "single_choice",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -2618,7 +2622,8 @@
           "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
           "page": 3
         }
-      ]
+      ],
+      "note": "Đề gốc hiển thị chọn một, nhưng cùng sơ đồ với tn-02-001/tn-08-040 có 3 phát biểu đúng."
     },
     {
       "id": "tn-03-007",
@@ -3610,7 +3615,7 @@
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-03",
       "prompt": "Phát biểu nào sau đây là đúng với biểu đồ lớp sau đây",
-      "type": "single_choice",
+      "type": "multiple_choice",
       "options": [
         {
           "id": "A",
@@ -3644,7 +3649,8 @@
           "file": "Công nghệ phần mềm - cuối kì 20221.pdf",
           "page": 14
         }
-      ]
+      ],
+      "note": "Đề gốc hiển thị chọn một, nhưng theo sơ đồ cả B và C đều đúng (đối chiếu tn-08-042)."
     },
     {
       "id": "tn-03-035",
@@ -7584,7 +7590,8 @@
       },
       "answerStatus": "source",
       "review": "missing_source_diagram",
-      "note": "Tài liệu nguồn thiếu sơ đồ của câu này."
+      "note": "Tài liệu nguồn thiếu sơ đồ của câu này.",
+      "isComplete": false
     },
     {
       "id": "tn-07-060",
@@ -24442,9 +24449,7 @@
           "text": "Sơ đồ C",
           "media": [
             {
-              "src": "/api/subjects/CNPM/media/c9b342cd737cfa40bd40b27a3a354c2b9a91023b865c5e52bdab9a997bf17f08.webp",
-              "file": "Công nghệ phần mềm - quiz LMS.pdf",
-              "page": 126
+              "src": "/api/subjects/CNPM/media/0596a22531edbe984419a7a56f56cc7638695e8b3b793381d0458f54e6502869.webp"
             }
           ]
         },
@@ -24468,7 +24473,8 @@
         "section": "Quiz 0608",
         "number": "4"
       },
-      "answerStatus": "unavailable"
+      "answerStatus": "unavailable",
+      "note": "LMS gốc lặp hình phương án A cho C; đã khôi phục sơ đồ <<include>> của phương án C từ câu trùng tn-09-251."
     },
     {
       "id": "tn-09-235",
@@ -38549,28 +38555,28 @@
       "id": "tn-11-060",
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-11",
-      "prompt": "Startup B đã ra mắt ứng dụng giao đồ ăn phiên bản 1.0. Sau 6 tháng, người dùng phàn nàn nhiều nhất về theo dõi đơn hàng theo thời gian thực và yêu thích tính năng đánh giá nhà hàng. Đội ngũ đang ở giai đoạn bảo trì. Hoạt động nào dưới đây nằm ngoài phạm vi bảo trì theo SDLC?",
+      "prompt": "Startup B vừa ra mắt ứng dụng giao đồ ăn phiên bản 1.0. Sau 6 tháng vận hành, họ nhận thấy tính năng \"theo dõi đơn hàng thời gian thực\" bị người dùng phàn nàn nhiều nhất, trong khi tính năng \"đánh giá nhà hàng\" lại được yêu thích. Đội ngũ đang trong giai đoạn bảo trì. Hoạt động nào dưới đây không thuộc phạm vi giai đoạn bảo trì theo SDLC?",
       "type": "single_choice",
       "options": [
         {
           "id": "A",
-          "text": "Thu thập và phân tích yêu cầu để xây dựng tính năng đặt hàng theo lịch hoàn toàn mới cho phiên bản 2.0."
+          "text": "Thu thập và phân tích yêu cầu để xây dựng tính năng \"đặt hàng theo lịch\" hoàn toàn mới cho phiên bản 2.0"
         },
         {
           "id": "B",
-          "text": "Cập nhật giao diện tinh nắng \"theo dõi don hàng\" dựa trên phản hồi UX từ người dùng"
+          "text": "Cập nhật giao diện tính năng \"theo dõi đơn hàng\" dựa trên phản hồi UX từ người dùng"
         },
         {
           "id": "C",
-          "text": "Sửa lỗi thuật toán tính toán thời gian giao hàng gay hiển thị sai trên bản đồ"
+          "text": "Sửa lỗi thuật toán tính toán thời gian giao hàng gây hiển thị sai trên bản đồ"
         },
         {
           "id": "D",
-          "text": "Tối ưu hiệu suất server để giảm độ trễ khi cập nhật vị trí tải xế"
+          "text": "Tối ưu hiệu suất server để giảm độ trễ khi cập nhật vị trí tài xế"
         },
         {
           "id": "E",
-          "text": "Giám sat bao mat hệ thống thanh toán để phát hiện giao dịch bất thường"
+          "text": "Giám sát bảo mật hệ thống thanh toán để phát hiện giao dịch bất thường"
         }
       ],
       "source": {
@@ -41100,28 +41106,28 @@
       "id": "tn-11-112",
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-11",
-      "prompt": "Nhóm kiểm thử module xử lý đơn hàng, thiết kế test case đảm bảo mọi câu lệnh được thực thi nhưng vẫn bỏ sót một lỗi logic trong nhánh xử lý hoàn tiền (nhánh else của điều kiện refund > 0). Nguyên nhân có thể là gì?",
+      "prompt": "Nhóm kiểm thử đang kiểm thử module xử lý đơn hàng. Họ thiết kế các test case đảm bảo mọi câu lệnh được thực thi, nhưng phát hiện vẫn còn một lỗi logic trong nhánh xử lý hoàn tiền (nhánh else của điều kiện refund > 0) mà không phát hiện được. Nguyên nhân có thể là gì?",
       "type": "single_choice",
       "options": [
         {
           "id": "A",
-          "text": "Lỗi nay chi cỏ thể phát hiện bằng kiểm thử hộp đen, không thé dùng hộp trắng"
+          "text": "Lỗi này chỉ có thể phát hiện bằng kiểm thử hộp đen, không thể dùng hộp trắng"
         },
         {
           "id": "B",
-          "text": "Tiêu chí bao phủ nhánh đã được áp dụng nhưng không đủ mạnh để phát hiện lỗi logic."
+          "text": "Tiêu chí bao phủ nhánh đã được áp dụng nhưng không đủ mạnh để phát hiện lỗi logic"
         },
         {
           "id": "C",
-          "text": "Bao phủ lệnh không đảm bảo mọi nhánh rẽ đều được kiểm thử, nhánh else có thể chưa được thực thi."
+          "text": "Tiêu chí bao phủ lệnh không đảm bảo mọi nhánh rẽ đều được kiểm thử, nhánh else có thể chưa được thực thi"
         },
         {
           "id": "D",
-          "text": "Bao phủ lệnh va bao phủ nhánh là tương đương nhau nên kết qua như nhau"
+          "text": "Bao phủ lệnh và bao phủ nhánh là tương đương nhau nên kết quả như nhau"
         },
         {
           "id": "E",
-          "text": "Tiêu chi bao phủ lệnh đã phủ hết nhánh else, nên lỗi không phải do thiếu test case"
+          "text": "Tiêu chí bao phủ lệnh đã phủ hết nhánh else, nên lỗi không phải do thiếu test case"
         }
       ],
       "source": {
@@ -43768,28 +43774,28 @@
       "id": "tn-11-167",
       "subjectId": "CNPM",
       "chapterId": "tai-lieu-11",
-      "prompt": "Một hệ thống thương mại điện tử có:\n• Khách hang cá nhân\n• Khach hang doanh nghiép Cả hai đều có thể\n• Đăng nhập\n• Pat hang\n• Thanh toán Nhưng khách hàng doanh nghiệp có thêm chức năng:\n• Quản lý hợp đồng Mô hình hóa Actor phù hợp nhất là:",
+      "prompt": "Một hệ thống thương mại điện tử có:\n• Khách hàng cá nhân\n• Khách hàng doanh nghiệp\nCả hai đều có thể:\n• Đăng nhập\n• Đặt hàng\n• Thanh toán\nNhưng khách hàng doanh nghiệp có thêm chức năng:\n• Quản lý hợp đồng\nMô hình hóa Actor phù hợp nhất là:",
       "type": "single_choice",
       "options": [
         {
           "id": "A",
-          "text": "Hai Actor độc lập hoan toàn"
+          "text": "Hai Actor độc lập hoàn toàn"
         },
         {
           "id": "B",
-          "text": "Sử dung Extend"
+          "text": "Sử dụng Extend"
         },
         {
           "id": "C",
-          "text": "Actor Khách hàng cá nhãn kế thừa Khách hàng doanh nghiệp"
+          "text": "Actor Khách hàng cá nhân kế thừa Khách hàng doanh nghiệp"
         },
         {
           "id": "D",
-          "text": "Sử dung Include"
+          "text": "Sử dụng Include"
         },
         {
           "id": "E",
-          "text": "Actor Khách hang doanh nghiệp kế thừa Khách hàng ca nhân"
+          "text": "Actor Khách hàng doanh nghiệp kế thừa Khách hàng cá nhân"
         }
       ],
       "source": {
@@ -43814,7 +43820,8 @@
           "file": "Công nghệ phần mềm - ôn tập cuối kì 20252.pdf",
           "page": 74
         }
-      ]
+      ],
+      "note": "Trong thực tế nên tách một actor Khách hàng chung; trong 5 phương án của đề, E là phương án phù hợp nhất vì Khách hàng doanh nghiệp có toàn bộ chức năng của Khách hàng cá nhân và bổ sung Quản lý hợp đồng."
     },
     {
       "id": "tn-11-168",
@@ -45013,19 +45020,19 @@
       "options": [
         {
           "id": "A",
-          "text": "Đạt bao phủ lệnh; không dat bao phủ nhanh va bao phủ đường dan"
+          "text": "Đạt bao phủ lệnh; không đạt bao phủ nhánh và bao phủ đường dẫn"
         },
         {
           "id": "B",
-          "text": "Không dat bất kỳ tiéu chi nao vì chỉ có 1 test case"
+          "text": "Không đạt bất kỳ tiêu chí nào vì chỉ có 1 test case"
         },
         {
           "id": "C",
-          "text": "Đạt bao phủ nhánh; không dat bao phủ đường dan"
+          "text": "Đạt bao phủ nhánh; không đạt bao phủ đường dẫn"
         },
         {
           "id": "D",
-          "text": "Đạt cả bao phủ lệnh lẫn bao phủ nhánh; không dat bao phủ đường dan"
+          "text": "Đạt cả bao phủ lệnh lẫn bao phủ nhánh; không đạt bao phủ đường dẫn"
         },
         {
           "id": "E",

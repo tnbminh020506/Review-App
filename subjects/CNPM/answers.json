@@ -1,6 +1,6 @@
 {
   "subjectId": "CNPM",
-  "version": "cnpm-cuoi-ky-2",
+  "version": "cnpm-cuoi-ky-3",
   "label": "Đáp án tham khảo",
   "answers": {
     "tn-01-001": [
@@ -4008,27 +4008,81 @@
     ],
     "tn-11-197": [
       "B"
+    ],
+    "tn-02-001": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-02-003": [
+      "C",
+      "D"
+    ],
+    "tn-02-007": [
+      "A",
+      "B",
+      "C"
+    ],
+    "tn-02-008": [
+      "A",
+      "C"
+    ],
+    "tn-02-016": [
+      "B"
+    ],
+    "tn-03-006": [
+      "A",
+      "B",
+      "E"
+    ],
+    "tn-03-034": [
+      "B",
+      "C"
+    ],
+    "tn-08-058": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "F",
+      "H"
+    ],
+    "tn-08-064": [
+      "C",
+      "D",
+      "H"
+    ],
+    "tn-08-068": [
+      "C"
+    ],
+    "tn-08-073": [
+      "D",
+      "E",
+      "F"
+    ],
+    "tn-08-078": [
+      "C",
+      "E",
+      "H"
+    ],
+    "tn-09-234": [
+      "C"
+    ],
+    "tn-11-060": [
+      "A"
+    ],
+    "tn-11-112": [
+      "C"
+    ],
+    "tn-11-167": [
+      "E"
+    ],
+    "tn-11-192": [
+      "B"
     ]
   },
   "excluded": {
-    "tn-07-059": "PDF gốc hiển thị tên bốn phương án, nhưng các vùng sơ đồ đều trống.",
-    "tn-02-001": "Sơ đồ và các phương án cho phép cả A và B; đề nguồn yêu cầu chọn một đáp án.",
-    "tn-02-003": "C và D đều đúng theo UML; đề nguồn chỉ cho chọn một đáp án.",
-    "tn-02-007": "Đề hỏi composition, nhưng sơ đồ chỉ cho thấy kế thừa và association. Nhiều phương án phù hợp với các quan hệ thực sự trong hình.",
-    "tn-02-008": "Hai sơ đồ dùng {xor} hoặc một lớp cha Staff đều diễn đạt được ý loại trừ theo những giả định mô hình khác nhau.",
-    "tn-02-016": "Cả kế thừa quan hệ và khả năng thay thế đều là hệ quả của quan hệ tổng quát hóa.",
-    "tn-03-006": "Cùng sơ đồ với câu tn-02-001. Nhiều phương án phù hợp với các bội số trong hình.",
-    "tn-03-034": "B và C đều có thể xảy ra theo quan hệ và bội số trong hình.",
-    "tn-08-058": "Một số mệnh đề diễn đạt quá rộng hoặc mơ hồ, ví dụ quan hệ giữa các actor và việc actor được hệ thống sử dụng.",
-    "tn-08-064": "Đề chưa nói rõ một đối tượng actor có thể đồng thời đảm nhận hai vai trò trong quan hệ được kế thừa hay không.",
-    "tn-08-068": "Cách kết hợp vai trò khi use case kế thừa quan hệ actor còn phụ thuộc cách đọc các bội số trong sơ đồ.",
-    "tn-08-073": "Phạm vi và mức chi tiết use case chưa được xác định; nhập thông tin thẻ và đăng nhập có thể được mô hình hóa khác nhau.",
-    "tn-08-078": "Một số phương án biểu diễn cùng tổ hợp theo ký hiệu logic và đề thiếu quy ước về việc một actor đảm nhận nhiều vai trò.",
-    "tn-09-234": "LMS hiển thị hai sơ đồ A và C giống hệt nhau, đồng thời dùng cùng ảnh đó làm đáp án cho câu chỉ chọn một phương án.",
-    "tn-11-060": "Tùy phạm vi bảo trì, bổ sung chức năng có thể là bảo trì hoàn thiện và giám sát giao dịch có thể là vận hành.",
-    "tn-11-112": "Nếu các lệnh trong else đã được thực thi thì vẫn có thể sót lỗi do giá trị kiểm thử hoặc kiểm tra kết quả; các phương án không diễn đạt đầy đủ tình huống này.",
-    "tn-11-167": "Khách hàng cá nhân và khách hàng doanh nghiệp nên chuyên biệt hóa từ một actor Khách hàng chung; phương án này vắng mặt.",
-    "tn-11-192": "Ca kiểm thử chỉ chạy return true và bỏ qua return false. Phương án B cho kết quả gần đúng nhưng quy nguyên nhân cho số lượng ca kiểm thử."
+    "tn-07-059": "PDF gốc hiển thị tên bốn phương án, nhưng các vùng sơ đồ đều trống."
   },
   "reviewedAnswers": [
     "tn-02-002",

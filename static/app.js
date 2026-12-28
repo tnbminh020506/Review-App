@@ -205,7 +205,7 @@ function appendReference(container, item) {
 function appendEssayAnswer(container, item) {
   if (!item.answer && !item.answerMedia?.length) return;
   container.append(element('details', { class: 'question-detail' },
-    element('summary', {}, 'Xem đáp án tham khảo'),
+    element('summary', {}, 'Giải thích và đáp án tham khảo'),
     item.answer ? element('p', { class: 'prompt' }, item.answer) : null,
     ...mediaView(item.answerMedia, 'Hình trong đáp án'),
   ));
@@ -337,7 +337,9 @@ function renderQuiz(main) {
     element('span', { class: 'muted small' }, state.subject.chapters.find(chapter => chapter.id === question.chapterId)?.title || ''),
   ));
   appendPrompt(card, question);
-  if (question.note) card.append(element('p', { class: 'small muted' }, question.note));
+  if (question.note && (!submitted || question.note !== question.explanation?.text)) {
+    card.append(element('p', { class: 'small muted' }, question.note));
+  }
   const count = element('p', { class: 'small muted' });
   const saveStatus = element('p', { class: 'small muted status-line', role: 'status' });
   const navigator = element('div', { class: 'card navigator' }, element('h3', {}, 'Danh sách câu'), count);
@@ -375,6 +377,16 @@ function renderQuiz(main) {
   }
   if (!question.gradable) {
     card.append(element('p', { class: 'muted small' }, question.gradingNote || 'Câu này chưa có đáp án để tính điểm.'));
+  }
+  if (submitted && attempt.subjectId !== 'IntroML') {
+    const explanation = question.explanation;
+    const detail = element('section', { class: 'answer-explanation' },
+      element('h4', {}, explanation?.kind === 'review' ? 'Ghi chú giải thích và rà soát' : 'Giải thích'),
+      element('p', { class: explanation ? '' : 'muted' },
+        explanation?.text || 'Câu này chưa có lời giải chi tiết.'),
+    );
+    if (explanation) appendSource(detail, explanation);
+    card.append(detail);
   }
   appendReference(card, question);
   appendSource(card, question);
@@ -435,8 +447,15 @@ function renderQuiz(main) {
   function updateProgress() {
     count.textContent = Object.keys(attempt.answers).length + '/' + attempt.total + ' đã chọn';
     for (const [index, control] of jumps.entries()) {
+      const id = attempt.questions[index].id;
+      const chosen = attempt.answers[id] || [];
+      const expected = attempt.correctAnswers?.[id];
+      const wrong = submitted && chosen.length > 0 && expected?.length > 0
+        && (chosen.length !== expected.length || chosen.some(option => !expected.includes(option)));
       control.classList.toggle('current', index === state.index);
-      control.classList.toggle('answered', !!attempt.answers[attempt.questions[index].id]?.length);
+      control.classList.toggle('answered', chosen.length > 0);
+      control.classList.toggle('incorrect', wrong);
+      control.setAttribute('aria-label', 'Câu ' + (index + 1) + (wrong ? ', trả lời sai' : ''));
       if (index === state.index) control.setAttribute('aria-current', 'step');
       else control.removeAttribute('aria-current');
     }

@@ -1,6 +1,6 @@
 {
   "subjectId": "IntroML",
-  "version": "reference-2",
+  "version": "reference-3",
   "label": "Đáp án tham khảo đã đối chiếu slide",
   "answers": {
     "20211-q02": [
@@ -642,14 +642,26 @@
     ],
     "20242-f03cfa": [
       "C"
+    ],
+    "20211-q37": [
+      "B",
+      "C"
+    ],
+    "20212-q23": [
+      "A"
+    ],
+    "20221-p38": [
+      "A",
+      "B"
+    ],
+    "20222-9f0a3e": [
+      "A"
+    ],
+    "20242-2f9f9d": [
+      "A"
     ]
   },
   "excluded": {
-    "20211-q37": "B và C đều có cơ sở: giảm C có thể giảm quá khớp và giảm nhạy với ngoại lai. Đề chỉ cho chọn một phương án.",
-    "20212-q23": "A có khả năng là phương án sai nếu đọc là “tiền xử lý giữ toàn bộ thông tin”. Đề gốc thiếu từ nên chưa đủ rõ để chấm.",
-    "20221-p38": "A và B đều có cơ sở: giảm C có thể giảm quá khớp và giảm nhạy với ngoại lai. Đề chỉ cho chọn một phương án.",
-    "20222-9f0a3e": "A là đáp án dự kiến nếu hiểu là Ridge luôn giữ nguyên độ khớp OLS trên tập huấn luyện. Nguyên văn dùng “can” và cho phép λ = 0, khi đó hai mục tiêu trùng nhau.",
-    "20222-352277": "PDF chỉ còn giao dịch T1, thiếu các giao dịch T2–T6, yêu cầu và phương án.",
-    "20242-2f9f9d": "A có khả năng là phương án sai nếu đọc là “tiền xử lý giữ toàn bộ thông tin”. Đề gốc thiếu từ nên chưa đủ rõ để chấm."
+    "20222-352277": "PDF chỉ còn giao dịch T1, thiếu các giao dịch T2–T6, yêu cầu và phương án."
   }
 }

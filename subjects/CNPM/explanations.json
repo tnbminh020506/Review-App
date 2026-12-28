@@ -1,0 +1,608 @@
+{
+  "tn-01-001": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên thay đổi yêu cầu muộn thường tốn kém.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-01-003": {
+    "text": "Gợi ý từ bản rà soát: A. Thiết kế xây dựng giải pháp. D là kiểm định. Đối chiếu tn-01-027 và tn-07-103 cùng nội dung ở vị trí C.",
+    "kind": "review"
+  },
+  "tn-01-015": {
+    "text": "Gợi ý từ bản rà soát: D. Cùng đề nhưng hai khóa. Biểu đồ cấu trúc có thể chỉ ra dữ liệu truyền giữa các mô-đun, cũng phù hợp tn-01-016. Cần xác nhận chữ “ưu điểm” có chỉ DFD hay không.",
+    "kind": "review"
+  },
+  "tn-01-034": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên thay đổi yêu cầu muộn thường tốn kém.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-01-035": {
+    "text": "Gợi ý từ bản rà soát: D. Cùng đề nhưng hai khóa. Biểu đồ cấu trúc có thể chỉ ra dữ liệu truyền giữa các mô-đun, cũng phù hợp tn-01-016. Cần xác nhận chữ “ưu điểm” có chỉ DFD hay không.",
+    "kind": "review"
+  },
+  "tn-02-001": {
+    "text": "Mỗi hợp đồng có một Flat và có thể nhiều Tenant, mỗi Flat có nhiều hợp đồng. Đề chỉ cho chọn một.",
+    "kind": "review"
+  },
+  "tn-02-003": {
+    "text": "Phương thức có thể có tham số, kiểu trả về. Lớp trừu tượng không bắt buộc có phương thức trừu tượng.",
+    "kind": "review"
+  },
+  "tn-02-007": {
+    "text": "Hình không có composition. Nếu sửa đề để hỏi sơ đồ hiện có, B kế thừa A và liên kết B–C nhiều-nhiều.",
+    "kind": "review"
+  },
+  "tn-02-008": {
+    "text": "XOR và Staff trừu tượng đều có thể mô hình hóa tùy giả định phân loại.",
+    "kind": "review"
+  },
+  "tn-02-016": {
+    "text": "Gợi ý từ bản rà soát: B, D. Kế thừa quan hệ và khả năng thay thế đều có cơ sở.",
+    "kind": "review"
+  },
+  "tn-02-018": {
+    "text": "Gợi ý từ bản rà soát: B. Theo ký hiệu DFD, mũi tên là luồng dữ liệu trao đổi với tác nhân ngoài. Hình tròn biểu diễn xử lý. Cần làm rõ chữ “tương tác” vì nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-03-004": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên mô hình phù hợp hơn khi yêu cầu đã rõ và ổn định.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-03-006": {
+    "text": "Hợp đồng có thể có nhiều Tenant, một Flat có thể có nhiều hợp đồng, cùng cặp có thể lặp. Chỉ cho chọn một.",
+    "kind": "review"
+  },
+  "tn-03-017": {
+    "text": "Gợi ý từ bản rà soát: C. Phương án B ghép sai cặp giá trị Agile. Sửa C thành “Cộng tác với khách hàng hơn là đàm phán hợp đồng” trước khi chấm.",
+    "kind": "review"
+  },
+  "tn-03-034": {
+    "text": "Có thể liên kết toàn A2, không cần A1. Liên kết tự thân A cho phép A2 liên kết qua A.",
+    "kind": "review"
+  },
+  "tn-04-009": {
+    "text": "B và F đều ghi 2. Giữ E theo nhóm mệnh đề, sửa phương án trùng.",
+    "kind": "review"
+  },
+  "tn-05-004": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên mô hình phù hợp hơn khi yêu cầu đã rõ và ổn định.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-05-008": {
+    "text": "Gợi ý từ bản rà soát: C. C6-05 tr. 24, A bao gồm B thì A phải gọi B. Không suy ra B chỉ có thể chạy qua A.",
+    "source": {
+      "file": "C6-05.pdf",
+      "pages": [
+        24
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-05-015": {
+    "text": "Gợi ý từ bản rà soát: B. Phương án C ghép sai cặp giá trị Agile. Sửa B thành “Cộng tác với khách hàng hơn là đàm phán hợp đồng” trước khi chấm.",
+    "kind": "review"
+  },
+  "tn-05-018": {
+    "text": "Gợi ý từ bản rà soát: B, C, E. Thiết bị, máy tính và môi trường thực thi đều có thể là node. Tệp nhị phân là artifact. Đổi sang chọn nhiều hoặc sửa lựa chọn A.",
+    "kind": "review"
+  },
+  "tn-05-020": {
+    "text": "Gợi ý từ bản rà soát: B. Theo ký hiệu DFD, mũi tên là luồng dữ liệu trao đổi với tác nhân ngoài. Hình tròn biểu diễn xử lý. Cần làm rõ chữ “tương tác” vì nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-07-006": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-008": {
+    "text": "B dùng “nhiều” và “chậm” không có ngưỡng kiểm chứng. Định lượng trước khi lấy làm ví dụ đặc tả tốt.",
+    "kind": "review"
+  },
+  "tn-07-009": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-012": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-023": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-027": {
+    "text": "Product Owner sắp thứ tự Product Backlog để tối đa hóa giá trị sản phẩm. Developers tự tổ chức công việc trong Sprint và Scrum Master hỗ trợ nhóm áp dụng Scrum.",
+    "source": {
+      "file": "C3-04.pdf"
+    }
+  },
+  "tn-07-036": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-037": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-052": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-054": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-055": {
+    "text": "B mô tả đúng vai trò của thiết kế dù nguồn đánh dấu là phát biểu sai. Chưa thấy một lựa chọn sai rõ ràng.",
+    "kind": "review"
+  },
+  "tn-07-059": {
+    "text": "Thiếu cả bốn sơ đồ trong PDF.",
+    "kind": "review"
+  },
+  "tn-07-068": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-076": {
+    "text": "Sau khi kiểm tra từng mô-đun, kiểm thử tích hợp ghép các mô-đun để phát hiện lỗi ở giao diện và luồng dữ liệu giữa chúng.",
+    "source": {
+      "file": "C9-01.pdf"
+    }
+  },
+  "tn-07-079": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-081": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-085": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-090": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-100": {
+    "text": "Câu phụ thuộc hình nhưng không kèm hình khi làm. PDF quiz 100 câu có đánh dấu đáp án nhưng thiếu hình tương ứng. Nên tạm ẩn đến khi có hình.",
+    "kind": "review"
+  },
+  "tn-07-111": {
+    "text": "Cắt phần “Phản hồi” lẫn trong phương án, chuyển sang giải thích sau khi nộp.",
+    "kind": "review"
+  },
+  "tn-07-161": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên mô hình phù hợp hơn khi yêu cầu đã rõ và ổn định.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-07-165": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên thay đổi yêu cầu muộn thường tốn kém.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-07-175": {
+    "text": "Gợi ý từ bản rà soát: A, B, C, D. PDF quiz 100 câu tr. 90 đánh dấu cả bốn và được trọn điểm. C là mũi tên điều hướng. Nên sửa D thành tên vai trò ở mỗi đầu để phân biệt với tên liên kết.",
+    "kind": "review"
+  },
+  "tn-07-177": {
+    "text": "Hai lựa chọn cuối bị ghép thành “Mô hình bảMô hình xoáy ốc”. Giữ B nhưng phục hồi phương án nhiễu.",
+    "kind": "review"
+  },
+  "tn-07-178": {
+    "text": "Gợi ý từ bản rà soát: B. Theo ký hiệu DFD, mũi tên là luồng dữ liệu trao đổi với tác nhân ngoài. Hình tròn biểu diễn xử lý. Cần làm rõ chữ “tương tác” vì nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-07-191": {
+    "text": "Cắt phần “Phản hồi” lẫn trong phương án, chuyển sang giải thích sau khi nộp.",
+    "kind": "review"
+  },
+  "tn-07-195": {
+    "text": "Cùng đề nhưng hai khóa. Biểu đồ cấu trúc có thể chỉ ra dữ liệu truyền giữa các mô-đun, cũng phù hợp tn-01-016. Cần xác nhận chữ “ưu điểm” có chỉ DFD hay không.",
+    "kind": "review"
+  },
+  "tn-07-196": {
+    "text": "Gợi ý từ bản rà soát: A, B, C. Thiết bị, môi trường thực thi, máy tính là node. Tệp nhị phân là artifact được triển khai lên node. Nguồn có đánh dấu cả D.",
+    "kind": "review"
+  },
+  "tn-08-005": {
+    "text": "Các lựa chọn bị ngắt dòng sai, cần tách lại phần văn bản giữa A và B.",
+    "kind": "review"
+  },
+  "tn-08-006": {
+    "text": "Các lựa chọn bị ngắt dòng sai, cần tách lại phần văn bản giữa A và B.",
+    "kind": "review"
+  },
+  "tn-08-014": {
+    "text": "Gợi ý từ bản rà soát: B. Theo ký hiệu DFD, mũi tên là luồng dữ liệu trao đổi với tác nhân ngoài. Hình tròn biểu diễn xử lý. Cần làm rõ chữ “tương tác” vì nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-08-033": {
+    "text": "Gợi ý từ bản rà soát: A, B, C. Thiết bị, môi trường thực thi, máy tính là node. Tệp nhị phân là artifact được triển khai lên node. Nguồn có đánh dấu cả D.",
+    "kind": "review"
+  },
+  "tn-08-034": {
+    "text": "Gợi ý từ bản rà soát: A, B, G. A chỉ còn một chữ, C đến E bị ghép dòng. Hình thoi rỗng ở A. Đối chiếu bản đủ tn-07-127, B là bộ phận của A, xóa A không bắt buộc xóa B.",
+    "kind": "review"
+  },
+  "tn-08-035": {
+    "text": "Gợi ý từ bản rà soát: A, B, C, D. C là mũi tên điều hướng, có cơ sở để thêm C như câu tn-07-175. Bản sửa tay thiếu dấu xác nhận C, cần phân biệt tên vai trò và tên liên kết ở D.",
+    "kind": "review"
+  },
+  "tn-08-037": {
+    "text": "Gợi ý từ bản rà soát: B. Chỉ hình 2 có 1 phía Restaurant và 1..* phía Kitchen, hình thoi đen ở Restaurant. Hình 1 cho phép một bếp thuộc nhiều nhà hàng.",
+    "kind": "review"
+  },
+  "tn-08-038": {
+    "text": "Gợi ý từ bản rà soát: A, D, E. Bản sửa tay chọn ADE, D đúng vì hai đầu có bội số. B cũng phù hợp nếu hiểu là liên kết cấu trúc ở mức lớp. Làm rõ A và B trước khi chốt.",
+    "kind": "review"
+  },
+  "tn-08-039": {
+    "text": "Gợi ý từ bản rà soát: A. B giới hạn một lớp cha, không đúng với UML tổng quát. A cũng nên sửa thành kế thừa các thành viên được phép kế thừa.",
+    "kind": "review"
+  },
+  "tn-08-040": {
+    "text": "Gợi ý từ bản rà soát: A, C, E. Mỗi hợp đồng gắn một Flat và nhiều Tenant được phép. Flat có nhiều hợp đồng và không có ràng buộc duy nhất theo cặp. Thiếu C.",
+    "kind": "review"
+  },
+  "tn-08-042": {
+    "text": "Gợi ý từ bản rà soát: A, C, D, E, F. F cũng đúng theo nghĩa đối tượng A1 là một A. Phân biệt quan hệ giữa hai lớp và quan hệ thể hiện. Nên thay “tồn tại” bằng “có thể tồn tại”.",
+    "kind": "review"
+  },
+  "tn-08-043": {
+    "text": "Gợi ý từ bản rà soát: D, E. A và B bị ghép. D và E đúng. UML cho phép không ghi kiểu thuộc tính nên C phụ thuộc quy ước môn. Phục hồi tr. 22.",
+    "kind": "review"
+  },
+  "tn-08-044": {
+    "text": "Gợi ý từ bản rà soát: A, B, D, E. A có thể đúng nếu nói từng đối tượng D liên kết với 0..* đối tượng A. Viết lại A. B, D, E có cơ sở.",
+    "kind": "review"
+  },
+  "tn-08-045": {
+    "text": "Gợi ý từ bản rà soát: E. PDF tr. 24 gạch B, đánh dấu E. E bị cắt chỉ còn chữ “con”. Lớp trừu tượng không tạo thể hiện trực tiếp và có thể không có phương thức trừu tượng.",
+    "kind": "review"
+  },
+  "tn-08-046": {
+    "text": "Gợi ý từ bản rà soát: A, C, D, F. Tách lại các dòng theo tr. 25. Composition chặt hơn aggregation. B là phần của A, các phần còn thuộc A bị xóa cùng A. Chỉ truyền tham chiếu làm tham số chưa đủ đảm bảo sở hữu.",
+    "kind": "review"
+  },
+  "tn-08-047": {
+    "text": "Ảnh chỉ có sơ đồ 1. Bản tr. 26 còn sơ đồ 3 dùng Staff trừu tượng và 4 dùng XOR. Cần bổ sung cả bốn hình.",
+    "kind": "review"
+  },
+  "tn-08-048": {
+    "text": "Gợi ý từ bản rà soát: B, C, D. B kế thừa A nên thể hiện của B cũng là thể hiện của A. Liên kết B–C có bội số * ở hai đầu. Bản sửa tay tr. 27 cũng đánh dấu D.",
+    "kind": "review"
+  },
+  "tn-08-049": {
+    "text": "Gợi ý từ bản rà soát: A, B, D, F. A bị cắt và B, C dính nhau. E có đúng hai đối tượng thuộc B trừu tượng, có thể một A và một C. Nhiều C có thể cùng trỏ tới D. Cần làm rõ E trong phương án về liên kết gián tiếp.",
+    "kind": "review"
+  },
+  "tn-08-051": {
+    "text": "Hai liên kết với X và một với Y. BE còn tùy việc cùng một đối tượng X có thể đảm nhiệm cả hai liên kết hay không.",
+    "kind": "review"
+  },
+  "tn-08-056": {
+    "text": "Hai liên kết với X và một với Y. BE còn tùy việc cùng một đối tượng X có thể đảm nhiệm cả hai liên kết hay không.",
+    "kind": "review"
+  },
+  "tn-08-058": {
+    "text": "Gợi ý từ bản rà soát: A, B, C, D, H. Các vai trò bên ngoài tương tác với hệ thống, có thể có kế thừa. F và I phụ thuộc cách hiểu nên cần làm rõ.",
+    "kind": "review"
+  },
+  "tn-08-064": {
+    "text": "Nếu tách hai vai trò, một S kế thừa từ D và một R có thể được thay bằng R, S hoặc T. Cần quy ước có được kiêm vai.",
+    "kind": "review"
+  },
+  "tn-08-068": {
+    "text": "B kế thừa liên kết X và có Y trực tiếp. Đọc theo hai vai trò X ∧ Y, khớp đề LMS tn-09-256.",
+    "kind": "review"
+  },
+  "tn-08-073": {
+    "text": "Mục tiêu nghiệp vụ rõ nhất là hủy, tìm và đặt sách. Tùy phạm vi có thể tách đăng nhập hoặc thanh toán.",
+    "kind": "review"
+  },
+  "tn-08-075": {
+    "text": "K có liên kết U trực tiếp và liên kết thừa kế. Cần quy ước một đối tượng U có thể đóng cả hai vai trò không.",
+    "kind": "review"
+  },
+  "tn-08-078": {
+    "text": "Gợi ý từ bản rà soát: C, H. J có T và U. U cũng là T nên có thể có T ∧ U hoặc U ∧ U. E gộp hai trường hợp, cần quy ước chọn tổ hợp.",
+    "kind": "review"
+  },
+  "tn-09-015": {
+    "text": "Thêm tính năng thường cần thêm công sức hoặc kéo dài lịch. Khi chi phí và thời gian có giới hạn, nhóm phải chọn phạm vi đem lại giá trị cao nhất trong giới hạn đó.",
+    "source": {
+      "file": "C1-04.pdf"
+    }
+  },
+  "tn-09-017": {
+    "text": "Thêm tính năng thường cần thêm công sức hoặc kéo dài lịch. Khi chi phí và thời gian có giới hạn, nhóm phải chọn phạm vi đem lại giá trị cao nhất trong giới hạn đó.",
+    "source": {
+      "file": "C1-04.pdf"
+    }
+  },
+  "tn-09-038": {
+    "text": "Xóa câu hỏi pha thứ 3 bị nối nhầm sau câu hỏi viết tắt SDLC.",
+    "kind": "review"
+  },
+  "tn-09-057": {
+    "text": "Gợi ý từ bản rà soát: D. C2-02 tr. 12 ghi bước 4 là phát triển, bước 5 mới là kiểm thử. LMS chấm C.",
+    "source": {
+      "file": "C2-02.pdf",
+      "pages": [
+        12
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-09-067": {
+    "text": "B liệt kê ràng buộc môi trường chạy, cả bốn phương án đều không mô tả chức năng cụ thể.",
+    "kind": "review"
+  },
+  "tn-09-086": {
+    "text": "Scrum không quy định vai trò Tester riêng. Đề hỏi Agile nói chung nên không thể suy ra không có người kiểm thử.",
+    "kind": "review"
+  },
+  "tn-09-087": {
+    "text": "Front-end thường có lợi khi phát triển lặp và nhận phản hồi. Chưa có bối cảnh để loại riêng C.",
+    "kind": "review"
+  },
+  "tn-09-099": {
+    "text": "Các pha được tổ chức theo trật tự từ yêu cầu đến triển khai và bảo trì. Kết quả của pha trước làm đầu vào cho pha sau, nên mô hình phù hợp hơn khi yêu cầu đã rõ và ổn định.",
+    "source": {
+      "file": "C2-03.pdf"
+    }
+  },
+  "tn-09-180": {
+    "text": "Cần thêm giá trị email sau git config user.email để đặt email. Lệnh đứng riêng chỉ đọc cấu hình.",
+    "kind": "review"
+  },
+  "tn-09-185": {
+    "text": "Gợi ý từ bản rà soát: D. PDF LMS tr. 96 chỉ chọn D. Sửa dấu gạch thành git --version và đổi sang chọn một. gitVersion không phải lệnh Git.",
+    "kind": "review"
+  },
+  "tn-09-211": {
+    "text": "Gợi ý từ bản rà soát: B. Theo ký hiệu DFD, mũi tên là luồng dữ liệu trao đổi với tác nhân ngoài. Hình tròn biểu diễn xử lý. Cần làm rõ chữ “tương tác” vì nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-09-220": {
+    "text": "Sửa C thành X ∧ Y và khôi phục ký hiệu logic các lựa chọn còn lại theo PDF.",
+    "kind": "review"
+  },
+  "tn-09-233": {
+    "text": "Gợi ý từ bản rà soát: B. Chỉ B nối riêng mẹ với pha chế và cả mẹ lẫn con với nấu ăn, mũi tên include đúng chiều. LMS chọn C nhưng C không chỉ rõ mẹ pha chế.",
+    "kind": "review"
+  },
+  "tn-09-234": {
+    "text": "Gợi ý từ bản rà soát: A, C. Hai ảnh A và C giống nhau, cùng mô tả phỏng vấn luôn bao gồm chấm điểm.",
+    "kind": "review"
+  },
+  "tn-09-241": {
+    "text": "Gợi ý từ bản rà soát: C. Mũi tên là dữ liệu trao đổi trong DFD, hình tròn là xử lý. Nguồn chọn hình tròn, cần xác định đúng ý hỏi.",
+    "kind": "review"
+  },
+  "tn-09-248": {
+    "text": "Gợi ý từ bản rà soát: B. C6-05 tr. 24, A bao gồm B thì A phải gọi B. Nguồn đảo chiều điều kiện bắt buộc.",
+    "source": {
+      "file": "C6-05.pdf",
+      "pages": [
+        24
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-09-250": {
+    "text": "Gợi ý từ bản rà soát: A. Đảo thứ tự hình so với tn-09-233. Chỉ A nối riêng mẹ với pha chế và cả hai với nấu ăn. LMS chọn C.",
+    "kind": "review"
+  },
+  "tn-09-255": {
+    "text": "Sửa A thành X ∧ Y. B là X, C là X ∨ (Y ∧ Y), D là Y theo PDF.",
+    "kind": "review"
+  },
+  "tn-09-256": {
+    "text": "Gợi ý từ bản rà soát: D. PDF LMS tr. 140 chỉ chọn D là X ∧ Y. Đổi sang chọn một. Khôi phục A là X, B là X ∨ Y và C là Y.",
+    "kind": "review"
+  },
+  "tn-09-295": {
+    "text": "Sửa lỗi chữ “Bản phối máu” thành “Bản phối màu”.",
+    "kind": "review"
+  },
+  "tn-09-323": {
+    "text": "Gợi ý từ bản rà soát: A. Lập trình khai báo nêu kết quả mong muốn. B mô tả lập trình mệnh lệnh theo từng bước. LMS chấm B.",
+    "kind": "review"
+  },
+  "tn-09-352": {
+    "text": "Gợi ý từ bản rà soát: A. Lập trình khai báo nêu kết quả mong muốn. B mô tả lập trình mệnh lệnh theo từng bước. LMS chấm B.",
+    "kind": "review"
+  },
+  "tn-09-377": {
+    "text": "Kết quả đúng vì 0,3 × 4 + 0,7 × 8 = 6,8 và cả hai điểm ≥ 3. Bỏ ký tự w thừa.",
+    "kind": "review"
+  },
+  "tn-09-389": {
+    "text": "Gợi ý từ bản rà soát: A, B, C, D. PDF LMS tr. 222 xác nhận cả bốn. A rớt vì Lý 50, B trung bình 75, C Lý 66, D cả hai 86 nên đạt. Xóa ký tự thừa ở A và D.",
+    "kind": "review"
+  },
+  "tn-09-391": {
+    "text": "A bị cắt ở “mâu thuẫn với tín.”. Khôi phục đầy đủ trước khi chấm.",
+    "kind": "review"
+  },
+  "tn-09-397": {
+    "text": "Gợi ý từ bản rà soát: A, B, C, D. C9-08 tr. 5–6 liệt kê cả tu sửa, thích hợp, cải tiến và phòng ngừa. LMS chỉ chấm AB, trái với slide và các câu liền sau.",
+    "source": {
+      "file": "C9-08.pdf",
+      "pages": [
+        5
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-09-398": {
+    "text": "Nguồn chọn ABD nhưng thay đổi theo yêu cầu mới ở C có thể nằm trong bảo trì cải tiến như câu kế tiếp. Làm rõ phạm vi.",
+    "kind": "review"
+  },
+  "tn-09-405": {
+    "text": "LMS chọn ABD. C cũng có cơ sở khi dùng nhánh độc lập, còn tăng kỹ năng ở A không tự động có được nhờ quản lý mã nguồn.",
+    "kind": "review"
+  },
+  "tn-09-407": {
+    "text": "LMS chọn cả bốn. Không nên hiểu C là bảo đảm phiên bản không có lỗi cấu trúc. Cần diễn đạt lại.",
+    "kind": "review"
+  },
+  "tn-09-417": {
+    "text": "Gợi ý từ bản rà soát: A, B, C. Ghi nhật ký thực thi thường thuộc khi chạy kiểm thử. LMS chọn cả D. Cần làm rõ có phải chuẩn bị biểu mẫu nhật ký không.",
+    "kind": "review"
+  },
+  "tn-09-482": {
+    "text": "Gợi ý từ bản rà soát: B. Hộp trắng cần hiểu thuật toán và mã nguồn, phù hợp nhất là lập trình viên. C9-02 tr. 5. LMS chọn khách hàng như câu kiểm thử chấp nhận liền trước.",
+    "source": {
+      "file": "C9-02.pdf",
+      "pages": [
+        5
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-09-485": {
+    "text": "Sau khi kiểm tra từng mô-đun, kiểm thử tích hợp ghép các mô-đun để phát hiện lỗi ở giao diện và luồng dữ liệu giữa chúng.",
+    "source": {
+      "file": "C9-01.pdf"
+    }
+  },
+  "tn-10-001": {
+    "text": "Gợi ý từ bản rà soát: A. Quản lý phiên bản là nhiệm vụ trực tiếp của SCM. B quá rộng, có thể là mô tả tổng quát theo tài liệu môn.",
+    "kind": "review"
+  },
+  "tn-10-002": {
+    "text": "Gợi ý từ bản rà soát: A. Mũi tên là dữ liệu trao đổi trong DFD, hình tròn là xử lý. Nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-10-037": {
+    "text": "Gợi ý từ bản rà soát: B. Mũi tên là dữ liệu trao đổi trong DFD, hình tròn là xử lý. Nguồn chọn hình tròn.",
+    "kind": "review"
+  },
+  "tn-10-041": {
+    "text": "Gợi ý từ bản rà soát: C. Mũi tên là dữ liệu trao đổi trong DFD, hình tròn là xử lý. Nguồn chọn hình tròn, cần xác định đúng ý hỏi.",
+    "kind": "review"
+  },
+  "tn-10-053": {
+    "text": "Gợi ý từ bản rà soát: D. Quản lý phiên bản là nhiệm vụ trực tiếp của SCM. B quá rộng, cùng nội dung tn-10-001.",
+    "kind": "review"
+  },
+  "tn-11-060": {
+    "text": "Gợi ý từ bản rà soát: A/E. Có thể tách giám sát vận hành hoặc dự án phiên bản mới khỏi bảo trì, tùy phạm vi.",
+    "kind": "review"
+  },
+  "tn-11-095": {
+    "text": "Đầu đề bị mất và thuật ngữ chuẩn của dấu hiệu một lớp thay đổi vì nhiều lý do là Divergent Change. Sửa “Different Change”.",
+    "kind": "review"
+  },
+  "tn-11-096": {
+    "text": "Đầu đề mất giới hạn số môn. Khôi phục 1–7 như tn-11-091 để có 3 lớp số môn và 2 lớp GPA.",
+    "kind": "review"
+  },
+  "tn-11-112": {
+    "text": "Nếu else có lệnh thì bao phủ lệnh đã đi qua đó. Lỗi có thể do dữ liệu thử hoặc cách kiểm tra kết quả. Thiếu lựa chọn chính xác.",
+    "kind": "review"
+  },
+  "tn-11-125": {
+    "text": "Include nếu mỗi lần đăng ký đều chạy đăng nhập. Nếu đã có phiên đăng nhập thì đây chỉ là tiền điều kiện.",
+    "kind": "review"
+  },
+  "tn-11-167": {
+    "text": "Cần hai tác nhân con của Khách hàng chung. Các phương án không có cách này.",
+    "kind": "review"
+  },
+  "tn-11-175": {
+    "text": "Phương án D chỉ còn chữ “trả”. Chuyển đoạn về chất lượng dựa trên giá trị và số tiền sẵn sàng chi từ C sang D.",
+    "kind": "review"
+  },
+  "tn-11-192": {
+    "text": "Chưa đạt bao phủ lệnh, nhánh hay đường dẫn vì thiếu return false và các nhánh sai. Sửa lý do B, số lượng một ca không tự nó chứng minh thiếu bao phủ.",
+    "kind": "review"
+  },
+  "tn-12-005": {
+    "text": "Mô hình xoắn ốc có bước đánh giá của khách hàng. Bốn lựa chọn thiếu bước này, kiểm thử không đồng nghĩa thu phản hồi.",
+    "kind": "review"
+  },
+  "tn-12-014": {
+    "text": "Các vòng lặp ngắn đưa phần mềm hoạt động đến người dùng sớm để thu phản hồi. Nhóm dùng phản hồi đó để điều chỉnh ưu tiên của vòng lặp tiếp theo.",
+    "source": {
+      "file": "C3-02.pdf"
+    }
+  },
+  "tn-12-045": {
+    "text": "Gợi ý từ bản rà soát: D. C là yêu cầu hiệu năng. D có hành vi đăng nhập kèm ràng buộc bảo mật. Nên sửa thành chức năng cho phép đăng nhập trước khi chấm.",
+    "kind": "review"
+  },
+  "tn-12-052": {
+    "text": "Gợi ý từ bản rà soát: C. Chỉ 2 và 6 là hệ quả của kế thừa. Không bắt buộc B phải cụ thể. Bản Anh của ý 6 còn sai chiều.",
+    "kind": "review"
+  },
+  "tn-12-053": {
+    "text": "Z chuyên biệt hóa W, cả hai liên kết với C. Kết luận cần hai vai trò phụ thuộc quy ước có được dùng chung tác nhân.",
+    "kind": "review"
+  },
+  "tn-12-054": {
+    "text": "C kế thừa B nên có thể thực hiện Y. Không suy ra C được thực hiện X chỉ vì Y chuyên biệt hóa X. Không có tổ hợp rõ ràng chỉ chứa ý 3.",
+    "kind": "review"
+  },
+  "tn-16-002": {
+    "text": "Ý 2, 3 được tách thêm thành ý 5, 6 nhưng tổ hợp đáp án chưa cập nhật. Cần đối chiếu tn-04-009.",
+    "kind": "review"
+  },
+  "tn-16-006": {
+    "text": "C kế thừa B nên có thể thực hiện Y. Không suy ra C được thực hiện X chỉ vì Y chuyên biệt hóa X. Không có tổ hợp rõ ràng chỉ chứa ý 3.",
+    "kind": "review"
+  },
+  "tn-16-012": {
+    "text": "Gợi ý từ bản rà soát: A. 2 và 6 mô tả kế thừa. “B không nên là trừu tượng” là khuyến nghị phụ thuộc tình huống, không phải hệ quả UML.",
+    "kind": "review"
+  },
+  "tn-16-026": {
+    "text": "Z chuyên biệt hóa W, cả hai liên kết với C. Kết luận cần hai vai trò phụ thuộc quy ước có được dùng chung tác nhân.",
+    "kind": "review"
+  },
+  "tn-16-030": {
+    "text": "Các vòng lặp ngắn đưa phần mềm hoạt động đến người dùng sớm để thu phản hồi. Nhóm dùng phản hồi đó để điều chỉnh ưu tiên của vòng lặp tiếp theo.",
+    "source": {
+      "file": "C3-02.pdf"
+    }
+  },
+  "tn-16-035": {
+    "text": "Gợi ý từ bản rà soát: A. Catalog chứa CatalogItem, không có quan hệ là một. PhoneOrder và MailOrder chuyên biệt hóa Order, OrderItem là phần của Order. Chọn tổ hợp A.",
+    "kind": "review"
+  },
+  "tn-16-043": {
+    "text": "Gợi ý từ bản rà soát: B. C9-04 tr. 6 bước 4 xác định test case. Đó là B tại đây, tương ứng D của tn-09-410. D tại đây là thực thi.",
+    "source": {
+      "file": "C9-04.pdf",
+      "pages": [
+        6
+      ]
+    },
+    "kind": "review"
+  },
+  "tn-16-044": {
+    "text": "Các dòng bị trộn. Khôi phục D thành mã nguồn được xem xét bởi một người hoặc nhóm khác thay vì chính tác giả. Tách phần cuối B và C.",
+    "kind": "review"
+  },
+  "tn-16-051": {
+    "text": "Con người thực hiện công việc, quy trình tổ chức các hoạt động và công cụ hỗ trợ thực hiện. Ba yếu tố này phối hợp để tạo và duy trì sản phẩm phần mềm.",
+    "source": {
+      "file": "C1-02.pdf"
+    }
+  }
+}

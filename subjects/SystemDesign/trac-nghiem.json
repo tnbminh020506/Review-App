@@ -946,7 +946,8 @@
         "number": "22"
       },
       "answerStatus": "unavailable",
-      "correctAnswers": null
+      "correctAnswers": null,
+      "note": "Ánh xạ liên kết 1-1 hai chiều bằng khóa ngoại ở cả hai bảng dễ gây dư thừa dữ liệu và bất toàn khi cập nhật (nếu tách 2 bảng cần JOIN cũng có thể ảnh hưởng hiệu năng)."
     },
     {
       "id": "tn-03-cu-i-k-20211-23",
@@ -981,7 +982,8 @@
         "number": "23"
       },
       "answerStatus": "unavailable",
-      "correctAnswers": null
+      "correctAnswers": null,
+      "note": "Extend bổ sung bước tùy chọn vào ca sử dụng cơ sở; Generalization tạo ca sử dụng con kế thừa và bổ sung/chuyên biệt hóa các bước từ ca sử dụng cha."
     },
     {
       "id": "tn-03-cu-i-k-20211-24",
@@ -1180,7 +1182,8 @@
         "number": "28"
       },
       "answerStatus": "unavailable",
-      "correctAnswers": null
+      "correctAnswers": null,
+      "note": "Theo UML, chỉ tên thuộc tính là bắt buộc nên \"username\" hợp lệ (#balance Double thiếu dấu \":\", initialBalance: 0.0 dùng \":\" thay vì \"=\"; phương án C trong ngân hàng gốc là \"*pointer\" nhưng bản PDF mất dấu \"*\")."
     },
     {
       "id": "tn-03-cu-i-k-20211-29",
@@ -1391,7 +1394,8 @@
         "number": "34"
       },
       "answerStatus": "unavailable",
-      "correctAnswers": null
+      "correctAnswers": null,
+      "note": "Theo giáo trình môn học (SDLC 4 pha: Lập kế hoạch, Phân tích hệ thống, Thiết kế hệ thống, Cài đặt), biểu đồ và đặc tả ca sử dụng là kết quả của pha Phân tích hệ thống."
     },
     {
       "id": "tn-03-cu-i-k-20211-35",
@@ -18765,7 +18769,7 @@
           "alt": "Trích đề gốc, trang 1"
         }
       ],
-      "note": "Hình giữ thứ tự và ký hiệu phương án của đề gốc.",
+      "note": "Lưu ý: trong UML tổng quát hóa là quan hệ giữa các lớp; với đề gốc (phương án B và D in trùng nhau là 1..*), mỗi thể hiện A là một B nên chọn A (1).",
       "answerStatus": "unavailable",
       "correctAnswers": null
     },
@@ -21084,7 +21088,8 @@
         "number": "11"
       },
       "answerStatus": "unavailable",
-      "correctAnswers": null
+      "correctAnswers": null,
+      "note": "Hỏi thành phần được ưu tiên giữ lại cuối cùng (mức ưu tiên thấp nhất khi giản lược mô hình lĩnh vực) -> Phương thức tạo và hủy đối tượng, khớp đáp án nguồn của tn-17-thi-th-20241-12 (ngược với tn-19-t-ng-n-1-3 hỏi ưu tiên cao nhất)."
     },
     {
       "id": "tn-20-t-ng-n-2-12",

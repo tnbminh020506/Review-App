@@ -1,0 +1,291 @@
+{
+  "tn-03-cu-i-k-20211-1": {
+    "text": "Trong hợp thành, một bộ phận thuộc tối đa một tổng thể tại một thời điểm. Khi tổng thể bị hủy, các bộ phận vẫn thuộc nó cũng bị hủy. Hình thoi đặc đặt ở đầu tổng thể.",
+    "source": {
+      "file": "Ch03-MoHinhHoaCauTruc.pptx",
+      "section": "Slide 31"
+    }
+  },
+  "tn-03-cu-i-k-20211-11": {
+    "text": "Nếu hiểu thác nước tuần tự nghiêm ngặt. Dự án cho phép mở lại yêu cầu qua kiểm soát thay đổi có thể chọn C.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-18": {
+    "text": "Include biểu diễn một hành vi được thực hiện bắt buộc trong ca sử dụng gọi nó. Mũi tên nét đứt đi từ ca bao gồm đến ca được bao gồm.",
+    "source": {
+      "file": "Ch02-MoHinhHoaChucNang.pptx",
+      "section": "Slide 25"
+    }
+  },
+  "tn-03-cu-i-k-20211-22": {
+    "text": "Gợi ý từ bản rà soát: A/C. Lưu liên kết cả hai phía có thể dư thừa, tách bảng phải JOIN có thể ảnh hưởng hiệu năng. Thiếu cách ánh xạ.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-23": {
+    "text": "Extend thêm hành vi có điều kiện, generalization có thể chuyên biệt hóa bằng cách thêm bước. Nếu chỉ hỏi mở rộng tại điểm mở rộng thì B.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-24": {
+    "text": "Hình C biểu diễn tham chiếu đơn hướng đến một Class2. Mã không đủ khẳng định kết tập hay bắt buộc khác null.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-28": {
+    "text": "Gợi ý từ bản rà soát: A/C. username và pointer đều có thể là tên thuộc tính khi ẩn kiểu. Không có lựa chọn duy nhất.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-31": {
+    "text": "Ảnh mờ, thiếu câu và phương án.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-34": {
+    "text": "Gợi ý từ bản rà soát: C/D. Nếu phân tách bước xác định yêu cầu thì C, nếu hỏi pha SDLC chứa mô hình hóa chức năng thì D.",
+    "kind": "review"
+  },
+  "tn-03-cu-i-k-20211-35": {
+    "text": "Có thể không có liên kết trực tiếp với tác nhân, đặc biệt với ca sử dụng phụ. B cũng diễn đạt trường hợp 0.",
+    "kind": "review"
+  },
+  "tn-05-ch-n-19": {
+    "text": "Ch06 slide 43 mô tả hỗn hợp đối tượng. Khách cá nhân và công ty dùng hai nhóm thuộc tính khác nhau.",
+    "kind": "review"
+  },
+  "tn-05-ch-n-21": {
+    "text": "Thống nhất chức năng là mức gắn kết cao, khi các thao tác của phương thức cùng phục vụ một nhiệm vụ. Slide phân biệt với thống nhất tuần tự, khi kết quả công việc trước được dùng cho công việc tiếp theo.",
+    "source": {
+      "file": "Ch06-ThietKeLop.pptx",
+      "section": "Slide 36"
+    }
+  },
+  "tn-05-l-20": {
+    "text": "Thống nhất chức năng là mức gắn kết cao, khi các thao tác của phương thức cùng phục vụ một nhiệm vụ. Slide phân biệt với thống nhất tuần tự, khi kết quả công việc trước được dùng cho công việc tiếp theo.",
+    "source": {
+      "file": "Ch06-ThietKeLop.pptx",
+      "section": "Slide 36"
+    }
+  },
+  "tn-05-l-21": {
+    "text": "Ch06 slide 43 mô tả hỗn hợp đối tượng. Khách cá nhân và công ty dùng hai nhóm thuộc tính khác nhau.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-1-39034b": {
+    "text": "Hình 3 chỉ rõ danh sách có kiểu List<SinhVien>.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-1-3ebee7": {
+    "text": "B nhận lời gọi nên B cần cung cấp methodX, như Hình 3.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-1-4f5c46": {
+    "text": "Theo quy ước mũi tên từ U sang tác nhân biểu diễn vai trò thụ động. Không đủ để suy ra chiều dữ liệu.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-1-9e7625": {
+    "text": "Ảnh mất nhãn trên mũi tên. Nếu là include thì C, nếu là extend thì B. Cần khôi phục ảnh.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-1-c58905": {
+    "text": "Phân nhóm theo chức năng hoặc trách nhiệm của tầng, gần nhất trong các lựa chọn.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-2-3ebee7": {
+    "text": "B nhận lời gọi nên B cần cung cấp methodX, như Hình 3.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-2-4d00b1": {
+    "text": "Cùng ý với câu kiến trúc phân tầng ở lượt 1, đảo thứ tự lựa chọn.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-2-7e72bc": {
+    "text": "Mũi tên extend từ A đến B. A bổ sung hành vi tùy điều kiện cho B.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-2-8680b3": {
+    "text": "Mũi tên U sang A theo quy ước vai trò thụ động. Các lựa chọn đã đổi thứ tự.",
+    "kind": "review"
+  },
+  "tn-06-kip-3-l-t-2-f14e28": {
+    "text": "Hình 3 chỉ rõ danh sách có kiểu List<SinhVien>.",
+    "kind": "review"
+  },
+  "tn-07-cu-i-k-20232-12": {
+    "text": "Gợi ý từ bản rà soát: B/C. Cả hình thoi trắng và đen phía B đều cho biết A là bộ phận của B. Bổ sung điều kiện sở hữu để chọn một.",
+    "kind": "review"
+  },
+  "tn-07-cu-i-k-20232-6": {
+    "text": "Extend bổ sung hành vi tại một điểm mở rộng khi điều kiện tương ứng được thỏa. Mũi tên nét đứt đi từ ca mở rộng về ca cơ sở.",
+    "source": {
+      "file": "Ch02-MoHinhHoaChucNang.pptx",
+      "section": "Slide 25"
+    }
+  },
+  "tn-09-kip-3-6": {
+    "text": "Gợi ý từ bản rà soát: B. PDF cuối kỳ 20242 tr. 4 ghi duy nhất b, nút tròn. Đổi sang chọn một. Ch02 slide 35 yêu cầu động từ + danh từ. “Sản Phẩm” thiếu động từ.",
+    "kind": "review"
+  },
+  "tn-09-kip-4-19": {
+    "text": "Adapter chuyển lời gọi theo giao diện mà phía khách đang dùng sang giao diện lớp có sẵn. Nhờ lớp chuyển, phần thuật toán trong lớp cũ được tái sử dụng mà không cần sửa nó.",
+    "source": {
+      "file": "Ch07-MauThietKe.pptx",
+      "section": "Slide 40"
+    }
+  },
+  "tn-09-kip-5-8": {
+    "text": "PDF cuối kỳ 20242 tr. 41 xác nhận BC nhưng thiếu hình X, Y, Z cả trong đề lẫn ứng dụng.",
+    "kind": "review"
+  },
+  "tn-10-cu-i-k-20251-2": {
+    "text": "Thời gian phải nhỏ hơn 4. Chỉ f5 có giá trị 5.",
+    "kind": "review"
+  },
+  "tn-12-m-1-34": {
+    "text": "D có thể mô tả phụ thuộc sử dụng. Association biểu diễn liên kết cấu trúc giữa các thể hiện. Viết lại lựa chọn.",
+    "kind": "review"
+  },
+  "tn-12-m-2-38": {
+    "text": "Gợi ý từ bản rà soát: E, F. Hình ghi primary 0..4, alternate 0..2. Professor có thể có nhiều CourseOffering. F cũng không suy ra được. Cần làm rõ E hỏi khoảng cho phép hay bội số chính xác.",
+    "kind": "review"
+  },
+  "tn-12-m-3-21": {
+    "text": "Comment và Generalization không cần tên. Dependency có thể có tên nhưng tên không bắt buộc. Nếu chỉ xét quan hệ thừa kế NamedElement trong hình thì cần phân biệt “không cần” với “không thể”.",
+    "kind": "review"
+  },
+  "tn-12-m-3-23": {
+    "text": "C chỉ là ví dụ. Lớp cha trong generalization có thể là lớp cụ thể. Nên bỏ từ “trừu tượng”.",
+    "kind": "review"
+  },
+  "tn-12-m-3-4": {
+    "text": "self chỉ chính đối tượng, không phải đối tượng của lớp bên kia. Không có quy tắc UML chung cấm riêng global giữa hai subsystem.",
+    "kind": "review"
+  },
+  "tn-12-m-3-5": {
+    "text": "Gợi ý từ bản rà soát: A/F. Hai phương án phủ định gần như trùng nhau. B nói về lớp, thiếu phương án chuyên biệt hóa tác nhân hoặc ca sử dụng.",
+    "kind": "review"
+  },
+  "tn-12-m-4-1": {
+    "text": "Gợi ý từ bản rà soát: A. Hình không có thuộc tính hạng thương gia. B, C, D, E có cơ sở từ hai lớp con và bội số *, 0..1. F và G làm câu hỏi phủ định không còn duy nhất.",
+    "kind": "review"
+  },
+  "tn-12-m-4-14": {
+    "text": "MVC phân chia trách nhiệm giao diện. Không đủ thông tin để bắt buộc kiến trúc phân tầng. B gần ý đề nhất trong bốn lựa chọn.",
+    "kind": "review"
+  },
+  "tn-12-m-4-34": {
+    "text": "Gợi ý từ bản rà soát: B. Mỗi Question có đúng 1 Instructor ở vai trò author. Answer gắn 1 TestAssessment, mỗi bài làm có 1 Student. D trái hai bội số 1 này.",
+    "kind": "review"
+  },
+  "tn-12-m-4-39": {
+    "text": "Theo quy ước phân tích biên, điều khiển, thực thể giới hạn thông điệp đi từ thực thể tới thực thể. Cần xác nhận quy ước môn.",
+    "kind": "review"
+  },
+  "tn-15-thi-th-20221-15": {
+    "text": "Biểu thức trong dấu ngoặc vuông là điều kiện bảo vệ. Thông điệp chỉ được gửi khi biểu thức đúng. Tên thông điệp mô tả dịch vụ được gọi, còn tham số nằm trong ngoặc tròn.",
+    "source": {
+      "file": "Ch04-MoHinhHoaHanhVi.pptx",
+      "section": "Slide 19"
+    }
+  },
+  "tn-15-thi-th-20221-17": {
+    "text": "Với lời gọi đồng bộ lồng nhau M2 xong trước M1, sau đó M3. A chỉ đúng cho thứ tự gửi.",
+    "kind": "review"
+  },
+  "tn-16-thi-th-20232-2": {
+    "text": "Thẩm mỹ không phải nhóm độc lập theo FURPS tại Ch01 slide 59.",
+    "kind": "review"
+  },
+  "tn-16-thi-th-20232-3": {
+    "text": "Dấu tròn đặc ở đầu gửi biểu diễn thông điệp có nguồn không xác định.",
+    "kind": "review"
+  },
+  "tn-16-thi-th-20232-4": {
+    "text": "Mũi tên từ nút khởi đầu đi vào B.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-10": {
+    "text": "Tổng quát hóa nối các lớp, không biểu diễn số đối tượng được kế thừa. B và D còn trùng nhau.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-11": {
+    "text": "Dấu cộng trước x biểu diễn public.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-12": {
+    "text": "Gợi ý từ bản rà soát: C. Khi giản lược mô hình lĩnh vực, ưu tiên tên thuộc tính nghiệp vụ. Hàm tạo và hủy là chi tiết cài đặt. Đối chiếu hai câu tổng ôn cùng chủ đề.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-13": {
+    "text": "Hình thoi rỗng ở đầu B thể hiện kết tập dùng chung.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-15": {
+    "text": "service1 phải gửi tới a:A, service2 tới b:B.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-16": {
+    "text": "Yêu cầu từ người dùng nét liền và phản hồi của hệ thống nét đứt.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-4": {
+    "text": "Do A luôn bao gồm Do B, chiều include từ A tới B.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-5": {
+    "text": "Gợi ý từ bản rà soát: A. Ch02 slide 24 ghi quan hệ tương tác kết nối tác nhân và ca sử dụng. Đối chiếu câu thi thử 20221 về cùng quan hệ.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-7": {
+    "text": "Đường sống biểu diễn thời gian tồn tại của đối tượng.",
+    "kind": "review"
+  },
+  "tn-17-thi-th-20241-9": {
+    "text": "Khi ẩn ngăn thuộc tính và phương thức, vẫn giữ tên lớp.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-11": {
+    "text": "Gợi ý từ bản rà soát: B, D. Nêu chi tiết nút và vị trí nên D phù hợp. Nếu chỉ mô tả giao diện nhìn từ bên ngoài thì B cũng có cơ sở. Đề hỏi số nhiều nhưng chỉ cho chọn một.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-2": {
+    "text": "Hình elip biểu diễn ca sử dụng.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-3": {
+    "text": "Include từ Do A đến Do B.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-6": {
+    "text": "Đầu đơn hàng có hình thoi đen và bội số 1. Đầu mục hàng là 0..*, nên nếu bắt buộc có ít nhất một mục thì cần sửa thành 1..*.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-7": {
+    "text": "Cá nhân và Tổ chức chuyên biệt hóa Khách hàng.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-8": {
+    "text": "A dùng ký hiệu chân quạ của mô hình dữ liệu, các hình còn lại là ký hiệu UML.",
+    "kind": "review"
+  },
+  "tn-18-thi-th-kip-3-9": {
+    "text": "Hình thoi ở B, đầu tổng thể.",
+    "kind": "review"
+  },
+  "tn-20-t-ng-n-2-11": {
+    "text": "Gợi ý từ bản rà soát: B. Ưu tiên thuộc tính nghiệp vụ khi lược bỏ chi tiết triển khai.",
+    "kind": "review"
+  },
+  "tn-20-t-ng-n-2-4": {
+    "text": "Gọi món là dịch vụ hệ thống cung cấp.",
+    "kind": "review"
+  },
+  "tn-20-t-ng-n-2-7": {
+    "text": "Extend đi từ B đến ca sử dụng cơ sở A.",
+    "kind": "review"
+  },
+  "tn-20-t-ng-n-2-8": {
+    "text": "Không chỉ rõ phương tiện hay xử lý nội bộ, phù hợp mô tả thiết yếu và hộp đen.",
+    "kind": "review"
+  },
+  "tn-20-t-ng-n-2-9": {
+    "text": "Hình thoi đen ở đơn hàng, một đơn hàng có 0..* mục. Kiểm tra bản đủ lựa chọn trước khi nhập.",
+    "kind": "review"
+  }
+}

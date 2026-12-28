@@ -1,6 +1,6 @@
 {
   "subjectId": "SystemDesign",
-  "version": "cuoi-ky-1",
+  "version": "cuoi-ky-2",
   "label": "Đáp án trong nguồn và đáp án tham khảo",
   "answers": {
     "tn-05-l-1": [
@@ -1431,53 +1431,149 @@
     ],
     "tn-18-thi-th-kip-3-20": [
       "B"
+    ],
+    "tn-03-cu-i-k-20211-11": [
+      "B"
+    ],
+    "tn-03-cu-i-k-20211-22": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-23": [
+      "B",
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-24": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-28": [
+      "A"
+    ],
+    "tn-03-cu-i-k-20211-34": [
+      "D"
+    ],
+    "tn-03-cu-i-k-20211-35": [
+      "D"
+    ],
+    "tn-05-l-21": [
+      "D"
+    ],
+    "tn-05-ch-n-19": [
+      "D"
+    ],
+    "tn-06-kip-3-l-t-1-c58905": [
+      "A"
+    ],
+    "tn-06-kip-3-l-t-1-4f5c46": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-39034b": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-1-3ebee7": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-3ebee7": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-f14e28": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-7e72bc": [
+      "B"
+    ],
+    "tn-06-kip-3-l-t-2-4d00b1": [
+      "C"
+    ],
+    "tn-06-kip-3-l-t-2-8680b3": [
+      "D"
+    ],
+    "tn-10-cu-i-k-20251-2": [
+      "C"
+    ],
+    "tn-12-m-3-21": [
+      "B",
+      "D",
+      "E"
+    ],
+    "tn-12-m-4-39": [
+      "C"
+    ],
+    "tn-15-thi-th-20221-17": [
+      "D"
+    ],
+    "tn-16-thi-th-20232-2": [
+      "D"
+    ],
+    "tn-16-thi-th-20232-3": [
+      "B"
+    ],
+    "tn-16-thi-th-20232-4": [
+      "B"
+    ],
+    "tn-17-thi-th-20241-4": [
+      "B"
+    ],
+    "tn-17-thi-th-20241-7": [
+      "A"
+    ],
+    "tn-17-thi-th-20241-9": [
+      "D"
+    ],
+    "tn-17-thi-th-20241-10": [
+      "A"
+    ],
+    "tn-17-thi-th-20241-11": [
+      "A"
+    ],
+    "tn-17-thi-th-20241-13": [
+      "B"
+    ],
+    "tn-17-thi-th-20241-15": [
+      "C",
+      "D"
+    ],
+    "tn-17-thi-th-20241-16": [
+      "A"
+    ],
+    "tn-18-thi-th-kip-3-2": [
+      "C"
+    ],
+    "tn-18-thi-th-kip-3-3": [
+      "A"
+    ],
+    "tn-18-thi-th-kip-3-6": [
+      "B"
+    ],
+    "tn-18-thi-th-kip-3-7": [
+      "B"
+    ],
+    "tn-18-thi-th-kip-3-8": [
+      "A"
+    ],
+    "tn-18-thi-th-kip-3-9": [
+      "C"
+    ],
+    "tn-18-thi-th-kip-3-11": [
+      "D"
+    ],
+    "tn-20-t-ng-n-2-4": [
+      "A"
+    ],
+    "tn-20-t-ng-n-2-7": [
+      "A"
+    ],
+    "tn-20-t-ng-n-2-8": [
+      "A",
+      "C"
+    ],
+    "tn-20-t-ng-n-2-9": [
+      "A"
+    ],
+    "tn-20-t-ng-n-2-11": [
+      "C"
     ]
   },
   "excluded": {
-    "tn-05-l-21": "Hai phiên bản đề khoanh hai phương án khác nhau cho cùng tình huống.",
-    "tn-05-ch-n-19": "Hai phiên bản đề khoanh hai phương án khác nhau cho cùng tình huống.",
-    "tn-12-m-3-21": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-15-thi-th-20221-17": "Dấu khoanh trên bản nguồn cần đối chiếu với cách đọc thời điểm kết thúc thông điệp.",
-    "tn-16-thi-th-20232-2": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-16-thi-th-20232-3": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-16-thi-th-20232-4": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-4": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-7": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-9": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-10": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-11": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-13": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-15": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-17-thi-th-20241-16": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-10-cu-i-k-20251-2": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-20-t-ng-n-2-4": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-20-t-ng-n-2-7": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-20-t-ng-n-2-8": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-20-t-ng-n-2-9": "Bản in có thể đã cắt phương án cuối.",
-    "tn-20-t-ng-n-2-11": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-1-c58905": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-1-4f5c46": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-1-39034b": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-1-3ebee7": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-2-3ebee7": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-2-f14e28": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-2-7e72bc": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-2-4d00b1": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-06-kip-3-l-t-2-8680b3": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-2": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-3": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-6": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-7": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-8": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-9": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-18-thi-th-kip-3-11": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-11": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-22": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-23": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-24": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-28": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-34": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-03-cu-i-k-20211-35": "Tài liệu chưa có đáp án xác nhận cho câu này.",
-    "tn-12-m-4-39": "Đáp án tô trong đề cần đối chiếu với quy ước tương tác của các lớp phân tích."
+    "tn-03-cu-i-k-20211-31": "Ảnh chụp đề gốc quá mờ, không đọc được câu hỏi và 4 phương án (sơ đồ trùng câu tn-03-cu-i-k-20211-37)."
   }
 }

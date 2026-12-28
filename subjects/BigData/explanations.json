@@ -1,0 +1,589 @@
+{
+  "CK20-12": {
+    "text": "Features là biến đầu vào đưa vào bộ phân loại. Label cho biết lớp mục tiêu trong dữ liệu huấn luyện để mô hình học cách dự đoán cho quan sát mới.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "CK20-16": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "CK21-01": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "LN-001": {
+    "text": "Giá trị 175 ZB là dự báo IDC cho tổng lượng dữ liệu số năm 2025 được bài giảng trích dẫn. So sánh với cùng đại lượng năm 2018 cho mức tăng khoảng 10 lần.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        12
+      ],
+      "section": "1.1. Sự bùng nổ của dữ liệu lớn"
+    }
+  },
+  "LN-011": {
+    "text": "Tầng tích hợp và xử lý dữ liệu cung cấp cơ chế thực thi. Tầng phân tích dùng cơ chế đó để triển khai thuật toán tìm mẫu, dự đoán hoặc phân nhóm trên dữ liệu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        17
+      ],
+      "section": "1.3. Công nghệ cho lưu trữ và xử lý dữ liệu lớn"
+    }
+  },
+  "LN-021": {
+    "text": "OpenMP và MPI giao nhiều trách nhiệm về song song hóa và quản lý lỗi cho người lập trình. Các hệ thống xử lý dữ liệu lớn thường cần tự phân công việc, thử lại tác vụ lỗi và mở rộng trên phần cứng phổ thông.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        19
+      ],
+      "section": "1.3.2. Thách thức với tích hợp và xử lý dữ liệu"
+    }
+  },
+  "LN-035": {
+    "text": "Common cung cấp thư viện dùng chung, YARN cấp phát tài nguyên và lập lịch, MapReduce mô tả công việc batch phân tán. HDFS đảm nhiệm lưu trữ tệp theo block nên cần phân biệt nó với bộ máy tính toán.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        23,
+        24
+      ],
+      "section": "2.1. Giới thiệu Apache Hadoop"
+    }
+  },
+  "LN-045": {
+    "text": "Trong Hadoop 1.x, JobTracker gắn quản lý tài nguyên cụm với MapReduce. YARN tách cấp phát tài nguyên khỏi điều phối ứng dụng, nên nhiều framework xử lý có thể chia sẻ cùng một cụm.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        26,
+        27
+      ],
+      "section": "2.4. YARN – Bộ điều phối tài nguyên cụm Hadoop"
+    }
+  },
+  "LN-055": {
+    "text": "Row key xác định dòng, còn family và tên cột xác định dữ liệu trong dòng đó. Timestamp phân biệt nhiều phiên bản của cùng ô, nên lịch sử không cần thêm một cột mới cho mỗi lần cập nhật.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        30
+      ],
+      "section": "2.7. Apache HBase"
+    }
+  },
+  "LN-056": {
+    "text": "Các region phân bố hàng qua nhiều RegionServer nên có thể tăng dung lượng bằng cách thêm máy. Ghi tuần tự và lưu kiểu LSM giảm truy cập ngẫu nhiên lúc ghi. Chỉ mục, bộ đệm và Bloom filter giúp giảm số lần đọc tệp để tìm khóa.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        30
+      ],
+      "section": "2.7. Apache HBase"
+    }
+  },
+  "LN-065": {
+    "text": "Coordinator gắn lịch chạy workflow với thời gian hoặc dữ liệu sẵn sàng. Ví dụ, workflow tổng hợp hằng giờ có thể đợi dữ liệu HDFS của giờ tương ứng rồi mới chạy.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        34
+      ],
+      "section": "2.10. Apache Oozie"
+    }
+  },
+  "LN-080": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        41
+      ],
+      "section": "3.2.2. DataNode"
+    }
+  },
+  "LN-081": {
+    "text": "FsImage lưu ảnh chụp namespace và EditLog ghi các thay đổi kể từ ảnh đó. Gộp chúng thành checkpoint giảm số thao tác phải phát lại lúc khởi động. Secondary NameNode thực hiện việc này và không tự thay NameNode chính khi lỗi.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        41
+      ],
+      "section": "3.2.3. Secondary NameNode"
+    }
+  },
+  "LN-087": {
+    "text": "NameNode trả vị trí các bản sao theo độ gần mạng. Client đọc block trực tiếp từ DataNode gần nhất để giảm truyền qua mạng và thử bản sao kế tiếp nếu nút đó lỗi.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        43,
+        44
+      ],
+      "section": "3.3.3. Quy trình Đọc và Ghi tệp tin"
+    }
+  },
+  "LN-091": {
+    "text": "`-put` nhận tệp nguồn cục bộ trước rồi đến đích HDFS. `-get` nhận nguồn HDFS trước rồi đến đường dẫn lưu trên máy cục bộ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        44,
+        45
+      ],
+      "section": "3.4. Giao tiếp với HDFS qua dòng lệnh"
+    }
+  },
+  "LN-101": {
+    "text": "Nhiều MDS hoạt động đồng thời có thể chia tải truy vấn và giảm phụ thuộc vào một máy phục vụ. Các thay đổi siêu dữ liệu cần phối hợp giữa máy để giữ nhất quán, làm phát sinh trao đổi mạng và độ trễ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        47,
+        48
+      ],
+      "section": "3.6.2. Các giải pháp quản lý siêu dữ liệu trong hệ thống DFS hiện đại"
+    }
+  },
+  "LN-104": {
+    "text": "Các bản sao có thể tạm thời trả kết quả khác nhau vì cập nhật được lan truyền bất đồng bộ. Khi không còn cập nhật mới, các bản sao sẽ hội tụ về cùng giá trị.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        48,
+        49,
+        50
+      ],
+      "section": "3.7.1. Tổng quan các mô hình nhất quán"
+    }
+  },
+  "LN-111": {
+    "text": "HDFS dùng chính sách lưu trữ để chọn lớp thiết bị cho từng block. Ví dụ cache tiering của Ceph dùng một pool SSD đứng trước pool HDD, sau đó chuyển dữ liệu từ lớp đệm về pool lưu trữ chính.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        51,
+        52,
+        53
+      ],
+      "section": "3.8.4. Các hệ thống tiêu biểu"
+    }
+  },
+  "LN-128": {
+    "text": "Cơ sở dữ liệu quan hệ vẫn chủ yếu phục vụ giao dịch, trong khi data warehouse tập hợp dữ liệu lịch sử từ nhiều nguồn để chạy truy vấn phân tích mà không dồn tải lên hệ giao dịch.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        59,
+        60
+      ],
+      "section": "4.1.1. Các Kỷ Nguyên của Cơ Sở Dữ Liệu"
+    }
+  },
+  "LN-138": {
+    "text": "Elasticity là khả năng điều chỉnh tài nguyên theo tải. Khi thêm hoặc bớt node, các phân vùng có thể được tái phân bổ để phía client tiếp tục dùng dịch vụ với giao diện cũ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        70,
+        71
+      ],
+      "section": "4.2.1. Tại sao NoSQL?"
+    }
+  },
+  "LN-148": {
+    "text": "Tra cứu theo khóa chính có thể đi thẳng tới storage engine. HandlerSocket bỏ qua chi phí phân tích cú pháp và lập kế hoạch của SQL cho dạng thao tác đơn giản này.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        76
+      ],
+      "section": "4.2.3. Các trường hợp sử dụng NoSQL"
+    }
+  },
+  "LN-158": {
+    "text": "Memcached giữ dữ liệu tạm trong bộ nhớ và tra cứu theo khóa. Khi cache hit, ứng dụng có thể trả giá trị mà không truy vấn lại cơ sở dữ liệu. Độ trễ cụ thể phụ thuộc phép đo và hạ tầng.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        85,
+        86
+      ],
+      "section": "4.3.2. Mô hình dữ liệu Key/Value"
+    }
+  },
+  "LN-168": {
+    "text": "Các dòng trong column family có thể có tập cột khác nhau. Hệ thống có thể lưu các cặp cột–giá trị xuất hiện và mở rộng thuộc tính mà không cần cập nhật lược đồ cố định cho toàn bộ bảng. Cách lưu giá trị NULL cụ thể tùy hệ quản trị quan hệ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        92,
+        93
+      ],
+      "section": "4.3.3. Column family store"
+    }
+  },
+  "LN-183": {
+    "text": "Các bài toán này đều hỏi về đường đi hoặc mẫu liên kết giữa thực thể. Duyệt từ một nút theo các cạnh cho phép tìm bạn qua nhiều cấp, phát hiện vòng liên kết gian lận hoặc truy vấn quan hệ trong đồ thị tri thức.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        98,
+        99,
+        100,
+        101
+      ],
+      "section": "4.3.4. Mô hình dữ liệu đồ thị (Graph Data Model) - Cơ sở dữ liệu đồ thị"
+    }
+  },
+  "LN-193": {
+    "text": "Lưu đồ thị trên đĩa giúp dữ liệu tồn tại qua lần khởi động và có thể lớn hơn RAM. ACID quy định cách một giao dịch cập nhật nút và cạnh được áp dụng nhất quán khi commit, rollback hoặc gặp lỗi.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        105,
+        106
+      ],
+      "section": "4.3.4. Mô hình dữ liệu đồ thị (Graph Data Model) - Neo4j"
+    }
+  },
+  "LN-203": {
+    "text": "BSON là biểu diễn nhị phân của tài liệu, có kiểu dữ liệu như ObjectId và ngày giờ. Sharding phân phối các tài liệu trên nhiều máy theo shard key để mở rộng dung lượng và tải.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        111,
+        112
+      ],
+      "section": "4.3.5. Document store - MongoDB"
+    }
+  },
+  "LN-213": {
+    "text": "Hai hệ cùng lưu dữ liệu dạng tài liệu nhưng có giao diện và cơ chế phân phối khác nhau. MongoDB dùng BSON, replica set để nhân bản và sharding để phân vùng. CouchDB dùng JSON qua HTTP và MVCC để phân biệt các phiên bản cập nhật.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        111,
+        112,
+        114,
+        115
+      ],
+      "section": "4.3.5. Document store - MongoDB & Apache CouchDB"
+    }
+  },
+  "LN-227": {
+    "text": "Phục vụ từ bản sao gần khách hàng giảm thời gian truyền qua mạng. Đặt các bản sao ở những vùng độc lập cũng giảm khả năng tất cả cùng mất khi một trung tâm dữ liệu gặp sự cố.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        118
+      ],
+      "section": "4.5.2. Giải pháp hiện tại và thách thức"
+    }
+  },
+  "LN-237": {
+    "text": "Khi đường truyền giữa các nhóm máy bị đứt, hệ thống phải có hành vi được xác định trong từng nhóm. Nếu cần giữ nhất quán mạnh, có thể phải từ chối một số yêu cầu. Nếu ưu tiên sẵn sàng, các nhóm có thể tạm thời trả kết quả khác nhau.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        120,
+        121,
+        122
+      ],
+      "section": "4.5.3. Định lý CAP"
+    }
+  },
+  "LN-247": {
+    "text": "Các bản sao chỉ có cùng một giá trị sau khi cập nhật đã được lan truyền và không có ghi mới làm thay đổi giá trị trong thời gian đó. Trong lúc hội tụ, một yêu cầu đọc vẫn có thể gặp bản cũ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        125,
+        126
+      ],
+      "section": "4.5.4. Các mô hình consistency"
+    }
+  },
+  "LN-261": {
+    "text": "Nếu các client thử lại ngay lập tức, đợt yêu cầu mới có thể làm máy chủ quá tải thêm. Exponential backoff giãn dần nhịp thử lại, tạo thời gian cho tải giảm hoặc kết nối phục hồi.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        130,
+        131
+      ],
+      "section": "4.6.2. Kiến trúc hệ thống & Cơ chế lõi"
+    }
+  },
+  "LN-271": {
+    "text": "Thao tác kết thúc khi đã nhận đủ số phản hồi yêu cầu. Vì vậy nó phải đợi phản hồi thứ R nếu đọc hoặc thứ W nếu ghi, còn các bản sao phản hồi sau mốc đó không quyết định thời gian trả kết quả.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        135
+      ],
+      "section": "4.6.3. Quản lý dữ liệu & Đảm bảo tính khả dụng"
+    }
+  },
+  "LN-281": {
+    "text": "Lấy giá trị lớn nhất theo từng nút để ghi nhận cả hai lịch sử, được S1 = 3, S2 = 4, S3 = 1. Khi ghi bản hòa giải tại S1, tăng bộ đếm S1 thêm một, được S1 = 4, S2 = 4, S3 = 1.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        140,
+        141
+      ],
+      "section": "4.6.3. Quản lý dữ liệu & Đảm bảo tính khả dụng"
+    }
+  },
+  "LN-306": {
+    "text": "Hive connector dùng Metastore để biết lược đồ và vị trí tệp, rồi đọc dữ liệu từ hệ lưu trữ tương ứng. Giao diện connector cũng là điểm mở rộng để tích hợp nguồn mới nếu nguồn đó cung cấp các thao tác cần thiết.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        151,
+        152
+      ],
+      "section": "4.7.2. Tổng quan Presto"
+    }
+  },
+  "LN-316": {
+    "text": "Tổng hợp cục bộ co nhiều dòng có cùng khóa thành trạng thái nhỏ trước khi truyền. Exchange chuyển các trạng thái theo khóa, sau đó bước tổng hợp cuối kết hợp các phần thuộc cùng một nhóm.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        159,
+        160
+      ],
+      "section": "4.7.3. Mô hình thực thi & Tối ưu hóa"
+    }
+  },
+  "LN-329": {
+    "text": "Lập lịch đồng thời cho phép các giai đoạn tiêu thụ dữ liệu ngay khi giai đoạn trước tạo ra nó, giảm thời gian chờ của truy vấn tương tác. Đổi lại, nhiều giai đoạn có thể giữ tài nguyên cùng lúc.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        165,
+        166
+      ],
+      "section": "4.7.3. Lập lịch — Lập lịch Giai đoạn (Stage Scheduling)"
+    }
+  },
+  "LN-363": {
+    "text": "Bộ phân phối chọn thuê bao dựa vào kiểu sự kiện, chẳng hạn CustomerCreated. Thuê bao có thể khai báo quan tâm đến một lớp sự kiện mà không phải tự lọc từng trường trong nội dung thông điệp.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        185
+      ],
+      "section": "5.2.2. Các mô hình triển khai"
+    }
+  },
+  "LN-373": {
+    "text": "Theo mô hình cơ bản trong bài giảng, mỗi partition có một leader tiếp nhận yêu cầu của client. Follower chép log từ leader để duy trì các bản sao, phục vụ cơ chế bầu leader thay thế khi cần.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        188
+      ],
+      "section": "5.3.4. Bản sao phân vùng (partition replication) trong Kafka"
+    }
+  },
+  "LN-383": {
+    "text": "Producer với acks=1 nhận xác nhận từ leader trước khi chờ các bản sao theo kịp. Gom lô giúp giảm số lần gửi, linger giới hạn thời gian chờ gom, nén Snappy giảm dữ liệu truyền và retries cho phép thử lại lỗi tạm thời.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        190,
+        191
+      ],
+      "section": "5.4.1. Producer: Sản xuất dữ liệu"
+    }
+  },
+  "LN-399": {
+    "text": "Framework phân một job thành nhiều task chạy trên cụm và gộp cặp trung gian theo khóa. Khi một task thất bại, framework có thể chạy lại phần việc tương ứng thay vì khởi động lại toàn bộ job.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        195,
+        196
+      ],
+      "section": "6.2.1. Mô hình lập trình MapReduce"
+    }
+  },
+  "LN-400": {
+    "text": "Map nhận từng cặp đầu vào và có thể sinh từ 0 đến nhiều cặp trung gian. Framework gom các giá trị theo khóa trung gian để Reduce xử lý từng nhóm rồi phát cặp kết quả.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        196
+      ],
+      "section": "6.2.1. Mô hình lập trình MapReduce"
+    }
+  },
+  "LN-409": {
+    "text": "Map task đọc một block HDFS nên chạy trên máy có bản sao block sẽ tránh truyền dữ liệu qua mạng. Nếu máy đó bận, máy trong cùng rack thường giảm truyền liên rack so với máy ở rack khác.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        200
+      ],
+      "section": "6.3.2. HDFS và tính cục bộ dữ liệu"
+    }
+  },
+  "LN-419": {
+    "text": "Composite join dùng các mapper để đọc hai đầu vào tương ứng theo khóa. Cùng cách phân vùng đưa các khóa bằng nhau vào cùng mapper, còn cùng thứ tự cho phép duyệt và ghép chúng mà không cần shuffle.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        202
+      ],
+      "section": "6.4.2. Join trên dữ liệu lớn"
+    }
+  },
+  "LN-425": {
+    "text": "Các đầu ra Map cần được chuyển đến reducer phụ trách khóa tương ứng. Shuffle chuyển dữ liệu giữa các tác vụ, còn sort và grouping giúp đưa các giá trị cùng khóa vào cùng lượt Reduce.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        199,
+        204
+      ],
+      "section": "6.5.1. Các chủ đề nâng cao"
+    }
+  },
+  "LN-429": {
+    "text": "Bảng dimension nhỏ vừa bộ nhớ nên có thể sao chép tới mọi mapper và lập bảng tra cứu trong setup. Mỗi mapper đọc phần bảng fact của mình rồi tìm bản ghi dimension tương ứng theo khóa.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        207
+      ],
+      "section": "6.6. Ví dụ thực tế"
+    }
+  },
+  "LN-445": {
+    "text": "Giá trị tổng ở cửa sổ mới bằng tổng cũ cộng giá trị của lô mới và trừ giá trị của lô vừa rời cửa sổ. Chỉ hai phần chênh lệch cần xử lý lại.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        212
+      ],
+      "section": "7.2.1. Các khái niệm và thao tác cơ bản"
+    }
+  },
+  "LN-455": {
+    "text": "AccumulatorV2 quy định cách thêm một giá trị vào trạng thái cục bộ, hợp nhất các trạng thái từ executor và đưa accumulator về trạng thái ban đầu. Cài đặt còn cần triển khai các phương thức trừu tượng copy và value.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        215
+      ],
+      "section": "7.2.3. Biến tích lũy (accumulator) và biến quảng bá (broadcast variable)"
+    }
+  },
+  "LN-465": {
+    "text": "Ở chế độ micro-batch trong ví dụ, mỗi trigger tiếp tục đọc phần dữ liệu mới và cập nhật kết quả. Truy vấn tĩnh có đầu vào hữu hạn và kết thúc sau khi xử lý tập dữ liệu đó.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        220
+      ],
+      "section": "7.3. Structured Streaming"
+    }
+  },
+  "LN-480": {
+    "text": "Batch layer tính trên dữ liệu lịch sử đầy đủ nhưng có độ trễ cập nhật. Speed layer xử lý phần mới đến để trả kết quả kịp thời cho tới khi batch layer bắt kịp.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        225
+      ],
+      "section": "8.1. Kiến trúc Lambda"
+    }
+  },
+  "LN-483": {
+    "text": "Tầng batch tính trước kết quả trên tập dữ liệu lịch sử, giúp tầng phục vụ truy vấn mà không phải quét lại dữ liệu thô. Khi tính xong một bản mới, hệ thống dùng bản đó thay cho bản cũ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        226,
+        227
+      ],
+      "section": "8.1.2. Các thành phần chính của Kiến trúc Lambda"
+    }
+  },
+  "LN-490": {
+    "text": "Log thô bất biến giúp tính lại kết quả nếu lỗi hoặc đổi thuật toán. Batch layer cho kết quả lịch sử và speed layer bổ sung phần mới, còn việc tách tầng cho phép tăng tài nguyên theo nhu cầu từng tầng.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        228,
+        229
+      ],
+      "section": "8.1.4. Ưu điểm của kiến trúc Lambda"
+    }
+  },
+  "LN-500": {
+    "text": "Kappa lưu sự kiện để có thể chạy lại bằng cùng mô hình xử lý luồng. Phiên bản mới đọc từ offset cũ và xây lại kết quả. Khi bắt kịp luồng hiện tại, kết quả mới có thể thay thế hoặc được hợp nhất vào tầng phục vụ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        231,
+        232
+      ],
+      "section": "8.2.5. Xử lý lại dữ liệu trong kiến trúc Kappa"
+    }
+  },
+  "LN-514": {
+    "text": "ALS xấp xỉ ma trận đánh giá bằng hai ma trận nhân tố tiềm ẩn của người dùng và sản phẩm. Luân phiên cố định một ma trận và tối ưu ma trận kia cho phép dự đoán các đánh giá còn thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        235
+      ],
+      "section": "9.1. Giới thiệu chung"
+    }
+  },
+  "LN-524": {
+    "text": "Tokenizer tạo các token, CountVectorizer biến chúng thành vector tần suất, còn TF-IDF điều chỉnh trọng số theo mức phổ biến trong tập tài liệu. Word2Vec tạo biểu diễn liên tục dựa trên ngữ cảnh của từ.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf",
+      "pages": [
+        237
+      ],
+      "section": "9.2.1. Transformer"
+    }
+  },
+  "OT-14": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "OT-27": {
+    "text": "Features là biến đầu vào đưa vào bộ phân loại. Label cho biết lớp mục tiêu trong dữ liệu huấn luyện để mô hình học cách dự đoán cho quan sát mới.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "OT-31": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  },
+  "Q-28": {
+    "text": "DataNode gửi heartbeat định kỳ để NameNode biết nó còn phản hồi. Khi một DataNode vắng heartbeat quá thời hạn, NameNode có thể đánh dấu nút hỏng và lập kế hoạch tạo lại các bản sao thiếu.",
+    "source": {
+      "file": "IT4931_lecture_notes.pdf"
+    }
+  }
+}

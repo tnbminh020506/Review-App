@@ -62,6 +62,13 @@ class Subject:
         self.answer_version = key.get('version')
         self.answers = key.get('answers', {})
         self.excluded = key.get('excluded', {})
+        explanation_path = self.directory / 'explanations.json'
+        self.explanations = read_json(explanation_path) if explanation_path.is_file() else {}
+        if set(self.explanations) - self.questions.keys() or any(
+            not isinstance(entry, dict) or not isinstance(entry.get('text'), str)
+            or not entry['text'].strip() for entry in self.explanations.values()
+        ):
+            raise ValueError(f'{explanation_path}: mã câu hoặc nội dung giải thích không hợp lệ.')
         if key and key['subjectId'] != self.id:
             raise ValueError(f'{manifest}: tệp đáp án thuộc môn khác.')
         for question_id, answer in self.answers.items():
@@ -120,6 +127,8 @@ class Subject:
         if question_id in self.excluded:
             public['gradingNote'] = self.excluded[question_id]
         snapshot = {'question': public, 'correct': self.answers.get(question_id)}
+        if question_id in self.explanations:
+            snapshot['explanation'] = self.explanations[question_id]
         if 'referenceMedia' in question:
             hide_reference = public['gradable'] and not question.get('referenceDuringAttempt')
             destination = snapshot if hide_reference else public

@@ -1212,7 +1212,7 @@
         {
           "id": "20211-q37",
           "position": 36,
-          "type": "single_choice",
+          "type": "multiple_choice",
           "isComplete": true,
           "prompt": "Nhắc lại hàm mục tiêu của soft-margin SVM có dạng ‖w‖² + C ∑ᵢ ξᵢ. Giảm giá trị của C có thể dẫn đến",
           "options": [
@@ -1240,7 +1240,8 @@
             "questionNumber": 37
           },
           "subjectId": "IntroML",
-          "chapterId": "svm"
+          "chapterId": "svm",
+          "note": "Đề gốc để chọn một, nhưng giảm C vừa giảm khả năng overfitting vừa làm mô hình ít nhạy cảm hơn với ngoại lai (cả B và C đều đúng)."
         },
         {
           "id": "20211-q38",
@@ -2299,7 +2300,7 @@
           "options": [
             {
               "id": "A",
-              "text": "Tiền xử lý dữ toàn bộ thông tin từ tập dữ liệu gốc"
+              "text": "Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc"
             },
             {
               "id": "B",
@@ -2316,7 +2317,7 @@
             ],
             "questionNumber": 23
           },
-          "note": "Phương án ghi nguyên văn theo PDF; câu chữ trong nguồn có vẻ bị thiếu.",
+          "note": "Bản PDF gốc ghi lỗi chính tả \"dữ\" (tức \"giữ\"). Tiền xử lý thường gây mất mát một phần thông tin nên A là phát biểu sai.",
           "subjectId": "IntroML",
           "chapterId": "preprocessing"
         },
@@ -3851,7 +3852,7 @@
         {
           "id": "20221-p38",
           "position": 31,
-          "type": "single_choice",
+          "type": "multiple_choice",
           "isComplete": true,
           "prompt": "Nhắc lại hàm mục tiêu của soft-margin SVM có dạng ‖w‖² + C ∑ᵢ ξᵢ. Giảm giá trị của C có thể dẫn đến",
           "options": [
@@ -3878,7 +3879,8 @@
             ]
           },
           "subjectId": "IntroML",
-          "chapterId": "svm"
+          "chapterId": "svm",
+          "note": "Đề gốc để chọn một, nhưng giảm C vừa giảm khả năng overfitting vừa làm mô hình ít nhạy cảm hơn với ngoại lai (cả A và B đều đúng)."
         },
         {
           "id": "20221-p39",
@@ -4421,7 +4423,8 @@
             "questionId": "9f0a3e"
           },
           "subjectId": "IntroML",
-          "chapterId": "linear-regression"
+          "chapterId": "linear-regression",
+          "note": "Với Ridge (λ > 0), số hạng phạt đánh đổi độ khớp OLS trên tập huấn luyện để giảm quá khớp và cải thiện khả năng tổng quát hóa; lưu ý trường hợp biên λ = 0 thì hàm mất mát trùng OLS."
         },
         {
           "id": "20222-a9c1ae",
@@ -6306,7 +6309,7 @@
           "options": [
             {
               "id": "A",
-              "text": "Tiền xử lý dữ toàn bộ thông tin từ tập dữ liệu gốc"
+              "text": "Tiền xử lý giữ toàn bộ thông tin từ tập dữ liệu gốc"
             },
             {
               "id": "B",
@@ -6323,7 +6326,7 @@
             ],
             "questionId": "2f9f9d"
           },
-          "note": "Phương án ghi nguyên văn theo PDF; câu chữ trong nguồn có vẻ bị thiếu.",
+          "note": "Bản PDF gốc ghi lỗi chính tả \"dữ\" (tức \"giữ\"). Tiền xử lý thường gây mất mát một phần thông tin nên A là phát biểu sai.",
           "subjectId": "IntroML",
           "chapterId": "preprocessing"
         },
