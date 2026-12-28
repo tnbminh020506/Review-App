@@ -1,0 +1,7 @@
+{
+  "id": "BigData",
+  "title": "Lưu trữ và xử lý dữ liệu lớn",
+  "bank": "questions.json",
+  "answers": "answers.json",
+  "essays": "essays.json"
+}
